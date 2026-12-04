@@ -82,7 +82,7 @@ var PRODUCTOS = [
       "Software para PC ALIGNMENT RELIABILITY CENTER 4.0, que incluye activación automática e informes en PDF",
       "Conectividad móvil con Wi-Fi, Bluetooth, RFID y cámara integrados"
     ],
-    docs: [{ nombre: "Catálogo ROTALIGN touch EX", url: "assets/docs/rotalign-touch-ex/rotalign-touch-ex-catalogo.pdf" }] },
+    docs: [{ nombre: "Catálogo ROTALIGN touch EX", url: "assets/docs/rotalign-touch-ex/rotalign-touch-ex-catalogo.pdf" }, { nombre: "Manual de usuario", url: "assets/docs/rotalign-touch-ex/rotalign-touch-ex-manual-usuario.pdf" }] },
   { slug: "rotalign-core", alias: ["shaftalign-touch"], nombre: "ROTALIGN Core", cat: "alineamiento-laser", nuevo: true,
     desc: "Alineación láser de ejes para maquinaria estándar y tareas diarias, con la tecnología de láser único y doble detector de la serie ROTALIGN. Se maneja en tres pasos: dimensiones, medición y resultados.",
     img: "assets/img/productos/rotalign-core.jpg",
