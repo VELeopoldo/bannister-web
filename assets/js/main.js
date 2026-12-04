@@ -112,7 +112,7 @@
       ? '<div class="miniaturas">' + fotos.map(function (f, i) { return '<button type="button" class="mini' + (i === 0 ? ' activa' : '') + '" data-src="' + esc(f) + '" aria-label="Ver foto ' + (i + 1) + '"><img src="' + esc(f) + '" alt="" data-respaldo></button>'; }).join("") + '</div>'
       : '';
     var carac = (p.caracteristicas || []).length
-      ? '<h3>Características principales</h3><ul class="lista-check">' + p.caracteristicas.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join("") + '</ul>' : '';
+      ? '<h3>' + esc(p.caracTitulo || "Características principales") + '</h3><ul class="lista-check">' + p.caracteristicas.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join("") + '</ul>' : '';
     var specs = (p.specs || []).length
       ? '<h3>Datos técnicos</h3><table class="specs">' + p.specs.map(function (r) { return '<tr><th>' + esc(r[0]) + '</th><td>' + esc(r[1]) + '</td></tr>'; }).join("") + '</table>' : '';
     var paquetes = (p.paquetes || []).length

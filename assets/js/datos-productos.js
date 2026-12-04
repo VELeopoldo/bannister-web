@@ -9,7 +9,7 @@
   - docs: catálogos y manuales en PDF. Los nuevos van en assets/docs/
   - destacado: true para mostrarlo en la portada.
   - Opcionales: galeria (más fotos), caracteristicas (lista), specs (tabla [dato, valor]),
-    paquetes (lista de { nombre, items }),
+    paquetes (lista de { nombre, items }), caracTitulo (título de la lista de características),
     nuevo: true (etiqueta "Nuevo"), alias (direcciones antiguas que llevan a este equipo).
 */
 var SITIO_ACTUAL = "https://www.bannister.cl/wp-content/uploads/";
@@ -68,7 +68,21 @@ var PRODUCTOS = [
       { nombre: "Especificaciones de la tableta", url: "assets/docs/rotalign-elite/rotalign-elite-tableta-especificaciones-es.pdf" },
       { nombre: "Guía rápida", url: "assets/docs/rotalign-elite/rotalign-elite-guia-rapida-en.pdf" }
     ], destacado: true },
-  { slug: "rotalign-touch-ex", nombre: "ROTALIGN touch EX", cat: "alineamiento-laser", desc: "Alineación láser de ejes certificada para atmósferas potencialmente explosivas.", img: "assets/img/productos/rotalign-touch-ex.jpg", docs: [] },
+  { slug: "rotalign-touch-ex", nombre: "ROTALIGN touch EX", cat: "alineamiento-laser", desc: "Alineación láser de ejes certificada para atmósferas potencialmente explosivas.", img: "assets/img/productos/rotalign-touch-ex.jpg",
+    caracTitulo: "Especificaciones técnicas",
+    caracteristicas: [
+      "Dispositivo certificado para Zona 1 conforme a las directrices ATEX e IECEx y provisto de una tablet muy robusta con grado de protección IP68",
+      "sensALIGN 5 con tecnología de láser único y modos SWEEP y PASS para ejes desacoplados",
+      "Live Move simultáneo horizontal y vertical y simulador Move",
+      "Crecimiento y objetivos térmicos",
+      "Alineación de acoplamientos espaciadores y de ejes cardán in situ con un soporte para brazo giratorio",
+      "Asistente de pie cojo para diagnosticar problemas de pie cojo",
+      "Alineación de trenes de seis máquinas",
+      "Alineación avanzada de máquinas verticales con el modo de medición continua vertiSWEEP",
+      "Software para PC ALIGNMENT RELIABILITY CENTER 4.0, que incluye activación automática e informes en PDF",
+      "Conectividad móvil con Wi-Fi, Bluetooth, RFID y cámara integrados"
+    ],
+    docs: [] },
   { slug: "rotalign-core", alias: ["shaftalign-touch"], nombre: "ROTALIGN Core", cat: "alineamiento-laser", nuevo: true,
     desc: "Alineación láser de ejes para maquinaria estándar y tareas diarias, con la tecnología de láser único y doble detector de la serie ROTALIGN. Se maneja en tres pasos: dimensiones, medición y resultados.",
     img: "assets/img/productos/rotalign-core.jpg",
