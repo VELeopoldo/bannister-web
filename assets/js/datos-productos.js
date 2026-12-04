@@ -119,9 +119,21 @@ var PRODUCTOS = [
       { nombre: "Especificaciones de la tableta", url: "assets/docs/rotalign-core/rotalign-core-tableta-especificaciones-es.pdf" },
       { nombre: "Guía rápida", url: "assets/docs/rotalign-core/rotalign-core-guia-rapida.pdf" }
     ], destacado: true },
+  { slug: "alignment-reliability-center", nombre: "ALIGNMENT RELIABILITY CENTER 4.0", cat: "alineamiento-laser", desc: "Software para gestionar los datos de las mediciones de alineación.", img: "assets/img/productos/alignment-reliability-center.jpg",
+    caracTitulo: "Especificaciones técnicas",
+    caracteristicas: [
+      "Compatible con todos los sistemas actuales de alineación ROTALIGN y OPTALIGN, así como con SHAFTALIGN",
+      "Monitorización precisa del estado de alineación a lo largo del tiempo",
+      "Creación, distribución y administración centralizada de los trabajos de alineación",
+      "Plantillas para tolerancias, instalaciones, cojinetes, modos de medición e informes",
+      "Base de datos SQLite al servicio de una capacidad de almacenamiento extraordinariamente alta",
+      "Potentes funciones de análisis e informes",
+      "Intercambio de datos sencillo por USB, WiFi, Bluetooth y la nube (en función del sistema de medición)",
+      "Introducción y computación del tipo de cojinete al seleccionar el modo de medición"
+    ],
+    docs: [{ nombre: "Catálogo ALIGNMENT RELIABILITY CENTER 4.0", url: "assets/docs/alignment-reliability-center/arc-4-catalogo.pdf" }] },
   { slug: "geocenter", nombre: "GEOCENTER", cat: "alineamiento-laser", desc: "Sistema de centrado de orificio, planitud, rectitud y nivelación.", img: "", docs: [] },
   { slug: "levalign-expert", nombre: "LEVALIGN expert", cat: "alineamiento-laser", desc: "Láser de alta potencia para medir nivelación, planitud y rectitud.", img: "", docs: [] },
-  { slug: "alignment-reliability-center", nombre: "ALIGNMENT RELIABILITY CENTER 4.0", cat: "alineamiento-laser", desc: "Software para gestionar los datos de las mediciones de alineación.", img: "assets/img/productos/alignment-reliability-center.jpg", docs: [{ nombre: "Catálogo ALIGNMENT RELIABILITY CENTER 4.0", url: "assets/docs/alignment-reliability-center/arc-4-catalogo.pdf" }] },
   { slug: "ali-2-109set", nombre: "ALI 2.109set", cat: "alineamiento-laser", desc: "Soporte extrafino para espacios muy reducidos.", img: "", docs: [] },
   { slug: "ali-2-112set", nombre: "ALI 2.112set", cat: "alineamiento-laser", desc: "Soporte de imán compacto para un montaje rápido.", img: "", docs: [] },
   { slug: "ali-2-230", nombre: "ALI 2.230", cat: "alineamiento-laser", desc: "Dispositivo deslizante magnético para ejes que no giran.", img: "", docs: [] },
