@@ -1,0 +1,137 @@
+/* BANNISTER — funciones del sitio */
+(function () {
+  // Menú móvil
+  var toggle = document.querySelector(".menu-toggle");
+  var menu = document.querySelector(".menu");
+  if (toggle && menu) {
+    toggle.addEventListener("click", function () {
+      var abierto = menu.classList.toggle("abierto");
+      toggle.setAttribute("aria-expanded", abierto ? "true" : "false");
+    });
+  }
+
+  // Año en el pie de página
+  document.querySelectorAll("[data-anio]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
+
+  var ICONO_FOTO = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M21 17l-5-5-8 7"/></svg>';
+  var SIN_FOTO = '<div class="sin-foto">' + ICONO_FOTO + '<span>Foto próximamente</span></div>';
+  window.BANNISTER_SIN_FOTO = SIN_FOTO;
+
+  // Si una imagen no carga, se muestra el recuadro "Foto próximamente"
+  document.addEventListener("error", function (e) {
+    var img = e.target;
+    if (img.tagName === "IMG" && img.dataset.respaldo !== undefined) {
+      img.outerHTML = SIN_FOTO;
+    }
+  }, true);
+
+  function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function cat(id) { return (window.CATEGORIAS || []).find(function (c) { return c.id === id; }) || { nombre: "", marca: "" }; }
+
+  function tarjetaProducto(p) {
+    var c = cat(p.cat);
+    var foto = p.img ? '<img src="' + esc(p.img) + '" alt="' + esc(p.nombre) + '" loading="lazy" data-respaldo>' : SIN_FOTO;
+    return '<a class="tarjeta" href="producto.html?p=' + encodeURIComponent(p.slug) + '">' +
+      '<div class="tarjeta-img">' + foto + '</div>' +
+      '<div class="tarjeta-cuerpo"><div class="marca">' + esc(c.marca || c.nombre) + '</div>' +
+      '<h3>' + esc(p.nombre) + '</h3><p>' + esc(p.desc) + '</p><span class="mas">Ver equipo</span></div></a>';
+  }
+  window.BANNISTER_TARJETA = tarjetaProducto;
+
+  // Portada: productos destacados
+  var dest = document.getElementById("destacados");
+  if (dest && window.PRODUCTOS) {
+    dest.innerHTML = PRODUCTOS.filter(function (p) { return p.destacado; }).slice(0, 8).map(tarjetaProducto).join("");
+  }
+
+  // Portada y productos: tarjetas de categoría
+  var cats = document.getElementById("categorias");
+  if (cats && window.CATEGORIAS) {
+    cats.innerHTML = CATEGORIAS.map(function (c, i) {
+      var n = PRODUCTOS.filter(function (p) { return p.cat === c.id; }).length;
+      return '<a class="cat-tarjeta" href="productos.html#' + c.id + '"><span class="num">' + String(i + 1).padStart(2, "0") + '</span>' +
+        '<h3>' + esc(c.nombre) + '</h3><p>' + esc(c.resumen) + '</p><span class="marca">' + esc(c.marca ? c.marca + " · " : "") + n + ' equipos</span></a>';
+    }).join("");
+  }
+
+  // Página de productos: catálogo con filtros y buscador
+  var catalogo = document.getElementById("catalogo");
+  if (catalogo && window.PRODUCTOS) {
+    var filtros = document.getElementById("filtros");
+    var buscador = document.getElementById("buscador");
+    var contador = document.getElementById("contador");
+    var actual = (location.hash || "").replace("#", "") || "todos";
+
+    filtros.innerHTML = '<button class="filtro" data-cat="todos">Todos</button>' +
+      CATEGORIAS.map(function (c) { return '<button class="filtro" data-cat="' + c.id + '">' + esc(c.nombre) + '</button>'; }).join("");
+
+    function pintar() {
+      var q = (buscador.value || "").toLowerCase().trim();
+      filtros.querySelectorAll(".filtro").forEach(function (b) { b.classList.toggle("activo", b.dataset.cat === actual); });
+      var total = 0;
+      var html = CATEGORIAS.filter(function (c) { return actual === "todos" || c.id === actual; }).map(function (c) {
+        var lista = PRODUCTOS.filter(function (p) {
+          return p.cat === c.id && (!q || (p.nombre + " " + p.desc + " " + c.nombre + " " + c.marca).toLowerCase().indexOf(q) !== -1);
+        });
+        total += lista.length;
+        if (!lista.length) return "";
+        return '<section class="grupo-cat" id="g-' + c.id + '"><h2>' + esc(c.nombre) + (c.marca ? ' <small>' + esc(c.marca) + '</small>' : '') + '</h2>' +
+          '<div class="grilla">' + lista.map(tarjetaProducto).join("") + '</div></section>';
+      }).join("");
+      catalogo.innerHTML = html || '<p class="aviso">No encontramos equipos con esa búsqueda. Escríbanos y le ayudamos a encontrar la solución adecuada.</p>';
+      contador.textContent = total + (total === 1 ? " equipo" : " equipos");
+    }
+    filtros.addEventListener("click", function (e) {
+      var b = e.target.closest(".filtro"); if (!b) return;
+      actual = b.dataset.cat;
+      history.replaceState(null, "", actual === "todos" ? "productos.html" : "#" + actual);
+      pintar();
+    });
+    buscador.addEventListener("input", pintar);
+    window.addEventListener("hashchange", function () { actual = location.hash.replace("#", "") || "todos"; pintar(); });
+    pintar();
+  }
+
+  // Ficha de producto
+  var ficha = document.getElementById("ficha");
+  if (ficha && window.PRODUCTOS) {
+    var slug = new URLSearchParams(location.search).get("p");
+    var p = PRODUCTOS.find(function (x) { return x.slug === slug; });
+    if (!p) {
+      ficha.innerHTML = '<p class="aviso">No encontramos este equipo. <a href="productos.html">Volver al catálogo</a></p>';
+      return;
+    }
+    var c = cat(p.cat);
+    document.title = p.nombre + " | Bannister";
+    document.getElementById("ficha-titulo").textContent = p.nombre;
+    document.getElementById("ficha-migas").innerHTML = '<a href="index.html">Inicio</a> / <a href="productos.html">Productos</a> / <a href="productos.html#' + c.id + '">' + esc(c.nombre) + '</a>';
+    var docs = (p.docs || []).length
+      ? '<ul class="docs">' + p.docs.map(function (d) { return '<li><a href="' + esc(d.url) + '" target="_blank" rel="noopener"><span class="pdf">PDF</span>' + esc(d.nombre) + '</a></li>'; }).join("") + '</ul>'
+      : '<p class="aviso">El catálogo y el manual de este equipo estarán disponibles pronto. Solicítelos y se los enviamos.</p>';
+    ficha.innerHTML =
+      '<div class="ficha-img">' + (p.img ? '<img src="' + esc(p.img) + '" alt="' + esc(p.nombre) + '" data-respaldo>' : SIN_FOTO) + '</div>' +
+      '<div><div class="marca">' + esc(c.marca ? c.marca + " · " : "") + esc(c.nombre) + '</div><h2>' + esc(p.nombre) + '</h2>' +
+      '<p class="desc">' + esc(p.desc) + '</p><h3>Catálogos y manuales</h3>' + docs +
+      '<div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-primario" href="contacto.html?asunto=cotizacion&equipo=' + encodeURIComponent(p.nombre) + '">Solicitar cotización</a>' +
+      '<a class="btn btn-borde" href="contacto.html?asunto=demo&equipo=' + encodeURIComponent(p.nombre) + '">Agendar demostración</a></div></div>';
+
+    var rel = document.getElementById("relacionados");
+    if (rel) rel.innerHTML = PRODUCTOS.filter(function (x) { return x.cat === p.cat && x.slug !== p.slug; }).slice(0, 4).map(tarjetaProducto).join("");
+  }
+
+  // Formulario de contacto: abre el correo del visitante con el mensaje listo
+  var form = document.getElementById("form-contacto");
+  if (form) {
+    var params = new URLSearchParams(location.search);
+    var mapa = { cotizacion: "Solicitud de cotización", demo: "Agendar demostración de equipo", soporte: "Soporte técnico", curso: "Consulta por capacitación" };
+    if (params.get("asunto") && mapa[params.get("asunto")]) form.asunto.value = mapa[params.get("asunto")];
+    if (params.get("equipo")) form.mensaje.value = "Equipo: " + params.get("equipo") + "\n\n";
+    if (params.get("curso")) form.mensaje.value = "Curso: " + params.get("curso") + "\n\n";
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var cuerpo = "Nombre: " + form.nombre.value + "\nEmpresa: " + form.empresa.value + "\nTeléfono: " + form.telefono.value +
+        "\nCorreo: " + form.correo.value + "\n\n" + form.mensaje.value;
+      location.href = "mailto:ventas@bannister.cl?subject=" + encodeURIComponent(form.asunto.value + " — " + form.empresa.value) + "&body=" + encodeURIComponent(cuerpo);
+    });
+  }
+})();

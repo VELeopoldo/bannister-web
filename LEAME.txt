@@ -1,0 +1,30 @@
+SITIO WEB BANNISTER — VERSIÓN NUEVA (borrador local)
+=====================================================
+
+CÓMO VERLO
+  Haga doble clic en "index.html". Se abre en su navegador.
+  No necesita instalar nada. Este sitio NO modifica la página publicada en internet.
+
+IMPORTANTE SOBRE LAS FOTOS Y PDF
+  Por ahora las fotos, el video y los catálogos se muestran enlazados desde la página
+  actual (www.bannister.cl), por eso se necesita conexión a internet para verlos.
+  A medida que usted entregue el material nuevo, se guardará aquí:
+    assets/img/productos/   -> fotos de equipos
+    assets/docs/            -> catálogos y manuales en PDF
+  Los equipos sin foto muestran el recuadro "Foto próximamente".
+
+DÓNDE ESTÁ CADA COSA
+  index.html            Portada
+  empresa.html          Nuestra empresa
+  productos.html        Catálogo con filtros y buscador
+  producto.html         Ficha de cada equipo (se arma sola desde el catálogo)
+  servicios.html        Servicios
+  capacitaciones.html   Cursos
+  contacto.html         Contacto y soporte
+  assets/js/datos-productos.js   Lista de equipos: agregar o retirar equipos aquí
+  assets/css/estilos.css         Colores y estilos
+
+FORMULARIO DE CONTACTO
+  En esta versión, "Enviar mensaje" abre el programa de correo del visitante con el
+  mensaje listo para ventas@bannister.cl. Al subirlo al hosting se puede cambiar por
+  un envío directo.

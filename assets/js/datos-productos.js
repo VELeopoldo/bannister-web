@@ -1,0 +1,120 @@
+/*
+  CATÁLOGO DE PRODUCTOS BANNISTER
+  ------------------------------------------------------------
+  Para agregar un equipo: copie un bloque { ... } y cambie los datos.
+  Para retirar un equipo: borre su bloque.
+  - img: ruta de la foto. Las fotos nuevas van en assets/img/productos/
+         (ej: "assets/img/productos/rotalign-touch.jpg").
+         Si está vacío "", se muestra un recuadro "Foto próximamente".
+  - docs: catálogos y manuales en PDF. Los nuevos van en assets/docs/
+  - destacado: true para mostrarlo en la portada.
+*/
+var SITIO_ACTUAL = "https://www.bannister.cl/wp-content/uploads/";
+
+var CATEGORIAS = [
+  { id: "alineamiento-laser", nombre: "Alineamiento láser", marca: "Pruftechnik", resumen: "Alineación de ejes, geometría y poleas con precisión láser." },
+  { id: "ultrasonido", nombre: "Ultrasonido pasivo", marca: "UE Systems", resumen: "Detección de fugas, inspección eléctrica, rodamientos y lubricación." },
+  { id: "monitoreo", nombre: "Monitoreo de condición", marca: "Pruftechnik", resumen: "Análisis de vibraciones portátil, en línea y protección de máquinas." },
+  { id: "termografia", nombre: "Termografía", marca: "Pruftechnik", resumen: "Cámaras térmicas para inspección eléctrica y mecánica." },
+  { id: "amplificacion", nombre: "Amplificación de movimiento", marca: "RDI Technologies", resumen: "Vea el movimiento invisible de sus máquinas con video." },
+  { id: "balanceadoras", nombre: "Máquinas balanceadoras", marca: "Schenck", resumen: "Balanceadoras horizontales, verticales, estáticas y de cardanes." },
+  { id: "calentadores", nombre: "Calentadores por inducción", marca: "Pruftechnik", resumen: "Montaje seguro de rodamientos por calentamiento inductivo." },
+  { id: "radar", nombre: "Posicionamiento por radar", marca: "Symeo", resumen: "Medición de distancia y anticolisión para grúas y equipos móviles." },
+  { id: "analisis", nombre: "Análisis avanzado de señales", marca: "", resumen: "Análisis modal, ODS y vibroacústico." }
+];
+
+var PRODUCTOS = [
+  // ---------- Alineamiento láser ----------
+  { slug: "rotalign-touch", nombre: "ROTALIGN touch", cat: "alineamiento-laser", desc: "Sistema de alineación láser de ejes con pantalla táctil y conexión a la nube. Precisión y conectividad en un solo equipo.", img: SITIO_ACTUAL + "2019/05/ro-is-02.png", docs: [{ nombre: "Catálogo ROTALIGN touch", url: SITIO_ACTUAL + "2019/05/ROTALIGN-touch-Brochure.pdf" }], destacado: true },
+  { slug: "rotalign-touch-ex", nombre: "ROTALIGN touch EX", cat: "alineamiento-laser", desc: "Alineación láser de ejes certificada para atmósferas potencialmente explosivas.", img: "", docs: [] },
+  { slug: "shaftalign-touch", nombre: "SHAFTALIGN touch", cat: "alineamiento-laser", desc: "Alineación de ejes adaptable para los trabajos de alineación estándar.", img: "", docs: [] },
+  { slug: "optalign-touch", nombre: "OPTALIGN touch", cat: "alineamiento-laser", desc: "Alineación láser de ejes intuitiva y confiable.", img: "", docs: [] },
+  { slug: "geocenter", nombre: "GEOCENTER", cat: "alineamiento-laser", desc: "Alineación de calibres, cojinetes y diafragmas.", img: "", docs: [] },
+  { slug: "levalign-expert", nombre: "LEVALIGN expert", cat: "alineamiento-laser", desc: "Láser de alta potencia para medir nivelación, planitud y rectitud.", img: "", docs: [] },
+  { slug: "vibration-acceptance-check", nombre: "Vibration Acceptance Check", cat: "alineamiento-laser", desc: "Alineación con medición de vibraciones integrada para verificar la puesta en marcha.", img: "", docs: [] },
+  { slug: "alignment-reliability-center", nombre: "ALIGNMENT RELIABILITY CENTER 4.0", cat: "alineamiento-laser", desc: "Software para gestionar los datos de las mediciones de alineación.", img: "", docs: [] },
+  { slug: "ali-2-109set", nombre: "ALI 2.109set", cat: "alineamiento-laser", desc: "Soporte extrafino para espacios muy reducidos.", img: "", docs: [] },
+  { slug: "ali-2-112set", nombre: "ALI 2.112set", cat: "alineamiento-laser", desc: "Soporte de imán compacto para un montaje rápido.", img: "", docs: [] },
+  { slug: "ali-2-230", nombre: "ALI 2.230", cat: "alineamiento-laser", desc: "Dispositivo deslizante magnético para ejes que no giran.", img: "", docs: [] },
+  { slug: "ali-2-451-461", nombre: "ALI 2.451 y 2.461", cat: "alineamiento-laser", desc: "Abrazaderas universales para ejes cardán.", img: "", docs: [] },
+  { slug: "ali-2-761set", nombre: "ALI 2.761set", cat: "alineamiento-laser", desc: "Soporte de imán para acoplamientos de gran tamaño.", img: "", docs: [] },
+  { slug: "ali-2-891set", nombre: "ALI 2.891set", cat: "alineamiento-laser", desc: "Abrazaderas universales compactas.", img: "", docs: [] },
+  { slug: "lamibloc", nombre: "LAMIBLOC", cat: "alineamiento-laser", desc: "Paquetes de lainas laminadas de acero inoxidable.", img: "", docs: [] },
+  { slug: "permabloc", nombre: "PERMABLOC", cat: "alineamiento-laser", desc: "Lainas precortadas de acero inoxidable.", img: "", docs: [] },
+  { slug: "pullalign", nombre: "PULLALIGN", cat: "alineamiento-laser", desc: "Alineación de poleas con precisión láser.", img: "", docs: [] },
+
+  // ---------- Ultrasonido pasivo ----------
+  { slug: "ultraprobe-15000", nombre: "ULTRAPROBE 15000", cat: "ultrasonido", desc: "Un laboratorio de ultrasonido completo en la mano: pantalla táctil, análisis espectral, cámara y termómetro infrarrojo.", img: SITIO_ACTUAL + "2019/05/ultraprobe15000.png", docs: [{ nombre: "Catálogo ULTRAPROBE 15000", url: SITIO_ACTUAL + "2019/07/ULTRAPROBE-15000.pdf" }], destacado: true },
+  { slug: "ultraprobe-10000", nombre: "ULTRAPROBE 10000", cat: "ultrasonido", desc: "Análisis de condición: graba sonidos, almacena y gestiona los datos.", img: "", docs: [] },
+  { slug: "ultraprobe-9000", nombre: "ULTRAPROBE 9000", cat: "ultrasonido", desc: "Sistema digital de inspección, almacenamiento y recuperación de datos.", img: "", docs: [], destacado: true },
+  { slug: "ultraprobe-3000", nombre: "ULTRAPROBE 3000", cat: "ultrasonido", desc: "Herramienta digital de inspección por ultrasonido que cabe en la palma de la mano.", img: "", docs: [] },
+  { slug: "ultraprobe-2000", nombre: "ULTRAPROBE 2000", cat: "ultrasonido", desc: "Detector ultrasónico analógico con frecuencia ajustable.", img: "", docs: [] },
+  { slug: "ultraprobe-100", nombre: "ULTRAPROBE 100", cat: "ultrasonido", desc: "Detector de fugas para programas de ahorro de energía.", img: "", docs: [] },
+  { slug: "ultraprobe-401", nombre: "ULTRAPROBE 401", cat: "ultrasonido", desc: "Engrasador digital para programas de lubricación.", img: "", docs: [] },
+  { slug: "ue-spectralyzer", nombre: "UE SPECTRALYZER", cat: "ultrasonido", desc: "Optimización de programas de lubricación.", img: "", docs: [] },
+  { slug: "ultraprobe-201", nombre: "ULTRAPROBE 201 Grease Caddy", cat: "ultrasonido", desc: "Lubricación guiada por ultrasonido para evitar el exceso o la falta de grasa.", img: "", docs: [] },
+  { slug: "ultratrend-dms", nombre: "Ultratrend DMS", cat: "ultrasonido", desc: "Software para registros, informes y alarmas.", img: "", docs: [] },
+  { slug: "ultra-track-750", nombre: "ULTRA TRACK 750", cat: "ultrasonido", desc: "Detecta emisiones de alta frecuencia de los equipos en operación.", img: "", docs: [] },
+
+  // ---------- Monitoreo de condición ----------
+  { slug: "vibxpert-ii", nombre: "VIBXPERT II", cat: "monitoreo", desc: "Recolección de datos, análisis de vibraciones y balanceo en terreno.", img: "", docs: [] },
+  { slug: "vibscanner-2", nombre: "VIBSCANNER 2", cat: "monitoreo", desc: "Recolector de datos de vibración de alta velocidad, triaxial, con lector RFID y 10 horas de batería.", img: SITIO_ACTUAL + "2019/05/vibs.jpg", docs: [{ nombre: "Catálogo VIBSCANNER 2", url: SITIO_ACTUAL + "2019/05/VIBSCANNER-2-Brochure.pdf" }], destacado: true },
+  { slug: "vibscanner-2-ex", nombre: "VIBSCANNER 2 EX", cat: "monitoreo", desc: "Medición de vibraciones en lugares de trabajo peligrosos.", img: "", docs: [] },
+  { slug: "vibxpert-ii-balancer", nombre: "VIBXPERT II Balancer", cat: "monitoreo", desc: "Balanceo en terreno simple y rápido.", img: "", docs: [] },
+  { slug: "vibguard-iiot", nombre: "VIBGUARD IIoT", cat: "monitoreo", desc: "Monitoreo y diagnóstico de condición en línea.", img: "", docs: [], destacado: true },
+  { slug: "vibguard-compact", nombre: "VIBGUARD compact", cat: "monitoreo", desc: "Monitoreo en línea para grupos de máquinas individuales.", img: "", docs: [] },
+  { slug: "vibrex", nombre: "VIBREX", cat: "monitoreo", desc: "Monitoreo para la protección de máquinas.", img: "", docs: [] },
+  { slug: "vibrotector", nombre: "VIBROTECTOR", cat: "monitoreo", desc: "Transmisores de vibración para la protección de máquinas.", img: "", docs: [] },
+  { slug: "omnitrend-asset-view", nombre: "OMNITREND Asset View", cat: "monitoreo", desc: "Vista general del estado de la planta.", img: "", docs: [] },
+  { slug: "omnitrend-center", nombre: "OMNITREND Center", cat: "monitoreo", desc: "Software principal para los instrumentos portátiles de vibración.", img: "", docs: [] },
+
+  // ---------- Termografía ----------
+  { slug: "serie-e", nombre: "Serie E", cat: "termografia", desc: "Cámara térmica de nivel inicial.", img: "", docs: [] },
+  { slug: "serie-b", nombre: "Serie B", cat: "termografia", desc: "Cámara térmica portátil y fácil de usar para el trabajo diario.", img: "", docs: [] },
+  { slug: "serie-m", nombre: "Serie M", cat: "termografia", desc: "Cámara térmica avanzada con funciones completas de análisis: 384×288 px, de -20 a 550 °C, pantalla táctil de 3,5\" y 4 horas de batería.", img: SITIO_ACTUAL + "2019/08/Sin-titulo-1.png", docs: [{ nombre: "Catálogo Serie M", url: SITIO_ACTUAL + "2019/07/Serie-M-Brochure.pdf" }], destacado: true },
+  { slug: "serie-g", nombre: "Serie G", cat: "termografia", desc: "Cámara térmica profesional.", img: "", docs: [] },
+  { slug: "serie-sp", nombre: "Serie SP", cat: "termografia", desc: "Cámara térmica de alto rendimiento para expertos.", img: "", docs: [] },
+
+  // ---------- Amplificación de movimiento ----------
+  { slug: "iris-m", nombre: "IRIS M", cat: "amplificacion", desc: "Amplificación de movimiento en tiempo real hasta 500 veces, en máquinas de hasta 39.000 RPM.", img: SITIO_ACTUAL + "2020/04/Iris-M-820x1024.png", docs: [{ nombre: "Catálogo IRIS M", url: SITIO_ACTUAL + "2020/04/Iris-M-Brochure.pdf" }], destacado: true },
+  { slug: "iris-cm", nombre: "IRIS CM", cat: "amplificacion", desc: "Monitoreo continuo con amplificación de movimiento.", img: "", docs: [] },
+  { slug: "iris-mx", nombre: "IRIS MX", cat: "amplificacion", desc: "Amplificación de movimiento para máquinas de hasta 870.000 RPM.", img: "", docs: [] },
+  { slug: "iris-m-vision-stereo", nombre: "IRIS M + VISION STEREO", cat: "amplificacion", desc: "Amplificación de movimiento en tres ejes.", img: "", docs: [] },
+  { slug: "iris-m-traveller", nombre: "IRIS M TRAVELLER", cat: "amplificacion", desc: "El modelo más portátil de la línea IRIS M.", img: "", docs: [] },
+  { slug: "iris-explorer-spot", nombre: "IRIS EXPLORER SPOT PAYLOAD", cat: "amplificacion", desc: "Inspección con amplificación de movimiento montada en robot.", img: "", docs: [] },
+  { slug: "modal-amplified", nombre: "MODAL AMPLIFIED", cat: "amplificacion", desc: "Prueba y análisis modal basado en cámara.", img: "", docs: [] },
+
+  // ---------- Balanceadoras ----------
+  { slug: "pasio-50-sc", nombre: "PASIO 50 SC", cat: "balanceadoras", desc: "Balanceadora horizontal para rotores de hasta 50 kg, 600 mm de diámetro y 1.100 mm de largo.", img: SITIO_ACTUAL + "2023/06/Pasio-50.png", docs: [{ nombre: "Ficha PASIO 50 SC", url: SITIO_ACTUAL + "2019/08/Flyer-Pasio-50_SC.pdf" }], destacado: true },
+  { slug: "cab-820-smarttouch", nombre: "CAB 820 SmartTouch", cat: "balanceadoras", desc: "Unidad de medición de balanceo en dos planos con pantalla táctil, según ISO 1940.", img: SITIO_ACTUAL + "2023/06/CAB820.jpg", docs: [{ nombre: "Catálogo CAB 820", url: SITIO_ACTUAL + "2023/06/CAB820_RC1057es_c.pdf" }] },
+  { slug: "cab-920-smarttouch", nombre: "CAB 920 SmartTouch", cat: "balanceadoras", desc: "Unidad de medición de balanceo de gama alta.", img: "", docs: [] },
+  { slug: "cardano", nombre: "CARDANO", cat: "balanceadoras", desc: "Balanceadora para ejes cardán de hasta 150 kg.", img: "", docs: [] },
+  { slug: "esa-esf", nombre: "ESA / ESF", cat: "balanceadoras", desc: "Balanceadora estática para rotores de disco de hasta 20 kg.", img: "", docs: [] },
+  { slug: "hm-20-hm-30", nombre: "HM 20 – HM 30", cat: "balanceadoras", desc: "Balanceadora universal para rotores de hasta 700 kg.", img: "", docs: [] },
+  { slug: "hm-4-hm-50", nombre: "HM 4 – HM 50", cat: "balanceadoras", desc: "Balanceadora universal para rotores de hasta 8.000 kg.", img: "", docs: [] },
+  { slug: "hm-6-hm-80", nombre: "HM 6 – HM 80", cat: "balanceadoras", desc: "Balanceadora universal para rotores de hasta 8.000 kg.", img: "", docs: [] },
+  { slug: "smartbalancer", nombre: "SMARTBALANCER", cat: "balanceadoras", desc: "Instrumento de balanceo en terreno.", img: "", docs: [] },
+  { slug: "taro", nombre: "TARO", cat: "balanceadoras", desc: "Balanceadora estática para rotores de disco de hasta 3.600 kg.", img: "", docs: [] },
+  { slug: "pasio-15", nombre: "PASIO 15", cat: "balanceadoras", desc: "Balanceadora para rotores de hasta 15 kg y 350 mm de diámetro.", img: "", docs: [] },
+  { slug: "pasio-5", nombre: "PASIO 5 / 05 / 005", cat: "balanceadoras", desc: "Balanceadoras para rotores de 50 g a 5 kg.", img: "", docs: [] },
+  { slug: "150-vm-a550-svm", nombre: "150 VM a 550 SVM", cat: "balanceadoras", desc: "Balanceadora vertical automática para rotores de 5 a 100 kg.", img: "", docs: [] },
+  { slug: "distec", nombre: "DISTEC", cat: "balanceadoras", desc: "Balanceadora económica para rotores de disco de hasta 30 kg.", img: "", docs: [] },
+  { slug: "virio", nombre: "VIRIO", cat: "balanceadoras", desc: "Balanceadora vertical para rotores de 5 a 300 kg, en uno o dos planos.", img: "", docs: [] },
+  { slug: "virio-05", nombre: "VIRIO 05", cat: "balanceadoras", desc: "Balanceadora vertical para rotores de 50 g a 500 g.", img: "", docs: [] },
+
+  // ---------- Calentadores ----------
+  { slug: "eddytherm-2x", nombre: "EDDYTHERM 2X", cat: "calentadores", desc: "Calentador por inducción para rodamientos de hasta 80 kg, con brazo giratorio y 3 yugos.", img: SITIO_ACTUAL + "2019/06/EDDYTHERM2X.jpg", docs: [{ nombre: "Catálogo EDDYTHERM", url: SITIO_ACTUAL + "2019/06/EDDYTHERM-Brochure.pdf" }], destacado: true },
+  { slug: "eddytherm-portable", nombre: "EDDYTHERM Portable", cat: "calentadores", desc: "Calentador de rodamientos de alta frecuencia, liviano y portátil.", img: "", docs: [] },
+
+  // ---------- Radar ----------
+  { slug: "lpr-1d24", nombre: "LPR-1D24", cat: "radar", desc: "Sensor de distancia por radar de 8 canales.", img: "", docs: [] },
+  { slug: "lpr-1dhp-291", nombre: "LPR-1DHP-291", cat: "radar", desc: "Sensor de distancia por radar robusto en banda milimétrica.", img: "", docs: [] },
+  { slug: "lpr-1dhp-350", nombre: "LPR-1DHP-350", cat: "radar", desc: "Sensor de distancia por radar robusto, compacto y preciso.", img: "", docs: [] },
+  { slug: "symeo-collision-control", nombre: "SYMEO Collision Control Center", cat: "radar", desc: "Sistema anticolisión para grúas y objetos en movimiento.", img: "", docs: [] },
+
+  // ---------- Análisis avanzado ----------
+  { slug: "ods", nombre: "ODS", cat: "analisis", desc: "Visualización de la forma de deflexión en operación.", img: "", docs: [] },
+  { slug: "modal-operacional", nombre: "Modal operacional", cat: "analisis", desc: "Análisis de resonancias y modificaciones estructurales.", img: "", docs: [] },
+  { slug: "sdm", nombre: "SDM", cat: "analisis", desc: "Simulación de modificaciones dinámicas estructurales.", img: "", docs: [] },
+  { slug: "vibroacustico", nombre: "Vibroacústico", cat: "analisis", desc: "Análisis de ruido acústico y transmitido por la estructura.", img: "", docs: [] }
+];
