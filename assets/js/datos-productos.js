@@ -21,7 +21,7 @@ var CATEGORIAS = [
   { id: "termografia", nombre: "Termografía", marca: "Pruftechnik", resumen: "Cámaras térmicas para inspección eléctrica y mecánica." },
   { id: "amplificacion", nombre: "Amplificación de movimiento", marca: "RDI Technologies", resumen: "Vea el movimiento invisible de sus máquinas con video." },
   { id: "balanceadoras", nombre: "Máquinas balanceadoras", marca: "Schenck", resumen: "Balanceadoras horizontales, verticales, estáticas y de cardanes." },
-  { id: "calentadores", nombre: "Calentadores por inducción", marca: "Pruftechnik", resumen: "Montaje seguro de rodamientos por calentamiento inductivo." },
+  { id: "calentadores", logo: "assets/img/marca/fluke-reliability.png", nombre: "Calentadores por inducción", marca: "Pruftechnik", resumen: "Montaje seguro de rodamientos por calentamiento inductivo." },
   { id: "radar", nombre: "Posicionamiento por radar", marca: "Symeo", resumen: "Medición de distancia y anticolisión para grúas y equipos móviles." },
   { id: "analisis", nombre: "Análisis avanzado de señales", marca: "", resumen: "Análisis modal, ODS y vibroacústico." }
 ];
