@@ -9,6 +9,7 @@
   - docs: catálogos y manuales en PDF. Los nuevos van en assets/docs/
   - destacado: true para mostrarlo en la portada.
   - Opcionales: galeria (más fotos), caracteristicas (lista), specs (tabla [dato, valor]),
+    paquetes (lista de { nombre, items }),
     nuevo: true (etiqueta "Nuevo"), alias (direcciones antiguas que llevan a este equipo).
 */
 var SITIO_ACTUAL = "https://www.bannister.cl/wp-content/uploads/";
@@ -39,8 +40,17 @@ var PRODUCTOS = [
       "Hasta 14 trenes de máquina, múltiples acoplamientos y alineación de ejes cardánicos instalados.",
       "Diagnóstico de pata coja, simulador de movimiento, medición de vibraciones y tendencias en vivo.",
       "Informes personalizables, envío directo por correo y calculadora de retorno de la inversión.",
+      "Barrido continuo, multipunto y modo de pasada: mantiene la precisión aun con rotación limitada del eje.",
+      "Factor de calidad y desviación estándar que confirman la estabilidad de cada medición.",
+      "Posprocesamiento por edición de puntos y reproducción en video de las mediciones.",
       "Conexión a la nube con el software ARC 4.0.",
-      "Cuatro paquetes de funciones (Starter, Starter Plus, Advanced y Expert), ampliables en terreno."
+      "Cuatro paquetes de funciones, ampliables en terreno."
+    ],
+    paquetes: [
+      { nombre: "Starter", items: ["Corrección de pata coja", "Reloj activo de 8 puntos", "Modo estático y con varios apoyos", "Acoplamientos Short-Flex y espaciador", "Tolerancias, factor de calidad y desviación estándar", "Crecimiento térmico y objetivos de acoplamiento", "Alineación vertical", "Barrido continuo y multipunto", "Modo de pasada y eje cardán"] },
+      { nombre: "Starter Plus", items: ["Todo lo de Starter", "Live Move horizontal y vertical", "Simulador de movimiento", "Vertical avanzado con VertiSweep", "Diagnóstico de pata coja"] },
+      { nombre: "Advanced", items: ["Todo lo de Starter Plus", "Medición in situ de ejes cardán", "Modos Intelli", "Medición de vibraciones"] },
+      { nombre: "Expert", items: ["Todo lo de Advanced", "Trenes de hasta 14 máquinas", "Alineación de acoplamiento múltiple", "Tendencias en tiempo real (Live Trend)"] }
     ],
     specs: [
       ["Tableta", "8\" WXGA 1280×800, Gorilla Glass, procesador de 8 núcleos, 4 GB RAM / 64 GB"],
@@ -70,9 +80,16 @@ var PRODUCTOS = [
       "Modos de medición de barrido continuo y multipunto, para ejes acoplados y desacoplados.",
       "Medición de trenes de hasta 3 máquinas en un solo proceso.",
       "Pata coja, crecimiento térmico, tolerancias y alineación vertical.",
+      "Reloj activo de 8 puntos y alertas automáticas cuando una medición está fuera de rango.",
+      "Factor de calidad y desviación estándar para verificar cada resultado al instante.",
       "Informes personalizables y calculadora de retorno de la inversión.",
       "Conexión a la nube con el software ARC 4.0.",
-      "Tres paquetes de funciones (Starter, Advanced y Expert), ampliables en terreno."
+      "Plataforma preparada para futuras actualizaciones: tres paquetes de funciones ampliables en terreno."
+    ],
+    paquetes: [
+      { nombre: "Starter", items: ["Live Move horizontal y vertical", "Corrección de pata coja", "Reloj activo de 8 puntos", "Factor de calidad y desviación estándar", "Modo estático y con varios apoyos"] },
+      { nombre: "Advanced", items: ["Todo lo de Starter", "Acoplamiento espaciador", "Crecimiento térmico y objetivos de acoplamiento", "Alineación vertical"] },
+      { nombre: "Expert", items: ["Todo lo de Advanced", "Trenes de 3 máquinas", "Barrido continuo y multipunto", "Posprocesamiento por edición de puntos", "Reproducción en video de las mediciones"] }
     ],
     specs: [
       ["Tableta", "8\" WXGA 1280×800, Gorilla Glass, procesador de 8 núcleos, 4 GB RAM / 64 GB"],

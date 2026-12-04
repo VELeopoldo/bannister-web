@@ -236,3 +236,9 @@ a.tarjeta:hover { box-shadow: var(--sombra); transform: translateY(-3px); border
 .nuevo { display: inline-block; background: var(--acento); color: #fff; font-size: .68rem; letter-spacing: .08em; padding: 2px 8px; border-radius: 999px; margin-left: 6px; vertical-align: middle; }
 .ficha > div:first-child { position: sticky; top: 100px; }
 @media (max-width: 800px) { .ficha > div:first-child { position: static; } }
+
+/* Paquetes de funciones */
+.paquetes { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-bottom: 24px; }
+.paquete { border: 1px solid var(--linea); border-top: 3px solid var(--acento); border-radius: var(--radio); padding: 14px 16px; background: #fff; }
+.paquete strong { font-family: var(--fuente-tit); font-size: 1.05rem; color: var(--azul); }
+.paquete ul { margin: 8px 0 0; padding-left: 1.1em; color: var(--texto-suave); font-size: .9rem; }
