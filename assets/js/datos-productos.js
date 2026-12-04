@@ -9,7 +9,7 @@
   - docs: catálogos y manuales en PDF. Los nuevos van en assets/docs/
   - destacado: true para mostrarlo en la portada.
   - Opcionales: galeria (más fotos), caracteristicas (lista), specs (tabla [dato, valor]),
-    paquetes (lista de { nombre, items }), caracTitulo (título de la lista de características),
+    paquetes (lista de { nombre, items }), caracTitulo (título de la lista de características), texto (párrafos extra),
     nuevo: true (etiqueta "Nuevo"), alias (direcciones antiguas que llevan a este equipo).
 */
 var SITIO_ACTUAL = "https://www.bannister.cl/wp-content/uploads/";
@@ -132,7 +132,25 @@ var PRODUCTOS = [
       "Introducción y computación del tipo de cojinete al seleccionar el modo de medición"
     ],
     docs: [{ nombre: "Catálogo ALIGNMENT RELIABILITY CENTER 4.0", url: "assets/docs/alignment-reliability-center/arc-4-catalogo.pdf" }] },
-  { slug: "geocenter", nombre: "GEOCENTER", cat: "alineamiento-laser", desc: "Sistema de centrado de orificio, planitud, rectitud y nivelación.", img: "", docs: [] },
+  { slug: "geocenter", nombre: "GEOCENTER", cat: "alineamiento-laser", desc: "Sistema de centrado de orificio, planitud, rectitud y nivelación.",
+    img: "assets/img/productos/geocenter.jpg",
+    texto: [
+      "En el diseño, todas las líneas y niveles de una máquina o de su cimentación son perfectamente rectos y planos. En la realidad, el calor, el frío, la humedad y las fuerzas mecánicas generan desviaciones geométricas entre superficies, raíles y cimientos.",
+      "Con el software GEO CENTER estas desviaciones se miden y visualizan de forma clara, rápida y sencilla. Los datos de los equipos láser Pruftechnik se transfieren por Bluetooth directamente a un computador con GEO CENTER instalado."
+    ],
+    caracTitulo: "Aplicaciones de medición",
+    caracteristicas: [
+      "Rectitud de cualquier superficie, raíl, guía o agujero de la máquina",
+      "Planitud de cualquier superficie, mesa o cimiento de máquina",
+      "Nivelación de las mitades de la máquina",
+      "Verticalidad de ejes verticales o superficies de máquina",
+      "Paralelismo de superficies o raíles de máquina",
+      "Perpendicularidad de cualquier par de superficies o componentes de máquina",
+      "Plantillas de medición individuales y niveles de medición definidos libremente",
+      "Resultados en modelos 2D y 3D a color e informes PDF personalizables",
+      "Versión de prueba gratuita para medición y visualización"
+    ],
+    docs: [] },
   { slug: "levalign-expert", nombre: "LEVALIGN expert", cat: "alineamiento-laser", desc: "Láser de alta potencia para medir nivelación, planitud y rectitud.", img: "", docs: [] },
   { slug: "ali-2-109set", nombre: "ALI 2.109set", cat: "alineamiento-laser", desc: "Soporte extrafino para espacios muy reducidos.", img: "", docs: [] },
   { slug: "ali-2-112set", nombre: "ALI 2.112set", cat: "alineamiento-laser", desc: "Soporte de imán compacto para un montaje rápido.", img: "", docs: [] },
