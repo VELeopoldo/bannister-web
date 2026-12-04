@@ -68,7 +68,7 @@ var PRODUCTOS = [
       { nombre: "Especificaciones de la tableta", url: "assets/docs/rotalign-elite/rotalign-elite-tableta-especificaciones-es.pdf" },
       { nombre: "Guía rápida", url: "assets/docs/rotalign-elite/rotalign-elite-guia-rapida-en.pdf" }
     ], destacado: true },
-  { slug: "rotalign-touch-ex", nombre: "ROTALIGN touch EX", cat: "alineamiento-laser", desc: "Alineación láser de ejes certificada para atmósferas potencialmente explosivas.", img: "", docs: [] },
+  { slug: "rotalign-touch-ex", nombre: "ROTALIGN touch EX", cat: "alineamiento-laser", desc: "Alineación láser de ejes certificada para atmósferas potencialmente explosivas.", img: "assets/img/productos/rotalign-touch-ex.jpg", docs: [] },
   { slug: "rotalign-core", alias: ["shaftalign-touch"], nombre: "ROTALIGN Core", cat: "alineamiento-laser", nuevo: true,
     desc: "Alineación láser de ejes para maquinaria estándar y tareas diarias, con la tecnología de láser único y doble detector de la serie ROTALIGN. Se maneja en tres pasos: dimensiones, medición y resultados.",
     img: "assets/img/productos/rotalign-core.jpg",
