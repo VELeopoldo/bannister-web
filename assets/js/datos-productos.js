@@ -90,7 +90,6 @@ var PRODUCTOS = [
     ], destacado: true },
   { slug: "geocenter", nombre: "GEOCENTER", cat: "alineamiento-laser", desc: "Sistema de centrado de orificio, planitud, rectitud y nivelación.", img: "", docs: [] },
   { slug: "levalign-expert", nombre: "LEVALIGN expert", cat: "alineamiento-laser", desc: "Láser de alta potencia para medir nivelación, planitud y rectitud.", img: "", docs: [] },
-  { slug: "vibration-acceptance-check", nombre: "Vibration Acceptance Check", cat: "alineamiento-laser", desc: "Alineación con medición de vibraciones integrada para verificar la puesta en marcha.", img: "", docs: [] },
   { slug: "alignment-reliability-center", nombre: "ALIGNMENT RELIABILITY CENTER 4.0", cat: "alineamiento-laser", desc: "Software para gestionar los datos de las mediciones de alineación.", img: "", docs: [] },
   { slug: "ali-2-109set", nombre: "ALI 2.109set", cat: "alineamiento-laser", desc: "Soporte extrafino para espacios muy reducidos.", img: "", docs: [] },
   { slug: "ali-2-112set", nombre: "ALI 2.112set", cat: "alineamiento-laser", desc: "Soporte de imán compacto para un montaje rápido.", img: "", docs: [] },
