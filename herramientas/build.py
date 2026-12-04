@@ -28,6 +28,8 @@ def cabecera(activo, titulo, descripcion):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/estilos.css">
+<link rel="icon" type="image/png" href="assets/img/marca/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/marca/apple-touch-icon.png">
 </head>
 <body>
 <div class="barra-sup"><div class="contenedor">
@@ -37,7 +39,7 @@ def cabecera(activo, titulo, descripcion):
 </div></div>
 <header class="cabecera"><div class="contenedor">
   <a class="logo" href="index.html" aria-label="Bannister, inicio">
-    <span class="logo-texto">BANNISTER<small>MANTENIMIENTO PREDICTIVO</small></span>
+    <img src="assets/img/marca/logo-bannister.png" alt="Bannister" width="54" height="55">
   </a>
   <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   <ul class="menu">{items}<li><a class="btn btn-primario" href="contacto.html">Contacto</a></li></ul>
@@ -49,7 +51,7 @@ PIE = """</main>
 <footer class="pie"><div class="contenedor">
   <div class="pie-grilla">
     <div>
-      <span class="logo-texto">BANNISTER</span>
+      <img class="logo-pie" src="assets/img/marca/logo-bannister-blanco.png" alt="Bannister" width="72" height="73">
       <p style="margin-top:14px">Más de 25 años entregando tecnología, servicios y capacitación para el mantenimiento predictivo en Chile.</p>
     </div>
     <div><h4>Sitio</h4><ul>
