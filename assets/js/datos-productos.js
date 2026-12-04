@@ -31,7 +31,7 @@ var PRODUCTOS = [
   { slug: "rotalign-elite", alias: ["rotalign-touch"], nombre: "ROTALIGN Elite", cat: "alineamiento-laser", nuevo: true,
     desc: "El sucesor del ROTALIGN touch. Alineación láser de ejes adaptativa con tecnología de láser único y dos detectores, que entrega resultados precisos incluso con desalineaciones extremas, en máquinas horizontales, verticales y con ejes cardán.",
     img: "assets/img/productos/rotalign-elite.jpg",
-    galeria: ["assets/img/productos/rotalign-elite-terreno.jpg", "assets/img/productos/rotalign-elite-tableta.jpg"],
+    galeria: ["assets/img/productos/rotalign-elite-terreno.jpg", "assets/img/productos/rotalign-elite-tableta.jpg", "assets/img/productos/rotalign-elite-tecnico.jpg", "assets/img/productos/rotalign-elite-acoplamiento.jpg", "assets/img/productos/rotalign-elite-kit.jpg"],
     caracteristicas: [
       "Láser único con dos detectores de alta definición: un solo sensor, montaje más simple y rápido.",
       "Medición «Freeze-Frame» que mantiene la precisión a largas distancias y con desalineación extrema.",
