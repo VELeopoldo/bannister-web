@@ -36,7 +36,7 @@ var PRODUCTOS = [
       "Medición «Freeze-Frame» que mantiene la precisión a largas distancias y con desalineación extrema.",
       "Movimiento en vivo simultáneo en los planos vertical y horizontal.",
       "Active Situational Intelligence (ASI): guía al usuario y filtra errores por vibración o giro irregular.",
-      "Máquinas de hasta 14 trenes, varios acoplamientos y ejes cardán in situ.",
+      "Hasta 14 trenes de máquina, múltiples acoplamientos y alineación de ejes cardánicos instalados.",
       "Diagnóstico de pata coja, simulador de movimiento, medición de vibraciones y tendencias en vivo.",
       "Informes personalizables, envío directo por correo y calculadora de retorno de la inversión.",
       "Conexión a la nube con el software ARC 4.0.",
