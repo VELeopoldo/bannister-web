@@ -59,7 +59,35 @@ var PRODUCTOS = [
       { nombre: "Guía rápida", url: "assets/docs/rotalign-elite/rotalign-elite-guia-rapida-en.pdf" }
     ], destacado: true },
   { slug: "rotalign-touch-ex", nombre: "ROTALIGN touch EX", cat: "alineamiento-laser", desc: "Alineación láser de ejes certificada para atmósferas potencialmente explosivas.", img: "", docs: [] },
-  { slug: "shaftalign-touch", nombre: "SHAFTALIGN touch", cat: "alineamiento-laser", desc: "Alineación de ejes adaptable para los trabajos de alineación estándar.", img: "", docs: [] },
+  { slug: "rotalign-core", alias: ["shaftalign-touch"], nombre: "ROTALIGN Core", cat: "alineamiento-laser", nuevo: true,
+    desc: "El reemplazo del SHAFTALIGN touch. Alineación láser de ejes para maquinaria estándar y tareas diarias, con la tecnología de láser único y doble detector de la serie ROTALIGN. Se maneja en tres pasos: dimensiones, medición y resultados.",
+    img: "assets/img/productos/rotalign-core.jpg",
+    galeria: ["assets/img/productos/rotalign-core-terreno.jpg", "assets/img/productos/rotalign-core-uso.jpg"],
+    caracteristicas: [
+      "Láser único con dos detectores de alta definición: un solo sensor, montaje más simple y rápido.",
+      "Medición «Freeze-Frame» que entrega resultados precisos incluso con desalineaciones extremas.",
+      "Movimiento en vivo simultáneo en los planos vertical y horizontal.",
+      "Modos de medición de barrido continuo y multipunto, para ejes acoplados y desacoplados.",
+      "Medición de trenes de hasta 3 máquinas en un solo proceso.",
+      "Pata coja, crecimiento térmico, tolerancias y alineación vertical.",
+      "Informes personalizables y calculadora de retorno de la inversión.",
+      "Conexión a la nube con el software ARC 4.0.",
+      "Tres paquetes de funciones (Starter, Advanced y Expert), ampliables en terreno."
+    ],
+    specs: [
+      ["Tableta", "8\" WXGA 1280×800, Gorilla Glass, procesador de 8 núcleos, 4 GB RAM / 64 GB"],
+      ["Autonomía", "Hasta 11 horas (batería de 6.100 mAh, carga USB-C)"],
+      ["Conectividad", "Wi-Fi 6, Bluetooth 5.1, RFID integrado"],
+      ["Protección", "IP65, prueba de caída de 1,2 m"],
+      ["Temperatura de operación", "-20 °C a 50 °C"],
+      ["Peso de la tableta", "930 g"]
+    ],
+    docs: [
+      { nombre: "Datos técnicos ROTALIGN Core", url: "assets/docs/rotalign-core/rotalign-core-datos-tecnicos-es.pdf" },
+      { nombre: "Folleto ROTALIGN Core y Elite", url: "assets/docs/rotalign-elite/rotalign-core-elite-folleto-es.pdf" },
+      { nombre: "Especificaciones de la tableta", url: "assets/docs/rotalign-core/rotalign-core-tableta-especificaciones-es.pdf" },
+      { nombre: "Guía rápida", url: "assets/docs/rotalign-core/rotalign-core-guia-rapida.pdf" }
+    ], destacado: true },
   { slug: "optalign-touch", nombre: "OPTALIGN touch", cat: "alineamiento-laser", desc: "Alineación láser de ejes intuitiva y confiable.", img: "", docs: [] },
   { slug: "geocenter", nombre: "GEOCENTER", cat: "alineamiento-laser", desc: "Alineación de calibres, cojinetes y diafragmas.", img: "", docs: [] },
   { slug: "levalign-expert", nombre: "LEVALIGN expert", cat: "alineamiento-laser", desc: "Láser de alta potencia para medir nivelación, planitud y rectitud.", img: "", docs: [] },
