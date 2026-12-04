@@ -88,7 +88,6 @@ var PRODUCTOS = [
       { nombre: "Especificaciones de la tableta", url: "assets/docs/rotalign-core/rotalign-core-tableta-especificaciones-es.pdf" },
       { nombre: "Guía rápida", url: "assets/docs/rotalign-core/rotalign-core-guia-rapida.pdf" }
     ], destacado: true },
-  { slug: "optalign-touch", nombre: "OPTALIGN touch", cat: "alineamiento-laser", desc: "Alineación láser de ejes intuitiva y confiable.", img: "", docs: [] },
   { slug: "geocenter", nombre: "GEOCENTER", cat: "alineamiento-laser", desc: "Alineación de calibres, cojinetes y diafragmas.", img: "", docs: [] },
   { slug: "levalign-expert", nombre: "LEVALIGN expert", cat: "alineamiento-laser", desc: "Láser de alta potencia para medir nivelación, planitud y rectitud.", img: "", docs: [] },
   { slug: "vibration-acceptance-check", nombre: "Vibration Acceptance Check", cat: "alineamiento-laser", desc: "Alineación con medición de vibraciones integrada para verificar la puesta en marcha.", img: "", docs: [] },
