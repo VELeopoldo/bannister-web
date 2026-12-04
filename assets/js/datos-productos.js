@@ -86,7 +86,7 @@ var PRODUCTOS = [
   { slug: "rotalign-core", alias: ["shaftalign-touch"], nombre: "ROTALIGN Core", cat: "alineamiento-laser", nuevo: true,
     desc: "Alineación láser de ejes para maquinaria estándar y tareas diarias, con la tecnología de láser único y doble detector de la serie ROTALIGN. Se maneja en tres pasos: dimensiones, medición y resultados.",
     img: "assets/img/productos/rotalign-core.jpg",
-    galeria: ["assets/img/productos/rotalign-core-terreno.jpg", "assets/img/productos/rotalign-core-uso.jpg"],
+    galeria: ["assets/img/productos/rotalign-core-kit.jpg", "assets/img/productos/rotalign-core-sensor-rojo.jpg", "assets/img/productos/rotalign-core-sensor-amarillo.jpg", "assets/img/productos/rotalign-core-terreno.jpg", "assets/img/productos/rotalign-core-uso.jpg"],
     caracteristicas: [
       "Láser único con dos detectores de alta definición: un solo sensor, montaje más simple y rápido.",
       "Medición «Freeze-Frame» que entrega resultados precisos incluso con desalineaciones extremas.",
