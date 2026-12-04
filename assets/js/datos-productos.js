@@ -150,7 +150,16 @@ var PRODUCTOS = [
       "Resultados en modelos 2D y 3D a color e informes PDF personalizables",
       "Versión de prueba gratuita para medición y visualización"
     ],
-    docs: [] },
+    specs: [
+      ["Versión de software", "GEO CENTER 1.0"],
+      ["Transferencia de datos", "Bluetooth, desde los sistemas láser Pruftechnik"],
+      ["Equipo requerido", "Computador portátil o PC con GEO CENTER instalado"],
+      ["Visualización", "Modelos 2D y 3D a color"],
+      ["Informes", "PDF personalizables"],
+      ["Versión demo", "Abrir mediciones, configurar y medir con todos los métodos, ver resultados 2D y 3D"],
+      ["Versión completa", "Agrega guardado y exportación de mediciones e informes para cada usuario"]
+    ],
+    docs: [ { nombre: "Datos técnicos GEOCENTER", url: "assets/docs/geocenter/geocenter-datos-tecnicos.pdf" } ] },
   { slug: "levalign-expert", nombre: "LEVALIGN expert", cat: "alineamiento-laser", desc: "Láser de alta potencia para medir nivelación, planitud y rectitud.", img: "", docs: [] },
   { slug: "ali-2-109set", nombre: "ALI 2.109set", cat: "alineamiento-laser", desc: "Soporte extrafino para espacios muy reducidos.", img: "", docs: [] },
   { slug: "ali-2-112set", nombre: "ALI 2.112set", cat: "alineamiento-laser", desc: "Soporte de imán compacto para un montaje rápido.", img: "", docs: [] },
