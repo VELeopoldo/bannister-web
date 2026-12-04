@@ -244,3 +244,8 @@ a.tarjeta:hover { box-shadow: var(--sombra); transform: translateY(-3px); border
 .paquete ul { margin: 8px 0 0; padding-left: 1.1em; color: var(--texto-suave); font-size: .9rem; }
 
 .logo-pie { height: 72px; width: auto; margin-bottom: 16px; }
+
+/* Logos de marca */
+.logo-marca-mini { height: 22px; width: auto; display: inline-block; vertical-align: middle; border-radius: 2px; }
+.logo-marca-grupo { height: 30px; width: auto; display: inline-block; vertical-align: middle; border-radius: 3px; }
+.logo-marca-ficha { height: 48px; width: auto; display: block; margin-bottom: 14px; border-radius: 3px; }

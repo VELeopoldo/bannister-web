@@ -15,9 +15,9 @@
 var SITIO_ACTUAL = "https://www.bannister.cl/wp-content/uploads/";
 
 var CATEGORIAS = [
-  { id: "alineamiento-laser", nombre: "Alineamiento láser", marca: "Pruftechnik", resumen: "Alineación de ejes, geometría y poleas con precisión láser." },
+  { id: "alineamiento-laser", logo: "assets/img/marca/fluke-reliability.png", nombre: "Alineamiento láser", marca: "Pruftechnik", resumen: "Alineación de ejes, geometría y poleas con precisión láser." },
   { id: "ultrasonido", nombre: "Ultrasonido pasivo", marca: "UE Systems", resumen: "Detección de fugas, inspección eléctrica, rodamientos y lubricación." },
-  { id: "monitoreo", nombre: "Monitoreo de condición", marca: "Pruftechnik", resumen: "Análisis de vibraciones portátil, en línea y protección de máquinas." },
+  { id: "monitoreo", logo: "assets/img/marca/fluke-reliability.png", nombre: "Monitoreo de condición", marca: "Pruftechnik", resumen: "Análisis de vibraciones portátil, en línea y protección de máquinas." },
   { id: "termografia", nombre: "Termografía", marca: "Pruftechnik", resumen: "Cámaras térmicas para inspección eléctrica y mecánica." },
   { id: "amplificacion", nombre: "Amplificación de movimiento", marca: "RDI Technologies", resumen: "Vea el movimiento invisible de sus máquinas con video." },
   { id: "balanceadoras", nombre: "Máquinas balanceadoras", marca: "Schenck", resumen: "Balanceadoras horizontales, verticales, estáticas y de cardanes." },

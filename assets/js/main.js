@@ -26,6 +26,7 @@
   }, true);
 
   function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function logoMarca(c, clase) { return c.logo ? '<img class="' + clase + '" src="' + esc(c.logo) + '" alt="' + esc(c.marca || c.nombre) + '">' : ''; }
   function cat(id) { return (window.CATEGORIAS || []).find(function (c) { return c.id === id; }) || { nombre: "", marca: "" }; }
 
   function tarjetaProducto(p) {
@@ -33,7 +34,7 @@
     var foto = p.img ? '<img src="' + esc(p.img) + '" alt="' + esc(p.nombre) + '" loading="lazy" data-respaldo>' : SIN_FOTO;
     return '<a class="tarjeta" href="producto.html?p=' + encodeURIComponent(p.slug) + '">' +
       '<div class="tarjeta-img">' + foto + '</div>' +
-      '<div class="tarjeta-cuerpo"><div class="marca">' + esc(c.marca || c.nombre) + (p.nuevo ? ' <span class="nuevo">Nuevo</span>' : '') + '</div>' +
+      '<div class="tarjeta-cuerpo"><div class="marca">' + (c.logo ? logoMarca(c, "logo-marca-mini") : esc(c.marca || c.nombre)) + (p.nuevo ? ' <span class="nuevo">Nuevo</span>' : '') + '</div>' +
       '<h3>' + esc(p.nombre) + '</h3><p>' + esc(p.desc) + '</p><span class="mas">Ver equipo</span></div></a>';
   }
   window.BANNISTER_TARJETA = tarjetaProducto;
@@ -50,7 +51,7 @@
     cats.innerHTML = CATEGORIAS.map(function (c, i) {
       var n = PRODUCTOS.filter(function (p) { return p.cat === c.id; }).length;
       return '<a class="cat-tarjeta" href="productos.html#' + c.id + '"><span class="num">' + String(i + 1).padStart(2, "0") + '</span>' +
-        '<h3>' + esc(c.nombre) + '</h3><p>' + esc(c.resumen) + '</p><span class="marca">' + esc(c.marca ? c.marca + " · " : "") + n + ' equipos</span></a>';
+        '<h3>' + esc(c.nombre) + '</h3><p>' + esc(c.resumen) + '</p><span class="marca">' + (c.logo ? logoMarca(c, "logo-marca-mini") + ' ' : esc(c.marca ? c.marca + " · " : "")) + n + ' equipos</span></a>';
     }).join("");
   }
 
@@ -75,7 +76,7 @@
         });
         total += lista.length;
         if (!lista.length) return "";
-        return '<section class="grupo-cat" id="g-' + c.id + '"><h2>' + esc(c.nombre) + (c.marca ? ' <small>' + esc(c.marca) + '</small>' : '') + '</h2>' +
+        return '<section class="grupo-cat" id="g-' + c.id + '"><h2>' + esc(c.nombre) + (c.logo ? ' ' + logoMarca(c, "logo-marca-grupo") : (c.marca ? ' <small>' + esc(c.marca) + '</small>' : '')) + '</h2>' +
           '<div class="grilla">' + lista.map(tarjetaProducto).join("") + '</div></section>';
       }).join("");
       catalogo.innerHTML = html || '<p class="aviso">No encontramos equipos con esa búsqueda. Escríbanos y le ayudamos a encontrar la solución adecuada.</p>';
@@ -119,7 +120,7 @@
       ? '<h3>Paquetes de funciones</h3><div class="paquetes">' + p.paquetes.map(function (k) { return '<div class="paquete"><strong>' + esc(k.nombre) + '</strong><ul>' + k.items.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join("") + '</ul></div>'; }).join("") + '</div>' : '';
     ficha.innerHTML =
       '<div><div class="ficha-img">' + (p.img ? '<img id="foto-principal" src="' + esc(p.img) + '" alt="' + esc(p.nombre) + '" data-respaldo>' : SIN_FOTO) + '</div>' + galeria + '</div>' +
-      '<div><div class="marca">' + esc(c.marca ? c.marca + " · " : "") + esc(c.nombre) + (p.nuevo ? ' <span class="nuevo">Nuevo</span>' : '') + '</div><h2>' + esc(p.nombre) + '</h2>' +
+      '<div>' + logoMarca(c, "logo-marca-ficha") + '<div class="marca">' + esc(c.marca && !c.logo ? c.marca + " · " : "") + esc(c.nombre) + (p.nuevo ? ' <span class="nuevo">Nuevo</span>' : '') + '</div><h2>' + esc(p.nombre) + '</h2>' +
       '<p class="desc">' + esc(p.desc) + '</p>' + carac + paquetes + specs + '<h3>Catálogos y manuales</h3>' + docs +
       '<div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-primario" href="contacto.html?asunto=cotizacion&equipo=' + encodeURIComponent(p.nombre) + '">Solicitar cotización</a>' +
       '<a class="btn btn-borde" href="contacto.html?asunto=demo&equipo=' + encodeURIComponent(p.nombre) + '">Agendar demostración</a></div></div>';
