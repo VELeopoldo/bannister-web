@@ -33,7 +33,7 @@
     var foto = p.img ? '<img src="' + esc(p.img) + '" alt="' + esc(p.nombre) + '" loading="lazy" data-respaldo>' : SIN_FOTO;
     return '<a class="tarjeta" href="producto.html?p=' + encodeURIComponent(p.slug) + '">' +
       '<div class="tarjeta-img">' + foto + '</div>' +
-      '<div class="tarjeta-cuerpo"><div class="marca">' + esc(c.marca || c.nombre) + '</div>' +
+      '<div class="tarjeta-cuerpo"><div class="marca">' + esc(c.marca || c.nombre) + (p.nuevo ? ' <span class="nuevo">Nuevo</span>' : '') + '</div>' +
       '<h3>' + esc(p.nombre) + '</h3><p>' + esc(p.desc) + '</p><span class="mas">Ver equipo</span></div></a>';
   }
   window.BANNISTER_TARJETA = tarjetaProducto;
@@ -96,11 +96,10 @@
   var ficha = document.getElementById("ficha");
   if (ficha && window.PRODUCTOS) {
     var slug = new URLSearchParams(location.search).get("p");
-    var p = PRODUCTOS.find(function (x) { return x.slug === slug; });
+    var p = PRODUCTOS.find(function (x) { return x.slug === slug || (x.alias || []).indexOf(slug) !== -1; });
     if (!p) {
       ficha.innerHTML = '<p class="aviso">No encontramos este equipo. <a href="productos.html">Volver al catálogo</a></p>';
-      return;
-    }
+    } else {
     var c = cat(p.cat);
     document.title = p.nombre + " | Bannister";
     document.getElementById("ficha-titulo").textContent = p.nombre;
@@ -108,15 +107,30 @@
     var docs = (p.docs || []).length
       ? '<ul class="docs">' + p.docs.map(function (d) { return '<li><a href="' + esc(d.url) + '" target="_blank" rel="noopener"><span class="pdf">PDF</span>' + esc(d.nombre) + '</a></li>'; }).join("") + '</ul>'
       : '<p class="aviso">El catálogo y el manual de este equipo estarán disponibles pronto. Solicítelos y se los enviamos.</p>';
+    var fotos = [p.img].concat(p.galeria || []).filter(Boolean);
+    var galeria = fotos.length > 1
+      ? '<div class="miniaturas">' + fotos.map(function (f, i) { return '<button type="button" class="mini' + (i === 0 ? ' activa' : '') + '" data-src="' + esc(f) + '" aria-label="Ver foto ' + (i + 1) + '"><img src="' + esc(f) + '" alt="" data-respaldo></button>'; }).join("") + '</div>'
+      : '';
+    var carac = (p.caracteristicas || []).length
+      ? '<h3>Características principales</h3><ul class="lista-check">' + p.caracteristicas.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join("") + '</ul>' : '';
+    var specs = (p.specs || []).length
+      ? '<h3>Datos técnicos</h3><table class="specs">' + p.specs.map(function (r) { return '<tr><th>' + esc(r[0]) + '</th><td>' + esc(r[1]) + '</td></tr>'; }).join("") + '</table>' : '';
     ficha.innerHTML =
-      '<div class="ficha-img">' + (p.img ? '<img src="' + esc(p.img) + '" alt="' + esc(p.nombre) + '" data-respaldo>' : SIN_FOTO) + '</div>' +
-      '<div><div class="marca">' + esc(c.marca ? c.marca + " · " : "") + esc(c.nombre) + '</div><h2>' + esc(p.nombre) + '</h2>' +
-      '<p class="desc">' + esc(p.desc) + '</p><h3>Catálogos y manuales</h3>' + docs +
+      '<div><div class="ficha-img">' + (p.img ? '<img id="foto-principal" src="' + esc(p.img) + '" alt="' + esc(p.nombre) + '" data-respaldo>' : SIN_FOTO) + '</div>' + galeria + '</div>' +
+      '<div><div class="marca">' + esc(c.marca ? c.marca + " · " : "") + esc(c.nombre) + (p.nuevo ? ' <span class="nuevo">Nuevo</span>' : '') + '</div><h2>' + esc(p.nombre) + '</h2>' +
+      '<p class="desc">' + esc(p.desc) + '</p>' + carac + specs + '<h3>Catálogos y manuales</h3>' + docs +
       '<div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-primario" href="contacto.html?asunto=cotizacion&equipo=' + encodeURIComponent(p.nombre) + '">Solicitar cotización</a>' +
       '<a class="btn btn-borde" href="contacto.html?asunto=demo&equipo=' + encodeURIComponent(p.nombre) + '">Agendar demostración</a></div></div>';
+    ficha.addEventListener("click", function (e) {
+      var b = e.target.closest(".mini"); if (!b) return;
+      var f = document.getElementById("foto-principal"); if (f) f.src = b.dataset.src;
+      ficha.querySelectorAll(".mini").forEach(function (m) { m.classList.toggle("activa", m === b); });
+    });
 
     var rel = document.getElementById("relacionados");
     if (rel) rel.innerHTML = PRODUCTOS.filter(function (x) { return x.cat === p.cat && x.slug !== p.slug; }).slice(0, 4).map(tarjetaProducto).join("");
+
+    }
   }
 
   // Formulario de contacto: abre el correo del visitante con el mensaje listo

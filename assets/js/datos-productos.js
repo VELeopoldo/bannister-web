@@ -4,10 +4,12 @@
   Para agregar un equipo: copie un bloque { ... } y cambie los datos.
   Para retirar un equipo: borre su bloque.
   - img: ruta de la foto. Las fotos nuevas van en assets/img/productos/
-         (ej: "assets/img/productos/rotalign-touch.jpg").
+         (ej: "assets/img/productos/rotalign-elite.jpg").
          Si está vacío "", se muestra un recuadro "Foto próximamente".
   - docs: catálogos y manuales en PDF. Los nuevos van en assets/docs/
   - destacado: true para mostrarlo en la portada.
+  - Opcionales: galeria (más fotos), caracteristicas (lista), specs (tabla [dato, valor]),
+    nuevo: true (etiqueta "Nuevo"), alias (direcciones antiguas que llevan a este equipo).
 */
 var SITIO_ACTUAL = "https://www.bannister.cl/wp-content/uploads/";
 
@@ -25,7 +27,38 @@ var CATEGORIAS = [
 
 var PRODUCTOS = [
   // ---------- Alineamiento láser ----------
-  { slug: "rotalign-touch", nombre: "ROTALIGN touch", cat: "alineamiento-laser", desc: "Sistema de alineación láser de ejes con pantalla táctil y conexión a la nube. Precisión y conectividad en un solo equipo.", img: SITIO_ACTUAL + "2019/05/ro-is-02.png", docs: [{ nombre: "Catálogo ROTALIGN touch", url: SITIO_ACTUAL + "2019/05/ROTALIGN-touch-Brochure.pdf" }], destacado: true },
+  { slug: "rotalign-elite", alias: ["rotalign-touch"], nombre: "ROTALIGN Elite", cat: "alineamiento-laser", nuevo: true,
+    desc: "El sucesor del ROTALIGN touch. Alineación láser de ejes adaptativa con tecnología de láser único y dos detectores, que entrega resultados precisos incluso con desalineaciones extremas, en máquinas horizontales, verticales y con ejes cardán.",
+    img: "assets/img/productos/rotalign-elite.jpg",
+    galeria: ["assets/img/productos/rotalign-elite-terreno.jpg", "assets/img/productos/rotalign-elite-tableta.jpg"],
+    caracteristicas: [
+      "Láser único con dos detectores de alta definición: un solo sensor, montaje más simple y rápido.",
+      "Medición «Freeze-Frame» que mantiene la precisión a largas distancias y con desalineación extrema.",
+      "Movimiento en vivo simultáneo en los planos vertical y horizontal.",
+      "Active Situational Intelligence (ASI): guía al usuario y filtra errores por vibración o giro irregular.",
+      "Máquinas de hasta 14 trenes, varios acoplamientos y ejes cardán in situ.",
+      "Diagnóstico de pata coja, simulador de movimiento, medición de vibraciones y tendencias en vivo.",
+      "Informes personalizables, envío directo por correo y calculadora de retorno de la inversión.",
+      "Conexión a la nube con el software ARC 4.0.",
+      "Cuatro paquetes de funciones (Starter, Starter Plus, Advanced y Expert), ampliables en terreno."
+    ],
+    specs: [
+      ["Tableta", "8\" WXGA 1280×800, Gorilla Glass, procesador de 8 núcleos, 4 GB RAM / 64 GB"],
+      ["Autonomía", "Hasta 11 horas (batería de 6.100 mAh, carga USB-C)"],
+      ["Conectividad", "Wi-Fi 6, Bluetooth 5.1, RFID integrado"],
+      ["Protección", "IP65, prueba de caída de 1,2 m"],
+      ["Temperatura de operación", "-20 °C a 50 °C"],
+      ["Cámara", "13 MP con flash LED (trasera) y 5 MP (frontal)"],
+      ["Peso de la tableta", "930 g"]
+    ],
+    docs: [
+      { nombre: "Catálogo ROTALIGN Elite (Bannister 2026)", url: "assets/docs/rotalign-elite/rotalign-elite-catalogo.pdf" },
+      { nombre: "Datos técnicos (español)", url: "assets/docs/rotalign-elite/rotalign-elite-datos-tecnicos-es.pdf" },
+      { nombre: "Folleto ROTALIGN Core y Elite (español)", url: "assets/docs/rotalign-elite/rotalign-core-elite-folleto-es.pdf" },
+      { nombre: "Especificaciones de la tableta (español)", url: "assets/docs/rotalign-elite/rotalign-elite-tableta-especificaciones-es.pdf" },
+      { nombre: "Guía rápida (inglés)", url: "assets/docs/rotalign-elite/rotalign-elite-guia-rapida-en.pdf" },
+      { nombre: "Manual de usuario (inglés)", url: "assets/docs/rotalign-elite/rotalign-elite-manual-usuario-en.pdf" }
+    ], destacado: true },
   { slug: "rotalign-touch-ex", nombre: "ROTALIGN touch EX", cat: "alineamiento-laser", desc: "Alineación láser de ejes certificada para atmósferas potencialmente explosivas.", img: "", docs: [] },
   { slug: "shaftalign-touch", nombre: "SHAFTALIGN touch", cat: "alineamiento-laser", desc: "Alineación de ejes adaptable para los trabajos de alineación estándar.", img: "", docs: [] },
   { slug: "optalign-touch", nombre: "OPTALIGN touch", cat: "alineamiento-laser", desc: "Alineación láser de ejes intuitiva y confiable.", img: "", docs: [] },
