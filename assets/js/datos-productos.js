@@ -52,12 +52,11 @@ var PRODUCTOS = [
       ["Peso de la tableta", "930 g"]
     ],
     docs: [
-      { nombre: "Catálogo ROTALIGN Elite (Bannister 2026)", url: "assets/docs/rotalign-elite/rotalign-elite-catalogo.pdf" },
-      { nombre: "Datos técnicos (español)", url: "assets/docs/rotalign-elite/rotalign-elite-datos-tecnicos-es.pdf" },
-      { nombre: "Folleto ROTALIGN Core y Elite (español)", url: "assets/docs/rotalign-elite/rotalign-core-elite-folleto-es.pdf" },
-      { nombre: "Especificaciones de la tableta (español)", url: "assets/docs/rotalign-elite/rotalign-elite-tableta-especificaciones-es.pdf" },
-      { nombre: "Guía rápida (inglés)", url: "assets/docs/rotalign-elite/rotalign-elite-guia-rapida-en.pdf" },
-      { nombre: "Manual de usuario (inglés)", url: "assets/docs/rotalign-elite/rotalign-elite-manual-usuario-en.pdf" }
+      { nombre: "Catálogo ROTALIGN Elite", url: "assets/docs/rotalign-elite/rotalign-elite-catalogo.pdf" },
+      { nombre: "Datos técnicos", url: "assets/docs/rotalign-elite/rotalign-elite-datos-tecnicos-es.pdf" },
+      { nombre: "Folleto ROTALIGN Core y Elite", url: "assets/docs/rotalign-elite/rotalign-core-elite-folleto-es.pdf" },
+      { nombre: "Especificaciones de la tableta", url: "assets/docs/rotalign-elite/rotalign-elite-tableta-especificaciones-es.pdf" },
+      { nombre: "Guía rápida", url: "assets/docs/rotalign-elite/rotalign-elite-guia-rapida-en.pdf" }
     ], destacado: true },
   { slug: "rotalign-touch-ex", nombre: "ROTALIGN touch EX", cat: "alineamiento-laser", desc: "Alineación láser de ejes certificada para atmósferas potencialmente explosivas.", img: "", docs: [] },
   { slug: "shaftalign-touch", nombre: "SHAFTALIGN touch", cat: "alineamiento-laser", desc: "Alineación de ejes adaptable para los trabajos de alineación estándar.", img: "", docs: [] },
