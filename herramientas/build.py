@@ -236,10 +236,7 @@ SERV = [
     ("vibraciones", "Análisis de vibraciones", "2019/07/vibraciones-768x496.jpg",
      "Diagnóstico de la condición de maquinaria rotativa: motores, bombas, ventiladores, compresores, decantadores y más.",
      ["Rutas de monitoreo periódico", "Diagnóstico de desbalance, desalineación y rodamientos"]),
-    ("vibraciones-avanzado", "Análisis de vibraciones avanzado (ODS)", "2019/07/ODS-768x496.jpg",
-     "Análisis de forma de deflexión en operación (ODS) y análisis modal para resolver problemas de resonancia y vibraciones estructurales.",
-     ["ODS y análisis modal", "Recomendaciones de modificación estructural"]),
-    ("calibraciones", "Calibraciones", "2019/07/calibraciones-768x496.jpg",
+    ("calibraciones", "Certificación de dispositivos", "2019/07/calibraciones-768x496.jpg",
      "Gestionamos la calibración de los equipos que vendemos y que requieren calibración de fábrica, para que sus mediciones sigan siendo confiables.",
      ["Equipos Pruftechnik, UE Systems y otros", "Certificado de calibración"]),
 ]
@@ -250,7 +247,7 @@ serv_html = "".join(f"""
   <a class="btn btn-primario" href="contacto.html?asunto=cotizacion&equipo={t}">Solicitar este servicio</a></div>
 </article>""" for i, t, img, d, li in SERV)
 SERVICIOS = cabecera("servicios.html", "Servicios | Bannister",
-    "Servicios de alineamiento láser, análisis de vibraciones, termografía, ultrasonido, amplificación de movimiento y calibración en Chile.") + \
+    "Servicios de alineamiento láser, análisis de vibraciones, termografía, ultrasonido, amplificación de movimiento y certificación de dispositivos en Chile.") + \
     pagina_cab("Servicios", "Ingeniería de mantenimiento en terreno, realizada por especialistas con los mejores equipos del mercado.", "Servicios") + \
     f'<section class="seccion"><div class="contenedor">{serv_html}</div></section>' + CTA + PIE
 
