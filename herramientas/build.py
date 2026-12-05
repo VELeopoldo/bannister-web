@@ -138,7 +138,7 @@ INDEX = cabecera("index.html", "Bannister | Tecnología para el mantenimiento pr
     <div><h3>Representación exclusiva</h3><p>Marcas líderes mundiales con respaldo de fábrica y repuestos originales.</p></div>
     <div><h3>Servicios en terreno</h3><p>Alineación, vibraciones, termografía y ultrasonido realizados por especialistas.</p></div>
     <div><h3>Capacitación certificada</h3><p>Cursos según ISO 18436 en su planta o en nuestras oficinas.</p></div>
-    <div><h3>Soporte y calibración</h3><p>Calibración de equipos y soporte técnico local en Santiago.</p></div>
+    <div><h3>Soporte y certificación</h3><p>Certificación de dispositivos y soporte técnico local en Santiago.</p></div>
   </div>
 </div></section>
 
@@ -237,8 +237,8 @@ SERV = [
      "Diagnóstico de la condición de maquinaria rotativa: motores, bombas, ventiladores, compresores, decantadores y más.",
      ["Rutas de monitoreo periódico", "Diagnóstico de desbalance, desalineación y rodamientos"]),
     ("calibraciones", "Certificación de dispositivos", "2019/07/calibraciones-768x496.jpg",
-     "Gestionamos la calibración de los equipos que vendemos y que requieren calibración de fábrica, para que sus mediciones sigan siendo confiables.",
-     ["Equipos Pruftechnik, UE Systems y otros", "Certificado de calibración"]),
+     "Gestionamos la certificación de los dispositivos que vendemos y que requieren certificación de fábrica, para que sus mediciones sigan siendo confiables.",
+     ["Equipos Pruftechnik, UE Systems y otros", "Certificado de cada dispositivo"]),
 ]
 serv_html = "".join(f"""
 <article class="servicio" id="{i}">
