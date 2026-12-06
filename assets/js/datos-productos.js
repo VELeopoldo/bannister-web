@@ -301,7 +301,7 @@ var PRODUCTOS = [
       ["Peso (versión estándar)", "38 kg"]
     ],
     docs: [{ nombre: "Catálogo EDDYTHERM", url: SITIO_ACTUAL + "2019/06/EDDYTHERM-Brochure.pdf" }], destacado: true },
-  { slug: "eddytherm-portable", nombre: "EDDYTHERM Portable", cat: "calentadores", desc: "Calentador por inducción portátil para rodamientos pequeños, de hasta 10 kg.", img: "",
+  { slug: "eddytherm-portable", nombre: "EDDYTHERM Portable", cat: "calentadores", desc: "Calentador por inducción portátil para rodamientos pequeños, de hasta 10 kg.", img: "assets/img/productos/eddytherm-portable.jpg",
     texto: [
       "Pruftechnik no solo suministra sistemas de alineación de primer nivel, sino también las herramientas adecuadas de calentamiento por inducción para montar rodamientos en ejes. El calentamiento por inducción aporta seguridad, eficiencia y ahorro de energía.",
       "EDDYTHERM Portable sirve para todos los rodamientos y piezas con un diámetro interior mínimo de 20 mm y un peso de hasta 10 kg. La temperatura máxima de 180 °C protege los rodamientos contra el sobrecalentamiento y los daños. La pieza se coloca sobre la superficie calefactora en forma de cono, y la regulación integrada de tiempo y temperatura asegura un calentamiento uniforme.",
