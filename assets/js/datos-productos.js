@@ -15,7 +15,7 @@
 var SITIO_ACTUAL = "https://www.bannister.cl/wp-content/uploads/";
 
 var CATEGORIAS = [
-  { id: "alineamiento-laser", logo: "assets/img/marca/fluke-reliability.png", nombre: "Alineamiento láser", marca: "Pruftechnik", resumen: "Alineación de ejes, geometría y poleas con precisión láser." },
+  { id: "alineamiento-laser", logo: "assets/img/marca/fluke-reliability.png", nombre: "Alineamiento láser", marca: "Pruftechnik", resumen: "Alineación de ejes, geometría y poleas con precisión láser.", subsecciones: [{ id: "accesorios", nombre: "Accesorios y lainas" }] },
   { id: "ultrasonido", nombre: "Ultrasonido pasivo", marca: "UE Systems", resumen: "Detección de fugas, inspección eléctrica, rodamientos y lubricación." },
   { id: "monitoreo", logo: "assets/img/marca/fluke-reliability.png", nombre: "Monitoreo de condición", marca: "Pruftechnik", resumen: "Análisis de vibraciones portátil, en línea y protección de máquinas." },
   { id: "termografia", nombre: "Termografía", marca: "Pruftechnik", resumen: "Cámaras térmicas para inspección eléctrica y mecánica." },
@@ -201,14 +201,14 @@ var PRODUCTOS = [
       ["Sensor: peso", "0,62 kg"]
     ],
     docs: [] },
-  { slug: "ali-2-109set", nombre: "ALI 2.109set", cat: "alineamiento-laser", desc: "Soporte extrafino para espacios muy reducidos.", img: "", docs: [] },
-  { slug: "ali-2-112set", nombre: "ALI 2.112set", cat: "alineamiento-laser", desc: "Soporte de imán compacto para un montaje rápido.", img: "", docs: [] },
-  { slug: "ali-2-230", nombre: "ALI 2.230", cat: "alineamiento-laser", desc: "Dispositivo deslizante magnético para ejes que no giran.", img: "", docs: [] },
-  { slug: "ali-2-451-461", nombre: "ALI 2.451 y 2.461", cat: "alineamiento-laser", desc: "Abrazaderas universales para ejes cardán.", img: "", docs: [] },
-  { slug: "ali-2-761set", nombre: "ALI 2.761set", cat: "alineamiento-laser", desc: "Soporte de imán para acoplamientos de gran tamaño.", img: "", docs: [] },
-  { slug: "ali-2-891set", nombre: "ALI 2.891set", cat: "alineamiento-laser", desc: "Abrazaderas universales compactas.", img: "", docs: [] },
-  { slug: "lamibloc", nombre: "LAMIBLOC", cat: "alineamiento-laser", desc: "Paquetes de lainas laminadas de acero inoxidable.", img: "", docs: [] },
-  { slug: "permabloc", nombre: "PERMABLOC", cat: "alineamiento-laser", desc: "Lainas precortadas de acero inoxidable.", img: "", docs: [] },
+  { slug: "ali-2-109set", sub: "accesorios", nombre: "ALI 2.109set", cat: "alineamiento-laser", desc: "Soporte extrafino para espacios muy reducidos.", img: "", docs: [] },
+  { slug: "ali-2-112set", sub: "accesorios", nombre: "ALI 2.112set", cat: "alineamiento-laser", desc: "Soporte de imán compacto para un montaje rápido.", img: "", docs: [] },
+  { slug: "ali-2-230", sub: "accesorios", nombre: "ALI 2.230", cat: "alineamiento-laser", desc: "Dispositivo deslizante magnético para ejes que no giran.", img: "", docs: [] },
+  { slug: "ali-2-451-461", sub: "accesorios", nombre: "ALI 2.451 y 2.461", cat: "alineamiento-laser", desc: "Abrazaderas universales para ejes cardán.", img: "", docs: [] },
+  { slug: "ali-2-761set", sub: "accesorios", nombre: "ALI 2.761set", cat: "alineamiento-laser", desc: "Soporte de imán para acoplamientos de gran tamaño.", img: "", docs: [] },
+  { slug: "ali-2-891set", sub: "accesorios", nombre: "ALI 2.891set", cat: "alineamiento-laser", desc: "Abrazaderas universales compactas.", img: "", docs: [] },
+  { slug: "lamibloc", sub: "accesorios", nombre: "LAMIBLOC", cat: "alineamiento-laser", desc: "Paquetes de lainas laminadas de acero inoxidable.", img: "", docs: [] },
+  { slug: "permabloc", sub: "accesorios", nombre: "PERMABLOC", cat: "alineamiento-laser", desc: "Lainas precortadas de acero inoxidable.", img: "", docs: [] },
 
   // ---------- Ultrasonido pasivo ----------
   { slug: "ultraprobe-15000", nombre: "ULTRAPROBE 15000", cat: "ultrasonido", desc: "Un laboratorio de ultrasonido completo en la mano: pantalla táctil, análisis espectral, cámara y termómetro infrarrojo.", img: SITIO_ACTUAL + "2019/05/ultraprobe15000.png", docs: [{ nombre: "Catálogo ULTRAPROBE 15000", url: SITIO_ACTUAL + "2019/07/ULTRAPROBE-15000.pdf" }], destacado: true },

@@ -77,7 +77,11 @@
         total += lista.length;
         if (!lista.length) return "";
         return '<section class="grupo-cat" id="g-' + c.id + '"><h2>' + esc(c.nombre) + (c.logo ? ' ' + logoMarca(c, "logo-marca-grupo") : (c.marca ? ' <small>' + esc(c.marca) + '</small>' : '')) + '</h2>' +
-          '<div class="grilla">' + lista.map(tarjetaProducto).join("") + '</div></section>';
+          '<div class="grilla">' + lista.filter(function (p) { return !p.sub; }).map(tarjetaProducto).join("") + '</div>' +
+          (c.subsecciones || []).map(function (sc) {
+            var sl = lista.filter(function (p) { return p.sub === sc.id; });
+            return sl.length ? '<h3 class="subgrupo" id="' + c.id + '-' + sc.id + '">' + esc(sc.nombre) + '</h3><div class="grilla">' + sl.map(tarjetaProducto).join("") + '</div>' : '';
+          }).join("") + '</section>';
       }).join("");
       catalogo.innerHTML = html || '<p class="aviso">No encontramos equipos con esa búsqueda. Escríbanos y le ayudamos a encontrar la solución adecuada.</p>';
       contador.textContent = total + (total === 1 ? " equipo" : " equipos");

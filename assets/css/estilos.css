@@ -143,6 +143,7 @@ a.tarjeta:hover { box-shadow: var(--sombra); transform: translateY(-3px); border
 .contador { color: var(--texto-suave); font-size: .9rem; margin-bottom: 18px; }
 .grupo-cat { margin-bottom: 56px; }
 .grupo-cat h2 { font-size: 1.6rem; display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.grupo-cat .subgrupo { font-size: 1.2rem; margin: 40px 0 16px; padding-top: 24px; border-top: 1px solid var(--borde, #e2e6ec); }
 .grupo-cat h2 small { font-size: .85rem; font-weight: 500; color: var(--texto-suave); font-family: var(--fuente); }
 
 /* Ficha de producto */
