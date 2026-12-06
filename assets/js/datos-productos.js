@@ -131,6 +131,7 @@ var PRODUCTOS = [
       "Introducción y computación del tipo de cojinete al seleccionar el modo de medición"
     ],
     docs: [{ nombre: "Catálogo ALIGNMENT RELIABILITY CENTER 4.0", url: "assets/docs/alignment-reliability-center/arc-4-catalogo.pdf" }] },
+  { slug: "pullalign", nombre: "PULLALIGN", cat: "alineamiento-laser", desc: "Alineación de poleas con precisión láser.", img: "", docs: [] },
   { slug: "geocenter", nombre: "GEOCENTER", cat: "alineamiento-laser", desc: "Sistema de centrado de orificio, planitud, rectitud y nivelación.",
     img: "assets/img/productos/geocenter.jpg",
     texto: [
@@ -208,7 +209,6 @@ var PRODUCTOS = [
   { slug: "ali-2-891set", nombre: "ALI 2.891set", cat: "alineamiento-laser", desc: "Abrazaderas universales compactas.", img: "", docs: [] },
   { slug: "lamibloc", nombre: "LAMIBLOC", cat: "alineamiento-laser", desc: "Paquetes de lainas laminadas de acero inoxidable.", img: "", docs: [] },
   { slug: "permabloc", nombre: "PERMABLOC", cat: "alineamiento-laser", desc: "Lainas precortadas de acero inoxidable.", img: "", docs: [] },
-  { slug: "pullalign", nombre: "PULLALIGN", cat: "alineamiento-laser", desc: "Alineación de poleas con precisión láser.", img: "", docs: [] },
 
   // ---------- Ultrasonido pasivo ----------
   { slug: "ultraprobe-15000", nombre: "ULTRAPROBE 15000", cat: "ultrasonido", desc: "Un laboratorio de ultrasonido completo en la mano: pantalla táctil, análisis espectral, cámara y termómetro infrarrojo.", img: SITIO_ACTUAL + "2019/05/ultraprobe15000.png", docs: [{ nombre: "Catálogo ULTRAPROBE 15000", url: SITIO_ACTUAL + "2019/07/ULTRAPROBE-15000.pdf" }], destacado: true },
