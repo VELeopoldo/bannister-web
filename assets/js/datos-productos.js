@@ -270,7 +270,37 @@ var PRODUCTOS = [
   { slug: "virio-05", nombre: "VIRIO 05", cat: "balanceadoras", desc: "Balanceadora vertical para rotores de 50 g a 500 g.", img: "", docs: [] },
 
   // ---------- Calentadores ----------
-  { slug: "eddytherm-2x", nombre: "EDDYTHERM 2X", cat: "calentadores", desc: "Calentador por inducción para rodamientos de hasta 80 kg, con brazo giratorio y 3 yugos.", img: SITIO_ACTUAL + "2019/06/EDDYTHERM2X.jpg", docs: [{ nombre: "Catálogo EDDYTHERM", url: SITIO_ACTUAL + "2019/06/EDDYTHERM-Brochure.pdf" }], destacado: true },
+  { slug: "eddytherm-2x", nombre: "EDDYTHERM 2X", cat: "calentadores", desc: "Sistema de calentamiento por inducción para rodamientos y piezas pequeñas y medianas, de hasta 80 kg.",
+    img: "assets/img/productos/eddytherm-2x.jpg",
+    texto: [
+      "EDDYTHERM 2x calienta por inducción piezas de trabajo y rodamientos de hasta 80 kg, hasta una temperatura de 240 °C. Está disponible en versiones de 200 a 575 V, 50/60 Hz.",
+      "En pocos minutos, el rodamiento se precalienta de forma segura, se expande y se desliza sin esfuerzo sobre el eje. Al enfriarse recupera su tamaño original, logrando el ajuste preciso deseado. Las tolerancias y propiedades del material se conservan, sin pasos de trabajo adicionales.",
+      "EDDYTHERM solo calienta la pieza de trabajo, no la herramienta. El calentamiento por inducción aporta seguridad, eficiencia y ahorro de energía."
+    ],
+    caracteristicas: [
+      "Calentamiento por inducción de rodamientos pequeños y medianos",
+      "Para piezas y rodamientos de hasta 80 kg",
+      "Sin sobrecalentamiento gracias al sensor de temperatura magnético, con un máximo de 240 °C (sin recocido)",
+      "Solo calienta la pieza, no la herramienta",
+      "Versiones disponibles de 200 a 575 V, 50/60 Hz"
+    ],
+    specs: [
+      ["Voltaje", "110 a 575 V, 50/60 Hz"],
+      ["Consumo de potencia", "Máx. 4,6 kVA"],
+      ["Peso de la pieza", "Menos de 80 kg"],
+      ["Ancho de la pieza", "Diámetro interior mayor a 20 mm, exterior menor a 400 mm"],
+      ["Protección contra sobrecarga térmica", "Sí"],
+      ["Temperatura", "Menos de 250 °C"],
+      ["Precisión de temperatura", "±3 °C"],
+      ["Ajuste de tiempo", "0 a 60 min"],
+      ["Magnetismo residual después del calentamiento", "Menos de 2 A/cm"],
+      ["Reducción de potencia", "Sí"],
+      ["Indicación de errores", "Sí"],
+      ["Dimensiones", "420 x 280 x 420 mm"],
+      ["Distancia entre columnas", "120 mm"],
+      ["Peso (versión estándar)", "38 kg"]
+    ],
+    docs: [{ nombre: "Catálogo EDDYTHERM", url: SITIO_ACTUAL + "2019/06/EDDYTHERM-Brochure.pdf" }], destacado: true },
   { slug: "eddytherm-portable", nombre: "EDDYTHERM Portable", cat: "calentadores", desc: "Calentador de rodamientos de alta frecuencia, liviano y portátil.", img: "", docs: [] },
 
   // ---------- Radar ----------
