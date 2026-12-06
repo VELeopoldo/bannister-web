@@ -301,7 +301,36 @@ var PRODUCTOS = [
       ["Peso (versión estándar)", "38 kg"]
     ],
     docs: [{ nombre: "Catálogo EDDYTHERM", url: SITIO_ACTUAL + "2019/06/EDDYTHERM-Brochure.pdf" }], destacado: true },
-  { slug: "eddytherm-portable", nombre: "EDDYTHERM Portable", cat: "calentadores", desc: "Calentador de rodamientos de alta frecuencia, liviano y portátil.", img: "", docs: [] },
+  { slug: "eddytherm-portable", nombre: "EDDYTHERM Portable", cat: "calentadores", desc: "Calentador por inducción portátil para rodamientos pequeños, de hasta 10 kg.", img: "",
+    texto: [
+      "Pruftechnik no solo suministra sistemas de alineación de primer nivel, sino también las herramientas adecuadas de calentamiento por inducción para montar rodamientos en ejes. El calentamiento por inducción aporta seguridad, eficiencia y ahorro de energía.",
+      "EDDYTHERM Portable sirve para todos los rodamientos y piezas con un diámetro interior mínimo de 20 mm y un peso de hasta 10 kg. La temperatura máxima de 180 °C protege los rodamientos contra el sobrecalentamiento y los daños. La pieza se coloca sobre la superficie calefactora en forma de cono, y la regulación integrada de tiempo y temperatura asegura un calentamiento uniforme.",
+      "En pocos minutos, el rodamiento se precalienta, se expande y se desliza sin esfuerzo sobre el eje. Al enfriarse recupera su tamaño original, logrando el ajuste preciso deseado. Las tolerancias y propiedades del material se conservan, y solo se calienta la pieza de trabajo, no la herramienta."
+    ],
+    caracteristicas: [
+      "Calentador por inducción portátil para rodamientos pequeños",
+      "Se puede llevar a donde se necesite",
+      "Para diámetros interiores desde 20 mm",
+      "Peso máximo de la pieza: 10 kg",
+      "Calienta los rodamientos hasta un máximo de 180 °C, sin recocido",
+      "Solo calienta la pieza de trabajo, no la herramienta"
+    ],
+    specs: [
+      ["Voltaje", "100 a 230 V, 50/60 Hz"],
+      ["Consumo de potencia", "Máx. 1,5 kVA"],
+      ["Peso de la pieza", "Menos de 10 kg"],
+      ["Ancho de la pieza", "Diámetro interior mayor a 20 mm, exterior menor a 160 mm"],
+      ["Protección contra sobrecarga térmica", "Sí"],
+      ["Temperatura", "Menos de 180 °C"],
+      ["Precisión de temperatura", "±3 °C"],
+      ["Ajuste de tiempo", "0 a 10 min"],
+      ["Magnetismo residual después del calentamiento", "Menos de 2 A/cm"],
+      ["Reducción de potencia", "Sí"],
+      ["Indicación de errores", "Sí"],
+      ["Dimensiones", "340 x 250 x 121 mm"],
+      ["Peso (versión estándar)", "3,5 kg"]
+    ],
+    docs: [{ nombre: "Catálogo EDDYTHERM", url: SITIO_ACTUAL + "2019/06/EDDYTHERM-Brochure.pdf" }] },
 
   // ---------- Radar ----------
   { slug: "lpr-1d24", nombre: "LPR-1D24", cat: "radar", desc: "Sensor de distancia por radar de 8 canales.", img: "", docs: [] },
