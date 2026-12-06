@@ -22,8 +22,7 @@ var CATEGORIAS = [
   { id: "amplificacion", nombre: "Amplificación de movimiento", marca: "RDI Technologies", resumen: "Vea el movimiento invisible de sus máquinas con video." },
   { id: "balanceadoras", nombre: "Máquinas balanceadoras", marca: "Schenck", resumen: "Balanceadoras horizontales, verticales, estáticas y de cardanes." },
   { id: "calentadores", logo: "assets/img/marca/fluke-reliability.png", nombre: "Calentadores por inducción", marca: "Pruftechnik", resumen: "Montaje seguro de rodamientos por calentamiento inductivo." },
-  { id: "radar", nombre: "Posicionamiento por radar", marca: "Symeo", resumen: "Medición de distancia y anticolisión para grúas y equipos móviles." },
-  { id: "analisis", nombre: "Análisis avanzado de señales", marca: "", resumen: "Análisis modal, ODS y vibroacústico." }
+  { id: "radar", nombre: "Posicionamiento por radar", marca: "Symeo", resumen: "Medición de distancia y anticolisión para grúas y equipos móviles." }
 ];
 
 var PRODUCTOS = [
@@ -279,10 +278,4 @@ var PRODUCTOS = [
   { slug: "lpr-1dhp-291", nombre: "LPR-1DHP-291", cat: "radar", desc: "Sensor de distancia por radar robusto en banda milimétrica.", img: "", docs: [] },
   { slug: "lpr-1dhp-350", nombre: "LPR-1DHP-350", cat: "radar", desc: "Sensor de distancia por radar robusto, compacto y preciso.", img: "", docs: [] },
   { slug: "symeo-collision-control", nombre: "SYMEO Collision Control Center", cat: "radar", desc: "Sistema anticolisión para grúas y objetos en movimiento.", img: "", docs: [] },
-
-  // ---------- Análisis avanzado ----------
-  { slug: "ods", nombre: "ODS", cat: "analisis", desc: "Visualización de la forma de deflexión en operación.", img: "", docs: [] },
-  { slug: "modal-operacional", nombre: "Modal operacional", cat: "analisis", desc: "Análisis de resonancias y modificaciones estructurales.", img: "", docs: [] },
-  { slug: "sdm", nombre: "SDM", cat: "analisis", desc: "Simulación de modificaciones dinámicas estructurales.", img: "", docs: [] },
-  { slug: "vibroacustico", nombre: "Vibroacústico", cat: "analisis", desc: "Análisis de ruido acústico y transmitido por la estructura.", img: "", docs: [] }
 ];

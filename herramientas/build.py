@@ -108,7 +108,7 @@ INDEX = cabecera("index.html", "Bannister | Tecnología para el mantenimiento pr
     </div>
     <div class="hero-datos">
       <div><strong>+25</strong><span>años de experiencia</span></div>
-      <div><strong>9</strong><span>líneas de productos</span></div>
+      <div><strong>8</strong><span>líneas de productos</span></div>
       <div><strong>ISO 18436</strong><span>cursos certificados</span></div>
     </div>
   </div>
