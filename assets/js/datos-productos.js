@@ -200,7 +200,7 @@ var PRODUCTOS = [
       ["Sensor: dimensiones", "214 x 70 x 40 mm"],
       ["Sensor: peso", "0,62 kg"]
     ],
-    docs: [] },
+    docs: [ { nombre: "Catálogo LEVALIGN expert", url: "assets/docs/levalign-expert/levalign-expert-catalogo.pdf" } ] },
   { slug: "ali-2-109set", sub: "accesorios", nombre: "ALI 2.109set", cat: "alineamiento-laser", desc: "Soporte extrafino para espacios muy reducidos.", img: "", docs: [] },
   { slug: "ali-2-112set", sub: "accesorios", nombre: "ALI 2.112set", cat: "alineamiento-laser", desc: "Soporte de imán compacto para un montaje rápido.", img: "", docs: [] },
   { slug: "ali-2-230", sub: "accesorios", nombre: "ALI 2.230", cat: "alineamiento-laser", desc: "Dispositivo deslizante magnético para ejes que no giran.", img: "", docs: [] },
