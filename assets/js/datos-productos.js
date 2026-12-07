@@ -330,7 +330,18 @@ var PRODUCTOS = [
       ["Venta", "Por unidad. Si ninguno de los ejes puede girar, se requieren 2 piezas"]
     ],
     docs: [{ nombre: "Catálogo abrazadera magnética deslizante ALI 2.230", url: "assets/docs/abrazadera-deslizante/ali-2-230-abrazadera-magnetica-deslizante.pdf" }] },
-  { slug: "ali-2-451-461", sub: "accesorios", nombre: "Abrazaderas cardánicas", cat: "alineamiento-laser", desc: "Abrazaderas universales para ejes cardán.", img: "", docs: [] },
+  { slug: "ali-2-451-461", sub: "accesorios", nombre: "Abrazaderas cardánicas", cat: "alineamiento-laser", desc: "Dispositivos de sujeción universales para ejes cardán.", img: "",
+    texto: [
+      "Dispositivos de sujeción universales compactos para la fijación rápida y estable de componentes de medición.",
+      "Este dispositivo de sujeción universal contiene todo lo que se necesita para la fijación rápida y estable de los componentes de medición. Es adecuado para todos los ejes y acoplamientos con un diámetro de entre aprox. 15 mm y 200 mm / 5/8″ y 7 7/8″. Los dispositivos de sujeción se suministran y se transportan premontados, por lo que pueden emplearse rápidamente en cualquier momento."
+    ],
+    caracteristicas: [
+      "Previamente montado para el uso inmediato",
+      "Fijación en el árbol de máquina en menos de un minuto",
+      "La cadena estándar es adecuada para diámetros de ejes y de acoplamientos de entre aprox. 15 mm y 200 mm / 5/8″ y 7 7/8″",
+      "Piezas de recambio inmediatamente disponibles"
+    ],
+    docs: [] },
   { slug: "ali-2-761set", sub: "accesorios", nombre: "ALI 2.761set", cat: "alineamiento-laser", desc: "Abrazadera magnética para acoplamientos de gran tamaño.", img: "", docs: [] },
   { slug: "lamibloc", sub: "accesorios", nombre: "LAMIBLOC", cat: "alineamiento-laser", desc: "Lainas laminadas de acero inoxidable para alineación de máquinas.",
     img: "assets/img/productos/lamibloc.jpg",
