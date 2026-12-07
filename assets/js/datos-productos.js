@@ -796,7 +796,15 @@ var PRODUCTOS = [
       ["Software", "Ultratrend DMS 6.0 o superior"]
     ],
     docs: [{ nombre: "Catálogo 4SITE", url: "assets/docs/ultraprobe/4site-catalogo.pdf" }] },
-  { slug: "ultratrend-dms", nombre: "Ultratrend DMS", cat: "ultrasonido", desc: "Software para registros, informes y alarmas.", img: "", docs: [] },
+  { slug: "ultratrend-dms", nombre: "Ultratrend DMS", cat: "ultrasonido",
+    desc: "Software para registros, informes y alarmas.",
+    img: "assets/img/productos/ultratrend-dms.jpg",
+    galeria: ["assets/img/productos/ultratrend-dms-2.jpg"],
+    texto: [
+      "Ultratrend DMS es un software de organización de datos para la creación y mantenimiento de bases de datos que se aplican a todas las aplicaciones básicas realizadas por los modelos Ultraprobe 401, 3000, 9000, 10.000 y 15.000. Los usuarios pueden seleccionar controles genéricos, rodamientos, fugas, válvulas, vapor y aplicaciones eléctricas.",
+      "El sistema de administración de datos permite almacenar y organizar los registros, proveer informes, alarmas y gráficos. Los usuarios serán capaces de transmitir datos desde el Ultraprobe a una computadora y viceversa a través de una conexión USB, por tarjeta Compact Flash (Ultraprobe 10.000) o mediante una tarjeta SD (Ultraprobe 401, 10000SD y 15.000)."
+    ],
+    sinCatalogo: true, docs: [] },
   { slug: "ue-spectralyzer", nombre: "UE SPECTRALYZER", cat: "ultrasonido",
     desc: "Software analizador de espectro: crea una imagen visual del sonido.",
     img: "assets/img/productos/ue-spectralyzer.jpg",
