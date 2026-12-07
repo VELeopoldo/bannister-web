@@ -356,7 +356,8 @@ var PRODUCTOS = [
       { nombre: "Alineación de ejes cardánicos", url: "assets/docs/abrazaderas-cardanicas/alineacion-ejes-cardanicos.pdf" },
       { nombre: "Catálogo abrazaderas cardánicas", url: "assets/docs/abrazaderas-cardanicas/abrazaderas-cardanicas-catalogo.pdf" }
     ] },
-  { slug: "ali-2-761set", sub: "accesorios", nombre: "Abrazadera magnética para orificios", cat: "alineamiento-laser", desc: "Abrazadera magnética para acoplamientos muy grandes.", img: "",
+  { slug: "ali-2-761set", sub: "accesorios", nombre: "Abrazadera magnética para orificios", cat: "alineamiento-laser", desc: "Abrazadera magnética para acoplamientos muy grandes.", img: "assets/img/productos/abrazadera-magnetica-orificios.jpg",
+    galeria: ["assets/img/productos/abrazadera-magnetica-orificios-2.jpg", "assets/img/productos/abrazadera-magnetica-orificios-3.jpg"],
     texto: [
       "Esta abrazadera sustituye el dispositivo de sujeción de cadena compacto en acoplamientos grandes con agujeros roscados grandes. Es especialmente útil cuando el espacio libre radial alrededor del borde del acoplamiento está limitado. Con esta abrazadera, el láser se irradia a través de una perforación del acoplamiento, quedando montados el láser y el sensor debajo del borde."
     ],
@@ -366,7 +367,13 @@ var PRODUCTOS = [
       "Para cualquier superficie ferromagnética",
       "Muy estable, no obstante fácil de ajustar"
     ],
-    docs: [] },
+    specs: [
+      ["Contenido", "Juego de dos piezas con varillas de soporte de 115 mm y llave hexagonal"],
+      ["Dimensiones", "63 x 163 x 63 mm"],
+      ["Peso con maletín", "1,7 kg"],
+      ["Venta individual sin maletín", "ALI 2.106"]
+    ],
+    docs: [{ nombre: "Catálogo abrazadera magnética para orificios ALI 2.106", url: "assets/docs/abrazadera-orificios/ali-2-106-abrazadera-magnetica-orificios.pdf" }] },
   { slug: "lamibloc", sub: "accesorios", nombre: "LAMIBLOC", cat: "alineamiento-laser", desc: "Lainas laminadas de acero inoxidable para alineación de máquinas.",
     img: "assets/img/productos/lamibloc.jpg",
     galeria: ["assets/img/productos/lamibloc-2.jpg", "assets/img/productos/lamibloc-3.jpg", "assets/img/productos/lamibloc-4.jpg"],
