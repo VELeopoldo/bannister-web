@@ -868,7 +868,7 @@ var PRODUCTOS = [
   { slug: "vibxpert-3-balancer", alias: ["vibxpert-ii-balancer"], nombre: "VIBXPERT 3 Balancer", cat: "monitoreo",
     desc: "Herramienta inteligente de balanceo en terreno de última generación.",
     img: "assets/img/productos/vibxpert-3-balancer.jpg",
-    galeria: ["assets/img/productos/vibxpert-3-balancer-2.jpg", "assets/img/productos/vibxpert-3-balancer-3.jpg", "assets/img/productos/vibxpert-3-balancer-4.jpg"],
+    galeria: ["assets/img/productos/vibxpert-3-balancer-2.jpg", "assets/img/productos/vibxpert-3-balancer-3.jpg", "assets/img/productos/vibxpert-3-balancer-4.jpg", "assets/img/productos/vibxpert-3-balancer-5.jpg"],
     texto: [
       "El VIBXPERT 3 Balancer es la herramienta inteligente de balanceo de máquinas de última generación: mejora la experiencia del usuario, acelera el flujo de trabajo de balanceo en terreno y refuerza el estado de los activos.",
       "El desbalanceo es una de las causas más comunes de paradas imprevistas y de daños costosos: rodamientos, sellos, acoplamientos y otros componentes se desgastan mucho más rápido. El VIBXPERT 3 Balancer maximiza la eficacia del balanceo mediante funciones de software avanzadas que reducen el número de pasos necesarios, ahorrando tiempo a los equipos de mantenimiento.",
