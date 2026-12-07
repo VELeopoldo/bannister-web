@@ -528,7 +528,7 @@ var PRODUCTOS = [
       ["Modos de operación", "Tiempo real, instantáneo, lectura pico y almacenamiento"],
       ["Norma", "Cumple y excede ASTM E1002-2005 para detección de fugas"]
     ],
-    docs: [] },
+    docs: [{ nombre: "Catálogo ULTRAPROBE 9000", url: "assets/docs/ultraprobe/ultraprobe-9000-brochure.pdf" }] },
   { slug: "ultraprobe-3000", nombre: "ULTRAPROBE 3000", cat: "ultrasonido",
     desc: "La solución digital Ultraprobe para ahorrar energía.",
     img: "assets/img/productos/ultraprobe-3000.jpg",
@@ -564,7 +564,7 @@ var PRODUCTOS = [
       ["Peso", "Pistola 0,45 kg; maletín completo 4,99 kg"],
       ["Norma", "Cumple y excede ASTM E1002-2005 para detección de fugas"]
     ],
-    docs: [] },
+    docs: [{ nombre: "Catálogo ULTRAPROBE 3000", url: "assets/docs/ultraprobe/ultraprobe-3000-brochure.pdf" }] },
   { slug: "ultraprobe-2000", nombre: "ULTRAPROBE 2000", cat: "ultrasonido",
     desc: "Detector analógico por ultrasonido, duradero, para una inspección rápida y precisa.",
     img: "assets/img/productos/ultraprobe-2000.jpg",
@@ -597,10 +597,10 @@ var PRODUCTOS = [
       ["Umbral", "1 x 10⁻² a 1 x 10⁻³ std. cc/s"],
       ["Garantía", "1 año; 5 años con registro de garantía"]
     ],
-    docs: [] },
-  { slug: "ultraprobe-100", nombre: "ULTRAPROBE 100", cat: "ultrasonido", desc: "Detector de fugas para programas de ahorro de energía.", img: "", docs: [] },
-  { slug: "ultraprobe-401", nombre: "ULTRAPROBE 401 Grease Caddy", cat: "ultrasonido", desc: "Engrasador digital para programas de lubricación.", img: "", docs: [] },
-  { slug: "ultraprobe-201", nombre: "ULTRAPROBE 201 Grease Caddy", cat: "ultrasonido", desc: "Lubricación guiada por ultrasonido para evitar el exceso o la falta de grasa.", img: "", docs: [] },
+    docs: [{ nombre: "Catálogo ULTRAPROBE 2000", url: "assets/docs/ultraprobe/ultraprobe-2000-brochure.pdf" }] },
+  { slug: "ultraprobe-100", nombre: "ULTRAPROBE 100", cat: "ultrasonido", desc: "Detector de fugas para programas de ahorro de energía.", img: "", docs: [{ nombre: "Catálogo ULTRAPROBE 100", url: "assets/docs/ultraprobe/ultraprobe-100-brochure.pdf" }] },
+  { slug: "ultraprobe-401", nombre: "ULTRAPROBE 401 Grease Caddy", cat: "ultrasonido", desc: "Engrasador digital para programas de lubricación.", img: "", docs: [{ nombre: "Catálogo ULTRAPROBE 401", url: "assets/docs/ultraprobe/ultraprobe-401-brochure.pdf" }] },
+  { slug: "ultraprobe-201", nombre: "ULTRAPROBE 201 Grease Caddy", cat: "ultrasonido", desc: "Lubricación guiada por ultrasonido para evitar el exceso o la falta de grasa.", img: "", docs: [{ nombre: "Catálogo ULTRAPROBE 201", url: "assets/docs/ultraprobe/ultraprobe-201-brochure.pdf" }] },
   { slug: "ultratrak-850s", alias: ["ultra-track-750"], nombre: "ULTRATRAK 850S", cat: "ultrasonido", desc: "Detecta emisiones de alta frecuencia de los equipos en operación.", img: "", docs: [] },
   { slug: "ultratrend-dms", nombre: "Ultratrend DMS", cat: "ultrasonido", desc: "Software para registros, informes y alarmas.", img: "", docs: [] },
   { slug: "ue-spectralyzer", nombre: "UE SPECTRALYZER", cat: "ultrasonido", desc: "Optimización de programas de lubricación.", img: "", docs: [] },
