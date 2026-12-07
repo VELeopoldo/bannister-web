@@ -802,7 +802,8 @@ var PRODUCTOS = [
     galeria: ["assets/img/productos/ultratrend-dms-2.jpg"],
     texto: [
       "Ultratrend DMS es un software de organización de datos para la creación y mantenimiento de bases de datos que se aplican a todas las aplicaciones básicas realizadas por los modelos Ultraprobe 401, 3000, 9000, 10.000 y 15.000. Los usuarios pueden seleccionar controles genéricos, rodamientos, fugas, válvulas, vapor y aplicaciones eléctricas.",
-      "El sistema de administración de datos permite almacenar y organizar los registros, proveer informes, alarmas y gráficos. Los usuarios serán capaces de transmitir datos desde el Ultraprobe a una computadora y viceversa a través de una conexión USB, por tarjeta Compact Flash (Ultraprobe 10.000) o mediante una tarjeta SD (Ultraprobe 401, 10000SD y 15.000)."
+      "El sistema de administración de datos permite almacenar y organizar los registros, proveer informes, alarmas y gráficos. Los usuarios serán capaces de transmitir datos desde el Ultraprobe a una computadora y viceversa a través de una conexión USB, por tarjeta Compact Flash (Ultraprobe 10.000) o mediante una tarjeta SD (Ultraprobe 401, 10000SD y 15.000).",
+      "Licencia y actualización de software gratuita para su Ultraprobe: con su equipo Ultraprobe 3000, 9000, 10000 o 15000 incluimos las licencias y los paquetes de actualización del software de manera gratuita. UE Systems actualiza regularmente su software para ofrecer a nuestros usuarios nuevas características, especialmente en términos de eficiencia de reportes y operación."
     ],
     sinCatalogo: true, docs: [] },
   { slug: "ue-spectralyzer", nombre: "UE SPECTRALYZER", cat: "ultrasonido",
