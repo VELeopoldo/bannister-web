@@ -970,7 +970,27 @@ var PRODUCTOS = [
       ["Certificaciones", "CE, RoHS, FCC, FCC/IC, UKCA"]
     ],
     docs: [{ nombre: "Datos técnicos VIBXPERT 3 Balancer", url: "assets/docs/vibxpert/vibxpert-3-balancer-datos-tecnicos.pdf" }] },
-  { slug: "vibguard-iiot", nombre: "VIBGUARD IIoT", cat: "monitoreo", desc: "Monitoreo y diagnóstico de condición en línea.", img: "", docs: [], destacado: true },
+  { slug: "vibguard-iiot", nombre: "VIBGUARD IIoT", cat: "monitoreo",
+    desc: "Monitoreo y diagnóstico de condición en línea, con exploración rápida sincronizada de 20 canales.",
+    img: "assets/img/productos/vibguard-iiot.jpg",
+    texto: [
+      "VIBGUARD IIoT está disponible con 16 o 20 canales de medición, los cuales se muestrean en paralelo o de manera sincrónica; ello permite que incluso los equipos más complejos puedan monitorizarse de manera continua y protegerse frente a paradas no planificadas.",
+      "VIBGUARD IIoT funciona de manera autónoma y realiza tareas de medición automáticamente. Los datos de medición, como la señal de tiempo, valor característico, espectro FFT, trayectoria cinética de ondas (órbitas) o el par motor se procesan en paralelo y prácticamente en tiempo real; asimismo, dichos datos pueden correlacionarse con el proceso de producción en curso. La rapidez con que procesa los datos convierte a VIBGUARD IIoT en el equipo perfecto de monitorización y diagnóstico para sistemas con ciclos cortos de funcionamiento, como grúas, máquinas-herramientas o prensas, o para máquinas con procesos muy dinámicos, aerogeneradores o transportadores de cadena.",
+      "VIBGUARD IIoT también puede monitorizar cualquier tipo de ventilador o bomba críticos de una manera sencilla, pero eficaz.",
+      "VIBGUARD IIoT mide señales de tiempo, valores globales, espectros FFT, impulso de choque, órbitas y muchos otros parámetros en 16 o 20 canales paralelos para prácticamente todo tipo de entradas de señal. La vibración, tacómetro/pulso, temperatura y cualquier otro dato relevante de diagnóstico, como el par motor, se procesan y pueden correlacionarse con el proceso de fabricación en curso."
+    ],
+    caracTitulo: "Exploración rápida sincronizada de 20 canales",
+    caracteristicas: [
+      "Considera hasta 6 estados de funcionamiento",
+      "Monitoreo continuo para instalaciones con muchos parámetros de influencia y comportamiento de movimiento altamente dinámico",
+      "Diferentes variantes de canal para ICP, Linedrive y voltaje",
+      "Distintas variantes de montaje: carcasa protectora IP 65 o montaje en armario de distribución",
+      "Reducción de datos inteligente",
+      "Solución compatible con Wi-Fi",
+      "Con protocolo MQTT para una supervisión a distancia del estado de las instalaciones desde cualquier lugar del mundo",
+      "Totalmente compatible con el Internet industrial de las cosas"
+    ],
+    docs: [], destacado: true },
   { slug: "vibguard-compact", nombre: "VIBGUARD compact", cat: "monitoreo", desc: "Monitoreo en línea para grupos de máquinas individuales.", img: "", docs: [] },
   { slug: "vibrex", nombre: "VIBREX", cat: "monitoreo", desc: "Monitoreo para la protección de máquinas.", img: "", docs: [] },
   { slug: "vibrotector", nombre: "VIBROTECTOR", cat: "monitoreo", desc: "Transmisores de vibración para la protección de máquinas.", img: "", docs: [] },
