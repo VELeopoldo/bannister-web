@@ -126,7 +126,7 @@
       '<div><div class="ficha-img">' + (p.img ? '<img id="foto-principal" src="' + esc(p.img) + '" alt="' + esc(p.nombre) + '" data-respaldo>' : SIN_FOTO) + '</div>' + galeria + '</div>' +
       '<div>' + logoMarca(c, "logo-marca-ficha") + '<div class="marca">' + esc(c.marca && !c.logo ? c.marca + " · " : "") + esc(c.nombre) + (p.nuevo ? ' <span class="nuevo">Nuevo</span>' : '') + '</div><h2>' + esc(p.nombre) + '</h2>' +
       '<p class="desc">' + esc(p.desc) + '</p>' + (p.texto || []).map(function (t) { return '<p>' + esc(t) + '</p>'; }).join("") + carac + paquetes + specs + (p.sinCatalogo ? '' : '<h3>Catálogos y manuales</h3>' + docs) +
-      '<div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-primario" href="contacto.html?asunto=cotizacion&equipo=' + encodeURIComponent(p.nombre) + '">Solicitar cotización</a>' +
+      '<div style="display:flex;gap:12px;flex-wrap:wrap">' + (p.sinCotizacion ? '' : '<a class="btn btn-primario" href="contacto.html?asunto=cotizacion&equipo=' + encodeURIComponent(p.nombre) + '">Solicitar cotización</a>') +
       '<a class="btn btn-borde" href="contacto.html?asunto=demo&equipo=' + encodeURIComponent(p.nombre) + '">Agendar demostración</a></div></div>';
     ficha.addEventListener("click", function (e) {
       var b = e.target.closest(".mini"); if (!b) return;

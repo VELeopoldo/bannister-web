@@ -805,7 +805,7 @@ var PRODUCTOS = [
       "El sistema de administración de datos permite almacenar y organizar los registros, proveer informes, alarmas y gráficos. Los usuarios serán capaces de transmitir datos desde el Ultraprobe a una computadora y viceversa a través de una conexión USB, por tarjeta Compact Flash (Ultraprobe 10.000) o mediante una tarjeta SD (Ultraprobe 401, 10000SD y 15.000).",
       "Licencia y actualización de software gratuita para su Ultraprobe: con su equipo Ultraprobe 3000, 9000, 10000 o 15000 incluimos las licencias y los paquetes de actualización del software de manera gratuita. UE Systems actualiza regularmente su software para ofrecer a nuestros usuarios nuevas características, especialmente en términos de eficiencia de reportes y operación."
     ],
-    sinCatalogo: true, docs: [] },
+    sinCatalogo: true, sinCotizacion: true, docs: [] },
   { slug: "ue-spectralyzer", nombre: "UE SPECTRALYZER", cat: "ultrasonido",
     desc: "Software analizador de espectro: crea una imagen visual del sonido.",
     img: "assets/img/productos/ue-spectralyzer.jpg",
@@ -815,7 +815,7 @@ var PRODUCTOS = [
       "El límite de frecuencia se ajusta a los parámetros de la tarjeta de sonido del computador. Esto está relacionado con la capacidad de la tasa de muestreo de la tarjeta de sonido. La tasa de muestreo establece cuántas veces por segundo la señal de entrada analógica es muestreada por la tarjeta de sonido.",
       "Licencia y actualización de software gratuita para su Ultraprobe: con su equipo Ultraprobe 3000, 9000, 10000 o 15000 incluimos las licencias y los paquetes de actualización del software de manera gratuita. UE Systems actualiza regularmente su software para ofrecer a nuestros usuarios nuevas características, especialmente en términos de eficiencia de reportes y operación."
     ],
-    sinCatalogo: true, docs: [] },
+    sinCatalogo: true, sinCotizacion: true, docs: [] },
 
   // ---------- Monitoreo de condición ----------
   { slug: "vibxpert-ii", nombre: "VIBXPERT II", cat: "monitoreo", desc: "Recolección de datos, análisis de vibraciones y balanceo en terreno.", img: "", docs: [] },
