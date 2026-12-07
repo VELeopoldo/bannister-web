@@ -803,7 +803,8 @@ var PRODUCTOS = [
     galeria: ["assets/img/productos/ue-spectralyzer-2.jpg"],
     texto: [
       "Un analizador de espectro crea una imagen visual de sonido. Este muestra las componentes de amplitud y de frecuencia de un sonido grabado en una pantalla que se parece a la de un osciloscopio (un osciloscopio muestra el tiempo y amplitud).",
-      "El límite de frecuencia se ajusta a los parámetros de la tarjeta de sonido del computador. Esto está relacionado con la capacidad de la tasa de muestreo de la tarjeta de sonido. La tasa de muestreo establece cuántas veces por segundo la señal de entrada analógica es muestreada por la tarjeta de sonido."
+      "El límite de frecuencia se ajusta a los parámetros de la tarjeta de sonido del computador. Esto está relacionado con la capacidad de la tasa de muestreo de la tarjeta de sonido. La tasa de muestreo establece cuántas veces por segundo la señal de entrada analógica es muestreada por la tarjeta de sonido.",
+      "Licencia y actualización de software gratuita para su Ultraprobe: con su equipo Ultraprobe 3000, 9000, 10000 o 15000 incluimos las licencias y los paquetes de actualización del software de manera gratuita. UE Systems actualiza regularmente su software para ofrecer a nuestros usuarios nuevas características, especialmente en términos de eficiencia de reportes y operación."
     ],
     sinCatalogo: true, docs: [] },
 
