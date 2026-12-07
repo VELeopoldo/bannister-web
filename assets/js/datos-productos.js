@@ -266,7 +266,7 @@ var PRODUCTOS = [
     docs: [{ nombre: "Catálogo LAMIBLOC y PERMABLOC", url: "assets/docs/lainas/catalogo-lamibloc-permabloc.pdf" }] },
   { slug: "permabloc", sub: "accesorios", nombre: "PERMABLOC", cat: "alineamiento-laser", desc: "Lainas precortadas de acero inoxidable, en cajas de surtido o tamaños individuales.",
     img: "assets/img/productos/permabloc.jpg",
-    galeria: ["assets/img/productos/permabloc-2.jpg"],
+    galeria: ["assets/img/productos/permabloc-2.jpg", "assets/img/productos/permabloc-3.jpg", "assets/img/productos/permabloc-4.jpg", "assets/img/productos/permabloc-5.jpg"],
     texto: [
       "Las lainas PERMABLOC están disponibles en cajas de surtido con distintas configuraciones o en tamaños individuales para reposición.",
       "Las cajas PERMABLOC completas son fáciles de transportar y ofrecen almacenamiento seguro y un orden claro de todas las lainas, con el tamaño y espesor siempre a mano.",
