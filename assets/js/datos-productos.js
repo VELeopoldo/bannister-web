@@ -263,7 +263,7 @@ var PRODUCTOS = [
       "1 mm de espesor, fáciles de separar en capas hasta 0,05 mm",
       "10 piezas en un empaque práctico"
     ],
-    docs: [{ nombre: "Catálogo LAMIBLOC", url: SITIO_ACTUAL + "2019/07/Lamibloc.pdf" }] },
+    docs: [{ nombre: "Catálogo LAMIBLOC y PERMABLOC", url: "assets/docs/lainas/catalogo-lamibloc-permabloc.pdf" }] },
   { slug: "permabloc", sub: "accesorios", nombre: "PERMABLOC", cat: "alineamiento-laser", desc: "Lainas precortadas de acero inoxidable, en cajas de surtido o tamaños individuales.",
     img: "assets/img/productos/permabloc.jpg",
     galeria: ["assets/img/productos/permabloc-2.jpg"],
@@ -289,7 +289,7 @@ var PRODUCTOS = [
       ["ALI 2.866-KP", "Tamaño E, 138 lainas, 24 kg, caja de 55,1 x 35,8 x 22,6 cm"],
       ["ALI 2.860-KP", "Tamaños A, B, C y D, 632 lainas, 22 kg, caja de 55,1 x 35,8 x 22,6 cm"]
     ],
-    docs: [{ nombre: "Cajas de surtido PERMABLOC", url: "assets/docs/permabloc/permabloc-cajas-surtido.pdf" }] },
+    docs: [{ nombre: "Catálogo LAMIBLOC y PERMABLOC", url: "assets/docs/lainas/catalogo-lamibloc-permabloc.pdf" }, { nombre: "Cajas de surtido PERMABLOC", url: "assets/docs/permabloc/permabloc-cajas-surtido.pdf" }] },
 
   // ---------- Ultrasonido pasivo ----------
   { slug: "ultraprobe-15000", nombre: "ULTRAPROBE 15000", cat: "ultrasonido", desc: "Un laboratorio de ultrasonido completo en la mano: pantalla táctil, análisis espectral, cámara y termómetro infrarrojo.", img: SITIO_ACTUAL + "2019/05/ultraprobe15000.png", docs: [{ nombre: "Catálogo ULTRAPROBE 15000", url: SITIO_ACTUAL + "2019/07/ULTRAPROBE-15000.pdf" }], destacado: true },
