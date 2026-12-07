@@ -80,7 +80,7 @@
           '<div class="grilla">' + lista.filter(function (p) { return !p.sub; }).map(tarjetaProducto).join("") + '</div>' +
           (c.subsecciones || []).map(function (sc) {
             var sl = lista.filter(function (p) { return p.sub === sc.id; });
-            return sl.length ? '<h3 class="subgrupo" id="' + c.id + '-' + sc.id + '">' + esc(sc.nombre) + '</h3><div class="grilla">' + sl.map(tarjetaProducto).join("") + '</div>' : '';
+            return sl.length ? '<h3 class="subgrupo" id="' + c.id + '-' + sc.id + '">' + esc(sc.nombre) + (c.logo ? ' ' + logoMarca(c, "logo-marca-grupo") : '') + '</h3><div class="grilla">' + sl.map(tarjetaProducto).join("") + '</div>' : '';
           }).join("") + '</section>';
       }).join("");
       catalogo.innerHTML = html || '<p class="aviso">No encontramos equipos con esa búsqueda. Escríbanos y le ayudamos a encontrar la solución adecuada.</p>';
