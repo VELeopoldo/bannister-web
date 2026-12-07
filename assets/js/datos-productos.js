@@ -249,7 +249,7 @@ var PRODUCTOS = [
   { slug: "ali-2-230", sub: "accesorios", nombre: "ALI 2.230", cat: "alineamiento-laser", desc: "Dispositivo deslizante magnético para ejes que no giran.", img: "", docs: [] },
   { slug: "ali-2-451-461", sub: "accesorios", nombre: "ALI 2.451 y 2.461", cat: "alineamiento-laser", desc: "Abrazaderas universales para ejes cardán.", img: "", docs: [] },
   { slug: "ali-2-761set", sub: "accesorios", nombre: "ALI 2.761set", cat: "alineamiento-laser", desc: "Abrazadera magnética para acoplamientos de gran tamaño.", img: "", docs: [] },
-  { slug: "ali-2-891set", sub: "accesorios", nombre: "ALI 2.891set", cat: "alineamiento-laser", desc: "Abrazaderas universales compactas.", img: "", docs: [] },
+  { slug: "abrazaderas-cadena", alias: ["ali-2-891set"], sub: "accesorios", nombre: "Abrazaderas tipo cadena", cat: "alineamiento-laser", desc: "Las abrazaderas de cadenas se utilizan para fijar sensores o emisores láser con alta precisión en maquinaria rotativa, ejes y agujeros o soportes de cojinete durante trabajos de alineación industrial.", img: "", docs: [] },
   { slug: "lamibloc", sub: "accesorios", nombre: "LAMIBLOC", cat: "alineamiento-laser", desc: "Lainas laminadas de acero inoxidable para alineación de máquinas.",
     img: "assets/img/productos/lamibloc.jpg",
     galeria: ["assets/img/productos/lamibloc-2.jpg", "assets/img/productos/lamibloc-3.jpg", "assets/img/productos/lamibloc-4.jpg"],
