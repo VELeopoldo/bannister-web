@@ -598,7 +598,40 @@ var PRODUCTOS = [
       ["Garantía", "1 año; 5 años con registro de garantía"]
     ],
     docs: [{ nombre: "Catálogo ULTRAPROBE 2000", url: "assets/docs/ultraprobe/ultraprobe-2000-brochure.pdf" }] },
-  { slug: "ultraprobe-100", nombre: "ULTRAPROBE 100", cat: "ultrasonido", desc: "Detector de fugas para programas de ahorro de energía.", img: "", docs: [{ nombre: "Catálogo ULTRAPROBE 100", url: "assets/docs/ultraprobe/ultraprobe-100-brochure.pdf" }] },
+  { slug: "ultraprobe-100", nombre: "ULTRAPROBE 100", cat: "ultrasonido",
+    desc: "Una herramienta práctica para la detección de fugas.",
+    img: "assets/img/productos/ultraprobe-100.jpg",
+    galeria: ["assets/img/productos/ultraprobe-100-2.jpg", "assets/img/productos/ultraprobe-100-3.jpg", "assets/img/productos/ultraprobe-100-4.jpg", "assets/img/productos/ultraprobe-100-5.jpg"],
+    texto: [
+      "El Ultraprobe 100 es un instrumento de ultrasonido confiable y rentable. Es un detector de fugas por ultrasonido fácil de utilizar para fugas de aire comprimido, que también sirve para comprobar purgadores de vapor y válvulas, con lo que ahorrará tiempo, energía y dinero en sus instalaciones.",
+      "Como requiere una formación mínima, es la herramienta de introducción perfecta para cualquier inspector que comience a implementar un programa de ultrasonido en su planta."
+    ],
+    caracteristicas: [
+      "Solo requiere una formación mínima",
+      "Ideal para la resolución de problemas",
+      "Instrumento ultrasónico compacto",
+      "Instrumento asequible que permite ahorrar tiempo, energía y dinero",
+      "Para fugas de aire o gas comprimido, purgadores de vapor y válvulas",
+      "Selector de sensibilidad de 8 posiciones, cada una de 3 dB"
+    ],
+    specs: [
+      ["Construcción", "Tipo pistola portátil en plástico ABS, carcasas de los módulos en acero inoxidable"],
+      ["Circuitos", "Receptor heterodino híbrido de estado sólido / SMD"],
+      ["Frecuencia", "Respuesta pico de 36 a 44 kHz"],
+      ["Indicador", "Gráfico de barras LED rojo de 10 segmentos"],
+      ["Selector de sensibilidad", "Atenuación de precisión de 8 posiciones"],
+      ["Alimentación", "Batería alcalina de 9 V, con indicador LED de batería baja"],
+      ["Auriculares", "Aislantes de ruido, más de 23 dB de atenuación, cumplen normas ANSI y OSHA, aptos para casco"],
+      ["Módulos", "Módulo de escaneo SCM-1 y módulo estetoscopio STM-1 con guía de ondas de 14 cm en acero inoxidable"],
+      ["Tiempo de respuesta", "300 ms"],
+      ["Temperatura de operación", "0 °C a 50 °C"],
+      ["Humedad relativa", "10 a 95 % sin condensación hasta 30 °C"],
+      ["Dimensiones", "13,3 x 5 x 20,3 cm"],
+      ["Peso", "0,3 kg"],
+      ["Estuche", "Estuche blando de nylon tipo Cordura"],
+      ["Garantía", "1 año; 5 años con registro de garantía"]
+    ],
+    docs: [{ nombre: "Catálogo ULTRAPROBE 100", url: "assets/docs/ultraprobe/ultraprobe-100-brochure.pdf" }] },
   { slug: "ultraprobe-401", nombre: "ULTRAPROBE 401 Grease Caddy", cat: "ultrasonido", desc: "Engrasador digital para programas de lubricación.", img: "", docs: [{ nombre: "Catálogo ULTRAPROBE 401", url: "assets/docs/ultraprobe/ultraprobe-401-brochure.pdf" }] },
   { slug: "ultraprobe-201", nombre: "ULTRAPROBE 201 Grease Caddy", cat: "ultrasonido", desc: "Lubricación guiada por ultrasonido para evitar el exceso o la falta de grasa.", img: "", docs: [{ nombre: "Catálogo ULTRAPROBE 201", url: "assets/docs/ultraprobe/ultraprobe-201-brochure.pdf" }] },
   { slug: "ultratrak-850s", alias: ["ultra-track-750"], nombre: "ULTRATRAK 850S", cat: "ultrasonido", desc: "Detecta emisiones de alta frecuencia de los equipos en operación.", img: "", docs: [{ nombre: "Catálogo ULTRATRAK 850S", url: "assets/docs/ultraprobe/ultratrak-850s-brochure.pdf" }] },
