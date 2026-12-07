@@ -864,7 +864,7 @@ var PRODUCTOS = [
       ["Certificaciones", "CE, RoHS, FCC, FCC/IC"]
     ],
     docs: [{ nombre: "Catálogo VIBSCANNER 2", url: "assets/docs/vibscanner/vibscanner-2-catalogo.pdf" }], destacado: true },
-  { slug: "vibscanner-2-ex", nombre: "VIBSCANNER 2 EX", cat: "monitoreo", desc: "Medición de vibraciones en lugares de trabajo peligrosos.", img: "", docs: [] },
+  { slug: "vibscanner-2-ex", nombre: "VIBSCANNER 2 EX", cat: "monitoreo", desc: "Medición de vibraciones en lugares de trabajo peligrosos.", img: "", docs: [{ nombre: "Catálogo VIBSCANNER 2 EX", url: "assets/docs/vibscanner/vibscanner-2-ex-catalogo.pdf" }] },
   { slug: "vibxpert-3-balancer", alias: ["vibxpert-ii-balancer"], nombre: "VIBXPERT 3 Balancer", cat: "monitoreo", desc: "Balanceo en terreno simple y rápido.", img: "", docs: [] },
   { slug: "vibguard-iiot", nombre: "VIBGUARD IIoT", cat: "monitoreo", desc: "Monitoreo y diagnóstico de condición en línea.", img: "", docs: [], destacado: true },
   { slug: "vibguard-compact", nombre: "VIBGUARD compact", cat: "monitoreo", desc: "Monitoreo en línea para grupos de máquinas individuales.", img: "", docs: [] },
