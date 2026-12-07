@@ -330,7 +330,8 @@ var PRODUCTOS = [
       ["Venta", "Por unidad. Si ninguno de los ejes puede girar, se requieren 2 piezas"]
     ],
     docs: [{ nombre: "Catálogo abrazadera magnética deslizante ALI 2.230", url: "assets/docs/abrazadera-deslizante/ali-2-230-abrazadera-magnetica-deslizante.pdf" }] },
-  { slug: "ali-2-451-461", sub: "accesorios", nombre: "Abrazaderas cardánicas", cat: "alineamiento-laser", desc: "Dispositivos de sujeción universales para ejes cardán.", img: "",
+  { slug: "ali-2-451-461", sub: "accesorios", nombre: "Abrazaderas cardánicas", cat: "alineamiento-laser", desc: "Dispositivos de sujeción universales para ejes cardán.", img: "assets/img/productos/abrazaderas-cardanicas.jpg",
+    galeria: ["assets/img/productos/abrazaderas-cardanicas-2.jpg", "assets/img/productos/abrazaderas-cardanicas-3.jpg"],
     texto: [
       "Dispositivos de sujeción universales compactos para la fijación rápida y estable de componentes de medición.",
       "Este dispositivo de sujeción universal contiene todo lo que se necesita para la fijación rápida y estable de los componentes de medición. Es adecuado para todos los ejes y acoplamientos con un diámetro de entre aprox. 15 mm y 200 mm / 5/8″ y 7 7/8″. Los dispositivos de sujeción se suministran y se transportan premontados, por lo que pueden emplearse rápidamente en cualquier momento."
@@ -341,7 +342,20 @@ var PRODUCTOS = [
       "La cadena estándar es adecuada para diámetros de ejes y de acoplamientos de entre aprox. 15 mm y 200 mm / 5/8″ y 7 7/8″",
       "Piezas de recambio inmediatamente disponibles"
     ],
-    docs: [] },
+    specs: [
+      ["Medición", "Con el eje cardán instalado o desmontado"],
+      ["Desplazamiento entre ejes", "Hasta 900 mm"],
+      ["Ángulo de giro", "Ideal cuando el giro es limitado con el eje instalado"],
+      ["Compatibilidad", "Todos los sensores Pruftechnik"],
+      ["ALI 2.450", "Set de abrazadera de cadena para eje cardán con brazo giratorio"],
+      ["ALI 2.460", "Set de abrazadera de cadena para gran diámetro"],
+      ["ALI 2.893 SETIS", "Set de abrazadera para eje cardán"],
+      ["ALI 2.874 SETIS", "Set de abrazadera para eje cardán Lite"]
+    ],
+    docs: [
+      { nombre: "Alineación de ejes cardánicos", url: "assets/docs/abrazaderas-cardanicas/alineacion-ejes-cardanicos.pdf" },
+      { nombre: "Catálogo abrazaderas cardánicas", url: "assets/docs/abrazaderas-cardanicas/abrazaderas-cardanicas-catalogo.pdf" }
+    ] },
   { slug: "ali-2-761set", sub: "accesorios", nombre: "ALI 2.761set", cat: "alineamiento-laser", desc: "Abrazadera magnética para acoplamientos de gran tamaño.", img: "", docs: [] },
   { slug: "lamibloc", sub: "accesorios", nombre: "LAMIBLOC", cat: "alineamiento-laser", desc: "Lainas laminadas de acero inoxidable para alineación de máquinas.",
     img: "assets/img/productos/lamibloc.jpg",
