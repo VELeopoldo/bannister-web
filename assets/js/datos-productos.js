@@ -822,7 +822,7 @@ var PRODUCTOS = [
   { slug: "vibscanner-2", nombre: "VIBSCANNER 2", cat: "monitoreo",
     desc: "Recolector de datos de vibración de alta velocidad, triaxial, con lector RFID y 12 horas de batería.",
     img: "assets/img/productos/vibscanner-2.jpg",
-    galeria: ["assets/img/productos/vibscanner-2-2.jpg", "assets/img/productos/vibscanner-2-3.jpg"],
+    galeria: ["assets/img/productos/vibscanner-2-4.jpg", "assets/img/productos/vibscanner-2-5.jpg", "assets/img/productos/vibscanner-2-6.jpg", "assets/img/productos/vibscanner-2-2.jpg", "assets/img/productos/vibscanner-2-3.jpg"],
     texto: [
       "Un equipo portátil único con el que incluso personal sin experiencia puede medir de forma fácil y eficaz la vibración de máquinas rotativas. Gracias a su innovador principio de medición y a la adquisición de datos en tres ejes con el sensor triaxial, toda la información relevante del estado de la máquina se registra con solo presionar un botón, a una velocidad de medición que abre dimensiones completamente nuevas.",
       "La interfaz gráfica intuitiva guía al operador durante la ruta para obtener mediciones repetibles y sin errores. El equipo le entrega información exacta sobre el estado de cada punto de medición y el avance de la ruta. Las etiquetas RFID instaladas en los activos permiten ubicar rápidamente la máquina y el punto de medición correctos.",
@@ -863,7 +863,7 @@ var PRODUCTOS = [
       ["Humedad del aire", "0 a 90 %, sin condensación"],
       ["Certificaciones", "CE, RoHS, FCC, FCC/IC"]
     ],
-    docs: [{ nombre: "Catálogo VIBSCANNER 2", url: SITIO_ACTUAL + "2019/05/VIBSCANNER-2-Brochure.pdf" }], destacado: true },
+    docs: [{ nombre: "Catálogo VIBSCANNER 2", url: "assets/docs/vibscanner/vibscanner-2-catalogo.pdf" }], destacado: true },
   { slug: "vibscanner-2-ex", nombre: "VIBSCANNER 2 EX", cat: "monitoreo", desc: "Medición de vibraciones en lugares de trabajo peligrosos.", img: "", docs: [] },
   { slug: "vibxpert-3-balancer", alias: ["vibxpert-ii-balancer"], nombre: "VIBXPERT 3 Balancer", cat: "monitoreo", desc: "Balanceo en terreno simple y rápido.", img: "", docs: [] },
   { slug: "vibguard-iiot", nombre: "VIBGUARD IIoT", cat: "monitoreo", desc: "Monitoreo y diagnóstico de condición en línea.", img: "", docs: [], destacado: true },
