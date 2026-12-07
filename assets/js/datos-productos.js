@@ -204,6 +204,7 @@ var PRODUCTOS = [
     docs: [ { nombre: "Datos técnicos GEOCENTER", url: "assets/docs/geocenter/geocenter-datos-tecnicos.pdf" } ] },
   { slug: "levalign-expert", nombre: "LEVALIGN expert", cat: "alineamiento-laser", desc: "Mida geometrías de máquinas con un simple giro.",
     img: "assets/img/productos/levalign-expert.jpg",
+    galeria: ["assets/img/productos/levalign-expert-2.jpg"],
     texto: [
       "LEVALIGN expert es un láser de precisión de alta potencia con un alcance de hasta 100 metros sin desviación. Se nivela automáticamente, puede controlarse a distancia mediante una aplicación y entrega resultados de máxima precisión en todas las tareas de alineación geométrica.",
       "Puede instalarse en posición horizontal o vertical. Su cabezal láser giratorio es ideal para medir pisos de naves o bases de bancos de prueba, y para comprobar la planitud y el paralelismo de planos en prensas de gran tamaño.",
