@@ -274,7 +274,8 @@ var PRODUCTOS = [
       { nombre: "Catálogo abrazaderas tipo cadena", url: "assets/docs/abrazaderas-cadena/abrazaderas-tipo-cadena-catalogo.pdf" },
       { nombre: "Abrazadera de cadena compacta ALI 2.891set", url: "assets/docs/abrazaderas-cadena/ali-2-891set-abrazadera-compacta.pdf" }
     ] },
-  { slug: "ali-2-109set", sub: "accesorios", nombre: "Abrazaderas extra finas", cat: "alineamiento-laser", desc: "Abrazadera fina para condiciones de espacio muy reducidas.", img: "",
+  { slug: "ali-2-109set", sub: "accesorios", nombre: "Abrazaderas extra finas", cat: "alineamiento-laser", desc: "Abrazadera fina para condiciones de espacio muy reducidas.", img: "assets/img/productos/abrazaderas-extrafinas.jpg",
+    galeria: ["assets/img/productos/abrazaderas-extrafinas-2.jpg", "assets/img/productos/abrazaderas-extrafinas-3.jpg"],
     texto: [
       "Esta abrazadera tiene un grosor de solo 8 mm (5/16″) y es la solución ideal para los casos en los que el espacio entre acoplamiento y carcasa de máquina es especialmente escaso. Se suministra un juego completo para ambos lados del eje o acoplamiento, con diferentes barras roscadas y tuercas de racor para el montaje rápido. Para ejes con un diámetro de hasta 160 mm / 6 5/16″."
     ],
@@ -283,7 +284,15 @@ var PRODUCTOS = [
       "Rápido montaje gracias al principio de la tuerca de racor",
       "Apta para diámetros de hasta 160 mm / 6 5/16″"
     ],
-    docs: [] },
+    specs: [
+      ["ALI 2.109set: dimensiones", "280 x 190 x 8 mm"],
+      ["ALI 2.109set: peso con maletín", "Aprox. 5,1 kg"],
+      ["ALI 2.109set: diámetro de eje", "Hasta 160 mm"],
+      ["ALI 2.109Lset (versión compacta): dimensiones", "163 x 127 x 8 mm"],
+      ["ALI 2.109Lset: peso con maletín", "1,5 kg"],
+      ["ALI 2.109Lset: diámetro de eje", "Hasta 100 mm"]
+    ],
+    docs: [{ nombre: "Catálogo abrazaderas extra finas ALI 2.109set", url: "assets/docs/abrazaderas-extrafinas/ali-2-109set-abrazaderas-extrafinas.pdf" }] },
   { slug: "ali-2-112set", sub: "accesorios", nombre: "ALI 2.112set", cat: "alineamiento-laser", desc: "Abrazadera magnética compacta para un montaje rápido.", img: "", docs: [] },
   { slug: "ali-2-230", sub: "accesorios", nombre: "ALI 2.230", cat: "alineamiento-laser", desc: "Dispositivo deslizante magnético para ejes que no giran.", img: "", docs: [] },
   { slug: "ali-2-451-461", sub: "accesorios", nombre: "ALI 2.451 y 2.461", cat: "alineamiento-laser", desc: "Abrazaderas universales para ejes cardán.", img: "", docs: [] },
