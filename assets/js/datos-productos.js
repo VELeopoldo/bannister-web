@@ -356,7 +356,7 @@ var PRODUCTOS = [
       { nombre: "Alineación de ejes cardánicos", url: "assets/docs/abrazaderas-cardanicas/alineacion-ejes-cardanicos.pdf" },
       { nombre: "Catálogo abrazaderas cardánicas", url: "assets/docs/abrazaderas-cardanicas/abrazaderas-cardanicas-catalogo.pdf" }
     ] },
-  { slug: "ali-2-761set", sub: "accesorios", nombre: "ALI 2.761set", cat: "alineamiento-laser", desc: "Abrazadera magnética para acoplamientos de gran tamaño.", img: "", docs: [] },
+  { slug: "ali-2-761set", sub: "accesorios", nombre: "Abrazadera magnética para orificios", cat: "alineamiento-laser", desc: "Abrazadera magnética para acoplamientos de gran tamaño.", img: "", docs: [] },
   { slug: "lamibloc", sub: "accesorios", nombre: "LAMIBLOC", cat: "alineamiento-laser", desc: "Lainas laminadas de acero inoxidable para alineación de máquinas.",
     img: "assets/img/productos/lamibloc.jpg",
     galeria: ["assets/img/productos/lamibloc-2.jpg", "assets/img/productos/lamibloc-3.jpg", "assets/img/productos/lamibloc-4.jpg"],
