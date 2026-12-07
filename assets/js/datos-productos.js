@@ -704,7 +704,7 @@ var PRODUCTOS = [
   { slug: "ultratrak-850s", alias: ["ultra-track-750"], nombre: "ULTRATRAK 850S", cat: "ultrasonido",
     desc: "Sensor analógico inteligente: incorpore el ultrasonido a sus sistemas de medición y automatización.",
     img: "assets/img/productos/ultratrak-850s.jpg",
-    galeria: ["assets/img/productos/ultratrak-850s-2.jpg"],
+    galeria: ["assets/img/productos/ultratrak-850s-2.jpg", "assets/img/productos/ultratrak-850s-3.jpg"],
     texto: [
       "El sensor analógico inteligente UltraTrak 850S es un moderno sensor y transmisor de ultrasonido diseñado para detectar fallas en fase inicial en equipos industriales.",
       "Funciona en conjunto con la automatización existente de la planta y se puede utilizar en una gran variedad de aplicaciones, como la lubricación basada en la condición, la detección de fallas en rodamientos, las fugas en válvulas y los problemas en purgadores de vapor."
