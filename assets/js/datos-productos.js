@@ -601,7 +601,7 @@ var PRODUCTOS = [
   { slug: "ultraprobe-100", nombre: "ULTRAPROBE 100", cat: "ultrasonido", desc: "Detector de fugas para programas de ahorro de energía.", img: "", docs: [{ nombre: "Catálogo ULTRAPROBE 100", url: "assets/docs/ultraprobe/ultraprobe-100-brochure.pdf" }] },
   { slug: "ultraprobe-401", nombre: "ULTRAPROBE 401 Grease Caddy", cat: "ultrasonido", desc: "Engrasador digital para programas de lubricación.", img: "", docs: [{ nombre: "Catálogo ULTRAPROBE 401", url: "assets/docs/ultraprobe/ultraprobe-401-brochure.pdf" }] },
   { slug: "ultraprobe-201", nombre: "ULTRAPROBE 201 Grease Caddy", cat: "ultrasonido", desc: "Lubricación guiada por ultrasonido para evitar el exceso o la falta de grasa.", img: "", docs: [{ nombre: "Catálogo ULTRAPROBE 201", url: "assets/docs/ultraprobe/ultraprobe-201-brochure.pdf" }] },
-  { slug: "ultratrak-850s", alias: ["ultra-track-750"], nombre: "ULTRATRAK 850S", cat: "ultrasonido", desc: "Detecta emisiones de alta frecuencia de los equipos en operación.", img: "", docs: [] },
+  { slug: "ultratrak-850s", alias: ["ultra-track-750"], nombre: "ULTRATRAK 850S", cat: "ultrasonido", desc: "Detecta emisiones de alta frecuencia de los equipos en operación.", img: "", docs: [{ nombre: "Catálogo ULTRATRAK 850S", url: "assets/docs/ultraprobe/ultratrak-850s-brochure.pdf" }] },
   { slug: "ultratrend-dms", nombre: "Ultratrend DMS", cat: "ultrasonido", desc: "Software para registros, informes y alarmas.", img: "", docs: [] },
   { slug: "ue-spectralyzer", nombre: "UE SPECTRALYZER", cat: "ultrasonido", desc: "Optimización de programas de lubricación.", img: "", docs: [] },
 
