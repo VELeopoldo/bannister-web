@@ -765,7 +765,7 @@ var PRODUCTOS = [
       ["Montaje del transductor", "Rosca hembra 10/32"],
       ["Software", "Ultratrend DMS 6.0 o superior"]
     ],
-    docs: [] },
+    docs: [{ nombre: "Catálogo 4CAST", url: "assets/docs/ultraprobe/4cast-catalogo.pdf" }] },
   { slug: "4site", nombre: "4SITE", cat: "ultrasonido",
     desc: "Monitoreo en línea por ultrasonido para equipos eléctricos críticos.",
     img: "assets/img/productos/4site.jpg",
