@@ -864,7 +864,23 @@ var PRODUCTOS = [
       ["Certificaciones", "CE, RoHS, FCC, FCC/IC"]
     ],
     docs: [{ nombre: "Catálogo VIBSCANNER 2", url: "assets/docs/vibscanner/vibscanner-2-catalogo.pdf" }], destacado: true },
-  { slug: "vibscanner-2-ex", nombre: "VIBSCANNER 2 EX", cat: "monitoreo", desc: "Medición de vibraciones en lugares de trabajo peligrosos.", img: "", docs: [{ nombre: "Catálogo VIBSCANNER 2 EX", url: "assets/docs/vibscanner/vibscanner-2-ex-catalogo.pdf" }] },
+  { slug: "vibscanner-2-ex", nombre: "VIBSCANNER 2 EX", cat: "monitoreo",
+    desc: "El colector de datos inteligente diseñado para trabajos de mantenimiento basados en rutas dentro de atmósferas potencialmente explosivas.",
+    img: "assets/img/productos/vibscanner-2-ex.jpg",
+    galeria: ["assets/img/productos/vibscanner-2-ex-2.jpg", "assets/img/productos/vibscanner-2-ex-3.jpg", "assets/img/productos/vibscanner-2-ex-4.jpg", "assets/img/productos/vibscanner-2-ex-5.jpg"],
+    texto: [
+      "VIBSCANNER 2 EX realiza de forma segura el registro de datos de vibraciones en atmósferas potencialmente explosivas."
+    ],
+    caracteristicas: [
+      "Certificado: II 3G Ex ec [ic] IIC T4 Gc y II 3D Ex tc [ic] IIIB T135°C Dc. Autorizado para zona 2 y 22 de ATEX",
+      "Recopilación rápida y exhaustiva de datos",
+      "No se requiere capacitación, gracias a una interfaz gráfica de usuario intuitiva",
+      "Mínimo tiempo de permanencia en la máquina, debido al procesamiento paralelo de datos digitales",
+      "Adquisición de datos triaxiales reales",
+      "El buscador de RPM genera una rápida determinación de RPM basada en la señal",
+      "Pantalla táctil: a prueba de golpes, de alto contraste, habilitada para guantes"
+    ],
+    docs: [{ nombre: "Catálogo VIBSCANNER 2 EX", url: "assets/docs/vibscanner/vibscanner-2-ex-catalogo.pdf" }] },
   { slug: "vibxpert-3-balancer", alias: ["vibxpert-ii-balancer"], nombre: "VIBXPERT 3 Balancer", cat: "monitoreo",
     desc: "Herramienta inteligente de balanceo en terreno de última generación.",
     img: "assets/img/productos/vibxpert-3-balancer.jpg",
