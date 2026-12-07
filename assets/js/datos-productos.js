@@ -818,7 +818,47 @@ var PRODUCTOS = [
     sinCatalogo: true, sinCotizacion: true, docs: [] },
 
   // ---------- Monitoreo de condición ----------
-  { slug: "vibxpert-ii", nombre: "VIBXPERT II", cat: "monitoreo", desc: "Recolección de datos, análisis de vibraciones y balanceo en terreno.", img: "", docs: [{ nombre: "Catálogo VIBXPERT II", url: "assets/docs/vibxpert/vibxpert-ii-catalogo.pdf" }, { nombre: "Datos técnicos VIBXPERT II", url: "assets/docs/vibxpert/vibxpert-ii-datos-tecnicos.pdf" }] },
+  { slug: "vibxpert-ii", nombre: "VIBXPERT II", cat: "monitoreo",
+    desc: "Recolección de datos, análisis de vibraciones y balanceo en terreno.",
+    img: "assets/img/productos/vibxpert-ii.jpg",
+    galeria: ["assets/img/productos/vibxpert-ii-2.jpg", "assets/img/productos/vibxpert-ii-3.jpg"],
+    texto: [
+      "La solución móvil para el monitoreo de la condición de la maquinaria. El VIBXPERT II de PRUFTECHNIK es el paquete móvil para registrar y analizar de forma rápida y confiable los datos de condición de las máquinas. Tras un tiempo de medición muy breve, el estado actual de la máquina se muestra en la pantalla a color y el especialista de mantenimiento puede analizar los datos en terreno. A partir de los datos registrados se pueden leer todos los valores de los distintos modos de valores característicos que son importantes para un análisis exacto de la condición de la máquina.",
+      "El equipo se utiliza directamente en terreno junto a la máquina: desde la sala de máquinas hasta el generador diésel de un petrolero, o desde una excavadora de cangilones hasta una turbina hidroeléctrica. Su diseño robusto permite intervenciones tanto rápidas como complejas, ya sea en instalaciones limpias o en ambientes industriales exigentes. VIBXPERT II marca el estándar en el monitoreo móvil de la condición de máquinas e instalaciones.",
+      "Además de un análisis de datos confiable, rápido y muy eficaz, el VIBXPERT II también se puede utilizar para el balanceo en operación. Esto lo convierte en el equipo más potente y eficaz del monitoreo de condición móvil. Es compatible con el software de análisis OMNITREND Center de PRUFTECHNIK, lo que permite obtener resultados de análisis muy eficientes y precisos.",
+      "Switchbox automático: la solución de alta confiabilidad para rutas. Los datos de calidad son clave para el éxito de un programa de mantenimiento basado en la confiabilidad. Las lecturas de vibración de una ruta deben tomarse siempre exactamente en el mismo lugar, de forma rápida y, a veces, por personal sin experiencia. A diferencia de un switchbox estándar, en el que el operador puede confundir los canales al girar la perilla manualmente, el switchbox automático de PRUFTECHNIK para VIBXPERT II descarta los errores humanos y permite incorporar al programa los puntos de medición de difícil acceso sin exponer al personal a riesgos.",
+      "El concepto de PRUFTECHNIK garantiza máxima confiabilidad de los datos de vibración, máxima eficiencia en la recolección rutinaria de datos, máxima seguridad para los operadores y máxima cobertura, con longitud de cable ilimitada gracias a su concepto único de sensores."
+    ],
+    caracteristicas: [
+      "Balanceo en terreno en uno y dos planos",
+      "Recolección de datos por rutas",
+      "Análisis de vibraciones",
+      "Mediciones de aceptación con plantillas de máquinas",
+      "Diagnóstico de fallas",
+      "Multímetro",
+      "Registro de datos",
+      "Inspección visual"
+    ],
+    specs: [
+      ["Entradas analógicas de vibración", "2 canales: tensión, corriente, acelerómetro IEPE o CLD"],
+      ["Rango de frecuencias", "CC a 51,2 kHz (aceleración desde 0,5 Hz)"],
+      ["Rango dinámico", "96 dB (medición) / 136 dB (total)"],
+      ["Frecuencia de muestreo", "Hasta 131 kHz por canal"],
+      ["Entrada de temperatura", "Termopar tipo K, -50 a +1000 °C"],
+      ["Entrada digital", "Pulso / tacómetro: RPM, disparador, keyphasor"],
+      ["Pulso de choque", "-10 a 80 dBsv / ±3 dBsv"],
+      ["RPM", "10 a 200.000 rpm"],
+      ["Norma", "Respuesta en frecuencia según ISO 2954"],
+      ["Pantalla", "TFT-LCD retroiluminada, VGA 640 x 480, 262.144 colores"],
+      ["Batería", "Ion de litio recargable, 7,2 V / 4,8 Ah (34 Wh); carga en menos de 5 horas"],
+      ["Procesador", "ARM de 800 MHz"],
+      ["Memoria", "128 MB de RAM; tarjeta CF integrada de 4 GB (2,7 GB para datos del usuario)"],
+      ["Interfaces", "USB 2.0, Ethernet, RS 232"],
+      ["Dimensiones", "186 x 162 x 52 mm"],
+      ["Peso", "Aprox. 1,1 kg"],
+      ["Temperatura de operación", "-10 °C a +60 °C"]
+    ],
+    docs: [{ nombre: "Catálogo VIBXPERT II", url: "assets/docs/vibxpert/vibxpert-ii-catalogo.pdf" }, { nombre: "Datos técnicos VIBXPERT II", url: "assets/docs/vibxpert/vibxpert-ii-datos-tecnicos.pdf" }] },
   { slug: "vibscanner-2", nombre: "VIBSCANNER 2", cat: "monitoreo",
     desc: "Recolector de datos de vibración de alta velocidad, triaxial, con lector RFID y 12 horas de batería.",
     img: "assets/img/productos/vibscanner-2.jpg",
