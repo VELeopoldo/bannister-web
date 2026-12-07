@@ -456,7 +456,7 @@ var PRODUCTOS = [
       ["Garantía", "1 año en piezas y mano de obra"],
       ["Norma", "Cumple y excede ASTM E1002-2011 para detección de fugas"]
     ],
-    docs: [] },
+    docs: [{ nombre: "Catálogo ULTRAPROBE 15000", url: "assets/docs/ultraprobe/ultraprobe-15000-brochure.pdf" }] },
   { slug: "ultraprobe-10000", nombre: "ULTRAPROBE 10000", cat: "ultrasonido",
     desc: "Sistema completo de gestión de activos por ultrasonido para el monitoreo de condición.",
     img: "assets/img/productos/ultraprobe-10000.jpg",
