@@ -285,12 +285,12 @@ var PRODUCTOS = [
       "Apta para diámetros de hasta 160 mm / 6 5/16″"
     ],
     specs: [
-      ["ALI 2.109set: dimensiones", "280 x 190 x 8 mm"],
-      ["ALI 2.109set: peso con maletín", "Aprox. 5,1 kg"],
-      ["ALI 2.109set: diámetro de eje", "Hasta 160 mm"],
-      ["ALI 2.109Lset (versión compacta): dimensiones", "163 x 127 x 8 mm"],
-      ["ALI 2.109Lset: peso con maletín", "1,5 kg"],
-      ["ALI 2.109Lset: diámetro de eje", "Hasta 100 mm"]
+      ["Dimensiones", "280 x 190 x 8 mm"],
+      ["Peso con maletín", "Aprox. 5,1 kg"],
+      ["Diámetro de eje", "Hasta 160 mm"],
+      ["Dimensiones", "163 x 127 x 8 mm"],
+      ["Peso con maletín", "1,5 kg"],
+      ["Diámetro de eje", "Hasta 100 mm"]
     ],
     docs: [{ nombre: "Catálogo abrazaderas extra finas ALI 2.109set", url: "assets/docs/abrazaderas-extrafinas/ali-2-109set-abrazaderas-extrafinas.pdf" }] },
   { slug: "ali-2-112set", sub: "accesorios", nombre: "ALI 2.112set", cat: "alineamiento-laser", desc: "Abrazadera magnética compacta para un montaje rápido.", img: "", docs: [] },
