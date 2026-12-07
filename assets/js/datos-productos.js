@@ -737,7 +737,7 @@ var PRODUCTOS = [
   { slug: "4cast", nombre: "4CAST", cat: "ultrasonido",
     desc: "Sistema fijo de alerta inteligente que monitorea sus rodamientos las 24 horas.",
     img: "assets/img/productos/4cast.jpg",
-    galeria: ["assets/img/productos/4cast-2.jpg"],
+    galeria: ["assets/img/productos/4cast-2.jpg", "assets/img/productos/4cast-3.jpg"],
     texto: [
       "Ahorre tiempo, proteja sus rodamientos y mejore la fiabilidad de su maquinaria.",
       "4CAST es un sistema fijo de alerta inteligente que monitorea los rodamientos las 24 horas del día, los 7 días de la semana, registrando datos y sonidos. Es ideal para equipos críticos, de difícil acceso y rodamientos de baja velocidad.",
