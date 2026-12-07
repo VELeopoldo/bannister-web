@@ -533,10 +533,10 @@ var PRODUCTOS = [
   { slug: "ultraprobe-2000", nombre: "ULTRAPROBE 2000", cat: "ultrasonido", desc: "Detector ultrasónico analógico con frecuencia ajustable.", img: "", docs: [] },
   { slug: "ultraprobe-100", nombre: "ULTRAPROBE 100", cat: "ultrasonido", desc: "Detector de fugas para programas de ahorro de energía.", img: "", docs: [] },
   { slug: "ultraprobe-401", nombre: "ULTRAPROBE 401 Grease Caddy", cat: "ultrasonido", desc: "Engrasador digital para programas de lubricación.", img: "", docs: [] },
-  { slug: "ue-spectralyzer", nombre: "UE SPECTRALYZER", cat: "ultrasonido", desc: "Optimización de programas de lubricación.", img: "", docs: [] },
   { slug: "ultraprobe-201", nombre: "ULTRAPROBE 201 Grease Caddy", cat: "ultrasonido", desc: "Lubricación guiada por ultrasonido para evitar el exceso o la falta de grasa.", img: "", docs: [] },
-  { slug: "ultratrend-dms", nombre: "Ultratrend DMS", cat: "ultrasonido", desc: "Software para registros, informes y alarmas.", img: "", docs: [] },
   { slug: "ultra-track-750", nombre: "ULTRA TRACK 805S", cat: "ultrasonido", desc: "Detecta emisiones de alta frecuencia de los equipos en operación.", img: "", docs: [] },
+  { slug: "ultratrend-dms", nombre: "Ultratrend DMS", cat: "ultrasonido", desc: "Software para registros, informes y alarmas.", img: "", docs: [] },
+  { slug: "ue-spectralyzer", nombre: "UE SPECTRALYZER", cat: "ultrasonido", desc: "Optimización de programas de lubricación.", img: "", docs: [] },
 
   // ---------- Monitoreo de condición ----------
   { slug: "vibxpert-ii", nombre: "VIBXPERT II", cat: "monitoreo", desc: "Recolección de datos, análisis de vibraciones y balanceo en terreno.", img: "", docs: [] },
