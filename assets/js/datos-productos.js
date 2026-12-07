@@ -314,7 +314,8 @@ var PRODUCTOS = [
     docs: [{ nombre: "Catálogo abrazadera magnética compacta ALI 2.112set", url: "assets/docs/abrazadera-magnetica/ali-2-112set-abrazadera-magnetica-compacta.pdf" }] },
   { slug: "ali-2-230", sub: "accesorios", nombre: "Abrazadera magnética deslizante", cat: "alineamiento-laser", desc: "Perfecto para la alineación de ejes que no giran.", img: "",
     texto: [
-      "La abrazadera para los casos en que no pueden girarse uno o ambos ejes."
+      "La abrazadera para los casos en que no pueden girarse uno o ambos ejes.",
+      "Esta abrazadera permite la alineación de ejes en los casos en que uno o ambos ejes no pueden girarse. Colocar el dispositivo deslizante magnético en la parte trasera del acoplamiento o en la esquina delantera del eje no acoplado y deslizarlo desde una posición de medición a la siguiente. Apto para diámetros de eje/acoplamiento a partir de aprox. 80 mm (3 1/8″)."
     ],
     caracteristicas: [
       "Se desliza alrededor de la brida de acoplamiento o los extremos del eje",
