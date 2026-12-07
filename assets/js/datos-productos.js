@@ -821,7 +821,7 @@ var PRODUCTOS = [
   { slug: "vibxpert-ii", nombre: "VIBXPERT II", cat: "monitoreo",
     desc: "Recolección de datos, análisis de vibraciones y balanceo en terreno.",
     img: "assets/img/productos/vibxpert-ii.jpg",
-    galeria: ["assets/img/productos/vibxpert-ii-2.jpg", "assets/img/productos/vibxpert-ii-3.jpg"],
+    galeria: ["assets/img/productos/vibxpert-ii-4.jpg", "assets/img/productos/vibxpert-ii-5.jpg", "assets/img/productos/vibxpert-ii-6.jpg", "assets/img/productos/vibxpert-ii-2.jpg", "assets/img/productos/vibxpert-ii-3.jpg"],
     texto: [
       "La solución móvil para el monitoreo de la condición de la maquinaria. El VIBXPERT II de PRUFTECHNIK es el paquete móvil para registrar y analizar de forma rápida y confiable los datos de condición de las máquinas. Tras un tiempo de medición muy breve, el estado actual de la máquina se muestra en la pantalla a color y el especialista de mantenimiento puede analizar los datos en terreno. A partir de los datos registrados se pueden leer todos los valores de los distintos modos de valores característicos que son importantes para un análisis exacto de la condición de la máquina.",
       "El equipo se utiliza directamente en terreno junto a la máquina: desde la sala de máquinas hasta el generador diésel de un petrolero, o desde una excavadora de cangilones hasta una turbina hidroeléctrica. Su diseño robusto permite intervenciones tanto rápidas como complejas, ya sea en instalaciones limpias o en ambientes industriales exigentes. VIBXPERT II marca el estándar en el monitoreo móvil de la condición de máquinas e instalaciones.",
