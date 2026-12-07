@@ -249,7 +249,35 @@ var PRODUCTOS = [
   { slug: "ali-2-230", sub: "accesorios", nombre: "ALI 2.230", cat: "alineamiento-laser", desc: "Dispositivo deslizante magnético para ejes que no giran.", img: "", docs: [] },
   { slug: "ali-2-451-461", sub: "accesorios", nombre: "ALI 2.451 y 2.461", cat: "alineamiento-laser", desc: "Abrazaderas universales para ejes cardán.", img: "", docs: [] },
   { slug: "ali-2-761set", sub: "accesorios", nombre: "ALI 2.761set", cat: "alineamiento-laser", desc: "Abrazadera magnética para acoplamientos de gran tamaño.", img: "", docs: [] },
-  { slug: "abrazaderas-cadena", alias: ["ali-2-891set"], sub: "accesorios", nombre: "Abrazaderas tipo cadena", cat: "alineamiento-laser", desc: "Las abrazaderas de cadenas se utilizan para fijar sensores o emisores láser con alta precisión en maquinaria rotativa, ejes y agujeros o soportes de cojinete durante trabajos de alineación industrial.", img: "", docs: [] },
+  { slug: "abrazaderas-cadena", alias: ["ali-2-891set"], sub: "accesorios", nombre: "Abrazaderas tipo cadena", cat: "alineamiento-laser", desc: "Las abrazaderas de cadenas se utilizan para fijar sensores o emisores láser con alta precisión en maquinaria rotativa, ejes y agujeros o soportes de cojinete durante trabajos de alineación industrial.", img: "",
+    texto: [
+      "Son las abrazaderas estándar para la alineación de ejes. Se usan de forma universal y aseguran un montaje firme y estable de los componentes de medición sobre el eje o la brida del acoplamiento.",
+      "El set ALI 2.891 incluye todo lo necesario para un montaje rápido y rígido: se adapta a casi cualquier eje o acoplamiento de 15 a 500 mm de diámetro y se instala en menos de un minuto."
+    ],
+    caracteristicas: [
+      "Montaje rápido y sencillo, en menos de un minuto",
+      "Diseño robusto y de alta calidad",
+      "Perforaciones exactas",
+      "Cuerpo resistente a la torsión",
+      "Compatibles con OPTALIGN y ROTALIGN",
+      "Repuestos disponibles"
+    ],
+    specs: [
+      ["ALI 2.891set", "Abrazadera de cadena compacta: 2 cuerpos con llave hexagonal, 2 cadenas de 300 mm, 2 cadenas de 600 mm, 4 postes de 115, 150, 200, 250 y 300 mm, y bolso de almacenamiento"],
+      ["ALI 2.118", "Abrazadera de cadena compacta: cuerpo, cadena de 600 mm, 2 postes de 200 mm y llave Allen de 4 mm"],
+      ["ALI 2.113 SET", "Set de 2 abrazaderas compactas con cadenas de 300 y 600 mm, postes de 115 a 300 mm y estuche enrollable"],
+      ["ALI 24.118", "Abrazadera de cadena para ejes de hasta 200 mm"],
+      ["ALI 2.461", "Abrazadera de cadena para ejes de gran diámetro, cadena de 1500 mm"],
+      ["ALI 2.451", "Abrazadera de cadena con brazo giratorio para ejes cardán"],
+      ["Cadena de 300 mm", "Diámetro de 20 a 100 mm"],
+      ["Cadena de 600 mm", "Diámetro de 20 a 200 mm"],
+      ["Cadena de 1500 mm", "Diámetro de 50 a 500 mm (20 a 400 mm con abrazadera compacta)"],
+      ["Poste máximo en abrazadera compacta", "300 mm. Sobre 200 mm se requiere puente antitorsión"]
+    ],
+    docs: [
+      { nombre: "Catálogo abrazaderas tipo cadena", url: "assets/docs/abrazaderas-cadena/abrazaderas-tipo-cadena-catalogo.pdf" },
+      { nombre: "Abrazadera de cadena compacta ALI 2.891set", url: "assets/docs/abrazaderas-cadena/ali-2-891set-abrazadera-compacta.pdf" }
+    ] },
   { slug: "lamibloc", sub: "accesorios", nombre: "LAMIBLOC", cat: "alineamiento-laser", desc: "Lainas laminadas de acero inoxidable para alineación de máquinas.",
     img: "assets/img/productos/lamibloc.jpg",
     galeria: ["assets/img/productos/lamibloc-2.jpg", "assets/img/productos/lamibloc-3.jpg", "assets/img/productos/lamibloc-4.jpg"],
