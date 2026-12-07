@@ -274,7 +274,7 @@ var PRODUCTOS = [
       { nombre: "Catálogo abrazaderas tipo cadena", url: "assets/docs/abrazaderas-cadena/abrazaderas-tipo-cadena-catalogo.pdf" },
       { nombre: "Abrazadera de cadena compacta ALI 2.891set", url: "assets/docs/abrazaderas-cadena/ali-2-891set-abrazadera-compacta.pdf" }
     ] },
-  { slug: "ali-2-109set", sub: "accesorios", nombre: "ALI 2.109set", cat: "alineamiento-laser", desc: "Abrazadera extrafina para espacios muy reducidos.", img: "", docs: [] },
+  { slug: "ali-2-109set", sub: "accesorios", nombre: "Abrazaderas extra finas", cat: "alineamiento-laser", desc: "Abrazadera extrafina para espacios muy reducidos.", img: "", docs: [] },
   { slug: "ali-2-112set", sub: "accesorios", nombre: "ALI 2.112set", cat: "alineamiento-laser", desc: "Abrazadera magnética compacta para un montaje rápido.", img: "", docs: [] },
   { slug: "ali-2-230", sub: "accesorios", nombre: "ALI 2.230", cat: "alineamiento-laser", desc: "Dispositivo deslizante magnético para ejes que no giran.", img: "", docs: [] },
   { slug: "ali-2-451-461", sub: "accesorios", nombre: "ALI 2.451 y 2.461", cat: "alineamiento-laser", desc: "Abrazaderas universales para ejes cardán.", img: "", docs: [] },
