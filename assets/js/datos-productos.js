@@ -250,8 +250,46 @@ var PRODUCTOS = [
   { slug: "ali-2-451-461", sub: "accesorios", nombre: "ALI 2.451 y 2.461", cat: "alineamiento-laser", desc: "Abrazaderas universales para ejes cardán.", img: "", docs: [] },
   { slug: "ali-2-761set", sub: "accesorios", nombre: "ALI 2.761set", cat: "alineamiento-laser", desc: "Abrazadera magnética para acoplamientos de gran tamaño.", img: "", docs: [] },
   { slug: "ali-2-891set", sub: "accesorios", nombre: "ALI 2.891set", cat: "alineamiento-laser", desc: "Abrazaderas universales compactas.", img: "", docs: [] },
-  { slug: "lamibloc", sub: "accesorios", nombre: "LAMIBLOC", cat: "alineamiento-laser", desc: "Paquetes de lainas laminadas de acero inoxidable.", img: "", docs: [] },
-  { slug: "permabloc", sub: "accesorios", nombre: "PERMABLOC", cat: "alineamiento-laser", desc: "Lainas precortadas de acero inoxidable.", img: "", docs: [] },
+  { slug: "lamibloc", sub: "accesorios", nombre: "LAMIBLOC", cat: "alineamiento-laser", desc: "Lainas laminadas de acero inoxidable para alineación de máquinas.",
+    img: "assets/img/productos/lamibloc.jpg",
+    texto: [
+      "Las lainas LAMIBLOC son lainas laminadas para la alineación de máquinas. Cada laina de 1 mm está formada por 20 capas de 0,05 mm de espesor cada una, que se separan fácilmente hasta lograr el espesor requerido.",
+      "Son ideales cuando no es práctico llevar a terreno el surtido completo de lainas de un solo espesor. Basta un puñado de lainas LAMIBLOC para ajustar perfectamente la alineación vertical en una fracción del tiempo habitual."
+    ],
+    caracteristicas: [
+      "Distintos tamaños que se adaptan a todas las patas de máquina",
+      "Acero inoxidable resistente a la corrosión",
+      "Perfectamente planas para evitar vibraciones y pata coja, incluso apiladas varios milímetros",
+      "1 mm de espesor, fáciles de separar en capas hasta 0,05 mm",
+      "10 piezas en un empaque práctico"
+    ],
+    docs: [{ nombre: "Catálogo LAMIBLOC", url: SITIO_ACTUAL + "2019/07/Lamibloc.pdf" }] },
+  { slug: "permabloc", sub: "accesorios", nombre: "PERMABLOC", cat: "alineamiento-laser", desc: "Lainas precortadas de acero inoxidable, en cajas de surtido o tamaños individuales.",
+    img: "assets/img/productos/permabloc.jpg",
+    galeria: ["assets/img/productos/permabloc-2.jpg"],
+    texto: [
+      "Las lainas PERMABLOC están disponibles en cajas de surtido con distintas configuraciones o en tamaños individuales para reposición.",
+      "Las cajas PERMABLOC completas son fáciles de transportar y ofrecen almacenamiento seguro y un orden claro de todas las lainas, con el tamaño y espesor siempre a mano.",
+      "Las lainas precortadas reducen los costos de mano de obra en instalaciones y reparaciones, facilitan el control de inventario y evitan el riesgo de cortes al fabricar e instalar lainas de bordes filosos."
+    ],
+    caracteristicas: [
+      "Cajas de surtido livianas (IP67) en seis configuraciones",
+      "Cinco tamaños de pata de máquina y nueve espesores",
+      "Acero inoxidable de alta calidad resistente a la corrosión",
+      "Perfectamente planas para un apoyo de máquina estable",
+      "Lengüeta perforada para facilitar su colocación y retiro"
+    ],
+    caracTitulo: "Características principales",
+    specs: [
+      ["Cantidad por tamaño y espesor", "20 piezas de 0,025 a 1,0 mm. 10 piezas de 2 mm. 8 piezas de 3 mm"],
+      ["ALI 2.861-KP", "Tamaños A y B, 316 lainas, 8 kg, caja de 41,1 x 32,3 x 16,8 cm"],
+      ["ALI 2.862-KP", "Tamaño C, 158 lainas, 7 kg, caja de 41,1 x 32,3 x 16,8 cm"],
+      ["ALI 2.863-KP", "Tamaño D, 158 lainas, 10 kg, caja de 41,1 x 32,3 x 16,8 cm"],
+      ["ALI 2.864-KP", "Tamaños C y D, 316 lainas, 17 kg, caja de 55,1 x 35,8 x 22,6 cm"],
+      ["ALI 2.866-KP", "Tamaño E, 138 lainas, 24 kg, caja de 55,1 x 35,8 x 22,6 cm"],
+      ["ALI 2.860-KP", "Tamaños A, B, C y D, 632 lainas, 22 kg, caja de 55,1 x 35,8 x 22,6 cm"]
+    ],
+    docs: [{ nombre: "Cajas de surtido PERMABLOC", url: "assets/docs/permabloc/permabloc-cajas-surtido.pdf" }] },
 
   // ---------- Ultrasonido pasivo ----------
   { slug: "ultraprobe-15000", nombre: "ULTRAPROBE 15000", cat: "ultrasonido", desc: "Un laboratorio de ultrasonido completo en la mano: pantalla táctil, análisis espectral, cámara y termómetro infrarrojo.", img: SITIO_ACTUAL + "2019/05/ultraprobe15000.png", docs: [{ nombre: "Catálogo ULTRAPROBE 15000", url: SITIO_ACTUAL + "2019/07/ULTRAPROBE-15000.pdf" }], destacado: true },
