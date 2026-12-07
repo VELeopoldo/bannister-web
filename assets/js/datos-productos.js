@@ -734,6 +734,68 @@ var PRODUCTOS = [
       ["Firmware", "Actualizable"]
     ],
     docs: [{ nombre: "Catálogo ULTRATRAK 850S", url: "assets/docs/ultraprobe/ultratrak-850s-brochure.pdf" }] },
+  { slug: "4cast", nombre: "4CAST", cat: "ultrasonido",
+    desc: "Sistema fijo de alerta inteligente que monitorea sus rodamientos las 24 horas.",
+    img: "assets/img/productos/4cast.jpg",
+    galeria: ["assets/img/productos/4cast-2.jpg"],
+    texto: [
+      "Ahorre tiempo, proteja sus rodamientos y mejore la fiabilidad de su maquinaria.",
+      "4CAST es un sistema fijo de alerta inteligente que monitorea los rodamientos las 24 horas del día, los 7 días de la semana, registrando datos y sonidos. Es ideal para equipos críticos, de difícil acceso y rodamientos de baja velocidad.",
+      "Dispone de alarmas de nivel bajo y alto, y envía los datos y las muestras de sonido al software Ultratrend DMS para su análisis."
+    ],
+    caracteristicas: [
+      "Transductores instalados de forma permanente para monitoreo 24/7",
+      "Alarmas de nivel bajo y alto",
+      "Envía datos y muestras de sonido al software Ultratrend DMS",
+      "Muestreo programable en minutos, horas o días",
+      "Niveles de alarma personalizables",
+      "Informes e intervalos de registro personalizados",
+      "Monitorea hasta 4 rodamientos por unidad"
+    ],
+    specs: [
+      ["Carcasa", "Acero inoxidable; 22,8 x 15,24 x 7,62 cm"],
+      ["Peso", "2,1 kg"],
+      ["Alimentación", "24 V, 1 A"],
+      ["Circuito", "Analógico de estado sólido y digital SMD, con compensación de temperatura y verdadero valor RMS"],
+      ["Respuesta de frecuencia", "20 a 100 kHz, centrada en 30 kHz"],
+      ["Tiempo de respuesta", "Menor a 10 ms"],
+      ["Temperatura de operación", "0 °C a 50 °C"],
+      ["Transductor", "Piezoeléctrico RAS de acero inoxidable"],
+      ["Cable", "BNC a BNC, 7,62 m; hasta 30,48 m a pedido"],
+      ["Montaje del transductor", "Rosca hembra 10/32"],
+      ["Software", "Ultratrend DMS 6.0 o superior"]
+    ],
+    docs: [] },
+  { slug: "4site", nombre: "4SITE", cat: "ultrasonido",
+    desc: "Monitoreo en línea por ultrasonido para equipos eléctricos críticos.",
+    img: "assets/img/productos/4site.jpg",
+    galeria: ["assets/img/productos/4site-2.jpg"],
+    texto: [
+      "4SITE es una solución de monitoreo en línea para equipos críticos de transmisión y distribución eléctrica.",
+      "Reduce la sobrecarga de datos transmitiendo solo la información optimizada. Escucha de forma continua las primeras señales de arco eléctrico, descarga parcial y efecto corona, que luego se analizan con software espectral."
+    ],
+    caracteristicas: [
+      "Monitoreo en línea 24/7",
+      "Inspección más segura y sencilla",
+      "Transmite solo los datos que pueden ser indicios tempranos de falla",
+      "No invasivo: utiliza ultrasonido transmitido por el aire",
+      "Monitorea hasta 4 gabinetes",
+      "Detecta efecto corona, descarga parcial, arco eléctrico y vibración mecánica en transformadores"
+    ],
+    specs: [
+      ["Carcasa", "Acero inoxidable; 22,8 x 15,24 x 7,62 cm"],
+      ["Peso", "2,1 kg"],
+      ["Alimentación", "24 V, 1 A"],
+      ["Circuito", "Analógico de estado sólido y digital SMD, con compensación de temperatura y verdadero valor RMS"],
+      ["Respuesta de frecuencia", "20 a 100 kHz, centrada en 40 kHz"],
+      ["Tiempo de respuesta", "Menor a 10 ms"],
+      ["Temperatura de operación", "0 °C a 50 °C"],
+      ["Transductor", "Piezoeléctrico RAS de acero inoxidable"],
+      ["Cable", "BNC a BNC, 7,62 m; hasta 30,48 m a pedido"],
+      ["Montaje del transductor", "Rosca hembra 10/32"],
+      ["Software", "Ultratrend DMS 6.0 o superior"]
+    ],
+    docs: [] },
   { slug: "ultratrend-dms", nombre: "Ultratrend DMS", cat: "ultrasonido", desc: "Software para registros, informes y alarmas.", img: "", docs: [] },
   { slug: "ue-spectralyzer", nombre: "UE SPECTRALYZER", cat: "ultrasonido", desc: "Optimización de programas de lubricación.", img: "", docs: [] },
 
