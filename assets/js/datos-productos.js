@@ -821,7 +821,7 @@ var PRODUCTOS = [
   { slug: "vibxpert-ii", nombre: "VIBXPERT II", cat: "monitoreo", desc: "Recolección de datos, análisis de vibraciones y balanceo en terreno.", img: "", docs: [] },
   { slug: "vibscanner-2", nombre: "VIBSCANNER 2", cat: "monitoreo", desc: "Recolector de datos de vibración de alta velocidad, triaxial, con lector RFID y 10 horas de batería.", img: SITIO_ACTUAL + "2019/05/vibs.jpg", docs: [{ nombre: "Catálogo VIBSCANNER 2", url: SITIO_ACTUAL + "2019/05/VIBSCANNER-2-Brochure.pdf" }], destacado: true },
   { slug: "vibscanner-2-ex", nombre: "VIBSCANNER 2 EX", cat: "monitoreo", desc: "Medición de vibraciones en lugares de trabajo peligrosos.", img: "", docs: [] },
-  { slug: "vibxpert-ii-balancer", nombre: "VIBXPERT II Balancer", cat: "monitoreo", desc: "Balanceo en terreno simple y rápido.", img: "", docs: [] },
+  { slug: "vibxpert-3-balancer", alias: ["vibxpert-ii-balancer"], nombre: "VIBXPERT 3 Balancer", cat: "monitoreo", desc: "Balanceo en terreno simple y rápido.", img: "", docs: [] },
   { slug: "vibguard-iiot", nombre: "VIBGUARD IIoT", cat: "monitoreo", desc: "Monitoreo y diagnóstico de condición en línea.", img: "", docs: [], destacado: true },
   { slug: "vibguard-compact", nombre: "VIBGUARD compact", cat: "monitoreo", desc: "Monitoreo en línea para grupos de máquinas individuales.", img: "", docs: [] },
   { slug: "vibrex", nombre: "VIBREX", cat: "monitoreo", desc: "Monitoreo para la protección de máquinas.", img: "", docs: [] },
