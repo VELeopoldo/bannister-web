@@ -973,6 +973,7 @@ var PRODUCTOS = [
   { slug: "vibguard-iiot", nombre: "VIBGUARD IIoT", cat: "monitoreo",
     desc: "Monitoreo y diagnóstico de condición en línea, con exploración rápida sincronizada de 20 canales.",
     img: "assets/img/productos/vibguard-iiot.jpg",
+    galeria: ["assets/img/productos/vibguard-iiot-2.jpg", "assets/img/productos/vibguard-iiot-3.jpg"],
     texto: [
       "VIBGUARD IIoT está disponible con 16 o 20 canales de medición, los cuales se muestrean en paralelo o de manera sincrónica; ello permite que incluso los equipos más complejos puedan monitorizarse de manera continua y protegerse frente a paradas no planificadas.",
       "VIBGUARD IIoT funciona de manera autónoma y realiza tareas de medición automáticamente. Los datos de medición, como la señal de tiempo, valor característico, espectro FFT, trayectoria cinética de ondas (órbitas) o el par motor se procesan en paralelo y prácticamente en tiempo real; asimismo, dichos datos pueden correlacionarse con el proceso de producción en curso. La rapidez con que procesa los datos convierte a VIBGUARD IIoT en el equipo perfecto de monitorización y diagnóstico para sistemas con ciclos cortos de funcionamiento, como grúas, máquinas-herramientas o prensas, o para máquinas con procesos muy dinámicos, aerogeneradores o transportadores de cadena.",
@@ -990,7 +991,7 @@ var PRODUCTOS = [
       "Con protocolo MQTT para una supervisión a distancia del estado de las instalaciones desde cualquier lugar del mundo",
       "Totalmente compatible con el Internet industrial de las cosas"
     ],
-    docs: [], destacado: true },
+    docs: [{ nombre: "Catálogo VIBGUARD", url: "assets/docs/vibguard/vibguard-catalogo.pdf" }, { nombre: "Datos técnicos VIBGUARD IIoT", url: "assets/docs/vibguard/vibguard-iiot-datos-tecnicos.pdf" }], destacado: true },
   { slug: "vibguard-compact", nombre: "VIBGUARD compact", cat: "monitoreo", desc: "Monitoreo en línea para grupos de máquinas individuales.", img: "", docs: [] },
   { slug: "vibrex", nombre: "VIBREX", cat: "monitoreo", desc: "Monitoreo para la protección de máquinas.", img: "", docs: [] },
   { slug: "vibrotector", nombre: "VIBROTECTOR", cat: "monitoreo", desc: "Transmisores de vibración para la protección de máquinas.", img: "", docs: [] },
