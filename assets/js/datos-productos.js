@@ -492,7 +492,7 @@ var PRODUCTOS = [
       ["Modos de operación", "Tiempo real, instantáneo, lectura pico, almacenamiento y pantallas de aplicación específicas"],
       ["Norma", "Cumple y excede ASTM E1002-2005 para detección de fugas"]
     ],
-    docs: [] },
+    docs: [{ nombre: "Catálogo ULTRAPROBE 10000", url: "assets/docs/ultraprobe/ultraprobe-10000-brochure.pdf" }] },
   { slug: "ultraprobe-9000", nombre: "ULTRAPROBE 9000", cat: "ultrasonido", destacado: true,
     desc: "Amplíe su capacidad de inspección con la tecnología de ultrasonido digital.",
     img: "assets/img/productos/ultraprobe-9000.jpg",
