@@ -870,19 +870,24 @@ var PRODUCTOS = [
     img: "assets/img/productos/vibxpert-3-balancer.jpg",
     galeria: ["assets/img/productos/vibxpert-3-balancer-2.jpg", "assets/img/productos/vibxpert-3-balancer-3.jpg", "assets/img/productos/vibxpert-3-balancer-4.jpg", "assets/img/productos/vibxpert-3-balancer-5.jpg"],
     texto: [
-      "El VIBXPERT 3 Balancer es la herramienta inteligente de balanceo de máquinas de última generación: mejora la experiencia del usuario, acelera el flujo de trabajo de balanceo en terreno y refuerza el estado de los activos.",
-      "El desbalanceo es una de las causas más comunes de paradas imprevistas y de daños costosos: rodamientos, sellos, acoplamientos y otros componentes se desgastan mucho más rápido. El VIBXPERT 3 Balancer maximiza la eficacia del balanceo mediante funciones de software avanzadas que reducen el número de pasos necesarios, ahorrando tiempo a los equipos de mantenimiento.",
-      "Viene preconfigurado con plantillas de máquinas personalizables y una interfaz táctil intuitiva, para que incluso técnicos que balancean con poca frecuencia puedan corregir eficazmente el desbalanceo y obtener datos confiables."
+      "La solución móvil para el monitoreo de la condición de la maquinaria. El VIBXPERT 3 Balancer es una herramienta inteligente y avanzada de balanceo en terreno y monitoreo de condición, que permite corregir fallas de desbalanceo de forma rápida y eficaz.",
+      "El resultado es un mayor tiempo de operación de los activos en su máximo rendimiento, un uso más eficaz de los recursos y un mayor valor para el negocio.",
+      "La solución de balanceo en terreno de nueva generación. El desbalanceo, producto de una distribución desigual de la masa alrededor de un eje de rotación, es la principal causa de paradas imprevistas y daños costosos. Hoy las máquinas operan a velocidades variables, a veces cerca de su capacidad de diseño, lo que aumenta el riesgo de vibración resonante. Las máquinas balanceadas reducen ese riesgo. El VIBXPERT 3 Balancer ofrece una experiencia muy eficiente y centrada en el usuario, resultados de balanceo más rápidos con mejor información y una detección de fallas mejorada en los activos rotativos.",
+      "Plantillas de máquinas: cuenta con una interfaz interactiva con plantillas de máquinas preconfiguradas y personalizables, que reducen la complejidad del proceso de balanceo.",
+      "Procesamiento moderno de datos: sus cálculos optimizados por software a partir de los datos brutos del sensor permiten mediciones más rápidas e información completa durante el balanceo, incluidos niveles globales de vibración, espectros FFT, fase y forma de onda en el tiempo.",
+      "Medición en 6 canales: mejora la detección de fallas mediante la medición sincrónica de 6 canales, lo que permite minimizar los niveles globales de vibración simultáneamente en todos los puntos de medición de la máquina.",
+      "Informes de balanceo mejorados: incluyen toda la información necesaria, como niveles globales de vibración, gráficos espectrales, diagramas polares y detalles de la máquina, entre otros."
     ],
+    caracTitulo: "Con el VIBXPERT 3 Balancer usted puede",
     caracteristicas: [
-      "Captura de vibraciones en hasta seis puntos de medición simultáneamente, con seis canales analógicos",
-      "Registro simultáneo de formas de onda, valores globales, espectros FFT y fase en todos los puntos durante el balanceo",
-      "Cálculos optimizados que minimizan la vibración global en todos los puntos de medición a la vez",
-      "Informes de balanceo completos: niveles globales, gráficos espectrales, diagramas polares y detalles de la máquina",
-      "Detección temprana de fallas en máquinas y rodamientos con espectros FFT y de envolvente",
-      "Diseño resistente a golpes y caídas, pantalla resistente a rayones y protección IP65",
-      "Batería para una jornada completa de 8 horas",
-      "Botones duplicados a ambos lados para usuarios zurdos o diestros, y correa para el hombro integrada"
+      "Aumentar la confiabilidad de su maquinaria reduciendo los niveles excesivos de vibración",
+      "Mejorar la seguridad reduciendo los posibles riesgos de los equipos",
+      "Aumentar la disponibilidad identificando y corrigiendo el desbalanceo a tiempo",
+      "Ayudar a cumplir las normas de la industria y los requisitos regulatorios",
+      "Mejorar la eficiencia energética de la maquinaria rotativa, con el consiguiente ahorro de costos",
+      "Maximizar la eficiencia, calidad y precisión de los trabajos de balanceo en terreno",
+      "Trabajar todo el día: batería para una jornada completa de 8 horas",
+      "Operar en ambientes exigentes: diseño resistente a golpes y caídas, pantalla resistente a rayones y protección IP65"
     ],
     specs: [
       ["Canales de medición", "6 canales analógicos sincrónicos y 2 entradas de disparo"],
