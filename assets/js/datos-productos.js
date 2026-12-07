@@ -818,7 +818,7 @@ var PRODUCTOS = [
     sinCatalogo: true, sinCotizacion: true, docs: [] },
 
   // ---------- Monitoreo de condición ----------
-  { slug: "vibxpert-ii", nombre: "VIBXPERT II", cat: "monitoreo", desc: "Recolección de datos, análisis de vibraciones y balanceo en terreno.", img: "", docs: [] },
+  { slug: "vibxpert-ii", nombre: "VIBXPERT II", cat: "monitoreo", desc: "Recolección de datos, análisis de vibraciones y balanceo en terreno.", img: "", docs: [{ nombre: "Catálogo VIBXPERT II", url: "assets/docs/vibxpert/vibxpert-ii-catalogo.pdf" }, { nombre: "Datos técnicos VIBXPERT II", url: "assets/docs/vibxpert/vibxpert-ii-datos-tecnicos.pdf" }] },
   { slug: "vibscanner-2", nombre: "VIBSCANNER 2", cat: "monitoreo",
     desc: "Recolector de datos de vibración de alta velocidad, triaxial, con lector RFID y 12 horas de batería.",
     img: "assets/img/productos/vibscanner-2.jpg",
