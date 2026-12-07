@@ -456,7 +456,7 @@ var PRODUCTOS = [
       ["Garantía", "1 año en piezas y mano de obra"],
       ["Norma", "Cumple y excede ASTM E1002-2011 para detección de fugas"]
     ],
-    docs: [{ nombre: "Catálogo ULTRAPROBE 15000", url: "assets/docs/ultraprobe/ultraprobe-15000-catalogo.pdf" }] },
+    docs: [] },
   { slug: "ultraprobe-10000", nombre: "ULTRAPROBE 10000", cat: "ultrasonido",
     desc: "Sistema completo de gestión de activos por ultrasonido para el monitoreo de condición.",
     img: "assets/img/productos/ultraprobe-10000.jpg",
@@ -492,7 +492,7 @@ var PRODUCTOS = [
       ["Modos de operación", "Tiempo real, instantáneo, lectura pico, almacenamiento y pantallas de aplicación específicas"],
       ["Norma", "Cumple y excede ASTM E1002-2005 para detección de fugas"]
     ],
-    docs: [{ nombre: "Catálogo ULTRAPROBE 10000", url: "assets/docs/ultraprobe/ultraprobe-10000-catalogo.pdf" }] },
+    docs: [] },
   { slug: "ultraprobe-9000", nombre: "ULTRAPROBE 9000", cat: "ultrasonido", destacado: true,
     desc: "Amplíe su capacidad de inspección con la tecnología de ultrasonido digital.",
     img: "assets/img/productos/ultraprobe-9000.jpg",
@@ -528,7 +528,7 @@ var PRODUCTOS = [
       ["Modos de operación", "Tiempo real, instantáneo, lectura pico y almacenamiento"],
       ["Norma", "Cumple y excede ASTM E1002-2005 para detección de fugas"]
     ],
-    docs: [{ nombre: "Catálogo ULTRAPROBE 9000", url: "assets/docs/ultraprobe/ultraprobe-9000-catalogo.pdf" }] },
+    docs: [] },
   { slug: "ultraprobe-3000", nombre: "ULTRAPROBE 3000", cat: "ultrasonido",
     desc: "La solución digital Ultraprobe para ahorrar energía.",
     img: "assets/img/productos/ultraprobe-3000.jpg",
@@ -564,7 +564,7 @@ var PRODUCTOS = [
       ["Peso", "Pistola 0,45 kg; maletín completo 4,99 kg"],
       ["Norma", "Cumple y excede ASTM E1002-2005 para detección de fugas"]
     ],
-    docs: [{ nombre: "Catálogo ULTRAPROBE 3000", url: "assets/docs/ultraprobe/ultraprobe-3000-catalogo.pdf" }] },
+    docs: [] },
   { slug: "ultraprobe-2000", nombre: "ULTRAPROBE 2000", cat: "ultrasonido",
     desc: "Detector analógico por ultrasonido, duradero, para una inspección rápida y precisa.",
     img: "assets/img/productos/ultraprobe-2000.jpg",
@@ -597,7 +597,7 @@ var PRODUCTOS = [
       ["Umbral", "1 x 10⁻² a 1 x 10⁻³ std. cc/s"],
       ["Garantía", "1 año; 5 años con registro de garantía"]
     ],
-    docs: [{ nombre: "Catálogo ULTRAPROBE 2000", url: "assets/docs/ultraprobe/ultraprobe-2000-catalogo.pdf" }] },
+    docs: [] },
   { slug: "ultraprobe-100", nombre: "ULTRAPROBE 100", cat: "ultrasonido", desc: "Detector de fugas para programas de ahorro de energía.", img: "", docs: [] },
   { slug: "ultraprobe-401", nombre: "ULTRAPROBE 401 Grease Caddy", cat: "ultrasonido", desc: "Engrasador digital para programas de lubricación.", img: "", docs: [] },
   { slug: "ultraprobe-201", nombre: "ULTRAPROBE 201 Grease Caddy", cat: "ultrasonido", desc: "Lubricación guiada por ultrasonido para evitar el exceso o la falta de grasa.", img: "", docs: [] },
