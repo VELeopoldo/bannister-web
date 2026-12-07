@@ -356,7 +356,17 @@ var PRODUCTOS = [
       { nombre: "Alineación de ejes cardánicos", url: "assets/docs/abrazaderas-cardanicas/alineacion-ejes-cardanicos.pdf" },
       { nombre: "Catálogo abrazaderas cardánicas", url: "assets/docs/abrazaderas-cardanicas/abrazaderas-cardanicas-catalogo.pdf" }
     ] },
-  { slug: "ali-2-761set", sub: "accesorios", nombre: "Abrazadera magnética para orificios", cat: "alineamiento-laser", desc: "Abrazadera magnética para acoplamientos de gran tamaño.", img: "", docs: [] },
+  { slug: "ali-2-761set", sub: "accesorios", nombre: "Abrazadera magnética para orificios", cat: "alineamiento-laser", desc: "Abrazadera magnética para acoplamientos muy grandes.", img: "",
+    texto: [
+      "Esta abrazadera sustituye el dispositivo de sujeción de cadena compacto en acoplamientos grandes con agujeros roscados grandes. Es especialmente útil cuando el espacio libre radial alrededor del borde del acoplamiento está limitado. Con esta abrazadera, el láser se irradia a través de una perforación del acoplamiento, quedando montados el láser y el sensor debajo del borde."
+    ],
+    caracTitulo: "Para acoplamientos muy grandes con agujeros roscados grandes",
+    caracteristicas: [
+      "No requiere espacio libre radial",
+      "Para cualquier superficie ferromagnética",
+      "Muy estable, no obstante fácil de ajustar"
+    ],
+    docs: [] },
   { slug: "lamibloc", sub: "accesorios", nombre: "LAMIBLOC", cat: "alineamiento-laser", desc: "Lainas laminadas de acero inoxidable para alineación de máquinas.",
     img: "assets/img/productos/lamibloc.jpg",
     galeria: ["assets/img/productos/lamibloc-2.jpg", "assets/img/productos/lamibloc-3.jpg", "assets/img/productos/lamibloc-4.jpg"],
