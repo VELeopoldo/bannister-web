@@ -795,7 +795,7 @@ var PRODUCTOS = [
       ["Montaje del transductor", "Rosca hembra 10/32"],
       ["Software", "Ultratrend DMS 6.0 o superior"]
     ],
-    docs: [] },
+    docs: [{ nombre: "Catálogo 4SITE", url: "assets/docs/ultraprobe/4site-catalogo.pdf" }] },
   { slug: "ultratrend-dms", nombre: "Ultratrend DMS", cat: "ultrasonido", desc: "Software para registros, informes y alarmas.", img: "", docs: [] },
   { slug: "ue-spectralyzer", nombre: "UE SPECTRALYZER", cat: "ultrasonido", desc: "Optimización de programas de lubricación.", img: "", docs: [] },
 
