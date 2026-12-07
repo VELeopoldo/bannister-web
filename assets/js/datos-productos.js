@@ -974,7 +974,6 @@ var PRODUCTOS = [
   { slug: "vibguard-compact", nombre: "VIBGUARD compact", cat: "monitoreo", desc: "Monitoreo en línea para grupos de máquinas individuales.", img: "", docs: [] },
   { slug: "vibrex", nombre: "VIBREX", cat: "monitoreo", desc: "Monitoreo para la protección de máquinas.", img: "", docs: [] },
   { slug: "vibrotector", nombre: "VIBROTECTOR", cat: "monitoreo", desc: "Transmisores de vibración para la protección de máquinas.", img: "", docs: [] },
-  { slug: "omnitrend-asset-view", nombre: "OMNITREND Asset View", cat: "monitoreo", desc: "Vista general del estado de la planta.", img: "", docs: [] },
   { slug: "omnitrend-center", nombre: "OMNITREND Center", cat: "monitoreo", desc: "Software principal para los instrumentos portátiles de vibración.", img: "", docs: [] },
 
   // ---------- Termografía ----------
