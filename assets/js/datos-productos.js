@@ -272,6 +272,7 @@ var PRODUCTOS = [
   // ---------- Calentadores ----------
   { slug: "eddytherm-2x", nombre: "EDDYTHERM 2X", cat: "calentadores", desc: "Sistema de calentamiento por inducción para rodamientos y piezas pequeñas y medianas, de hasta 80 kg.",
     img: "assets/img/productos/eddytherm-2x.jpg",
+    galeria: ["assets/img/productos/eddytherm-2x-2.jpg", "assets/img/productos/eddytherm-2x-3.jpg"],
     texto: [
       "EDDYTHERM 2x calienta por inducción piezas de trabajo y rodamientos de hasta 80 kg, hasta una temperatura de 240 °C. Está disponible en versiones de 200 a 575 V, 50/60 Hz.",
       "En pocos minutos, el rodamiento se precalienta de forma segura, se expande y se desliza sin esfuerzo sobre el eje. Al enfriarse recupera su tamaño original, logrando el ajuste preciso deseado. Las tolerancias y propiedades del material se conservan, sin pasos de trabajo adicionales.",
@@ -300,7 +301,7 @@ var PRODUCTOS = [
       ["Distancia entre columnas", "120 mm"],
       ["Peso (versión estándar)", "38 kg"]
     ],
-    docs: [{ nombre: "Catálogo EDDYTHERM", url: SITIO_ACTUAL + "2019/06/EDDYTHERM-Brochure.pdf" }], destacado: true },
+    docs: [{ nombre: "Catálogo EDDYTHERM", url: SITIO_ACTUAL + "2019/06/EDDYTHERM-Brochure.pdf" }, { nombre: "Datos técnicos EDDYTHERM", url: "assets/docs/eddytherm/eddytherm-datos-tecnicos.pdf" }], destacado: true },
   { slug: "eddytherm-portable", nombre: "EDDYTHERM Portable", cat: "calentadores", desc: "Calentador por inducción portátil para rodamientos pequeños, de hasta 10 kg.", img: "assets/img/productos/eddytherm-portable.jpg",
     texto: [
       "Pruftechnik no solo suministra sistemas de alineación de primer nivel, sino también las herramientas adecuadas de calentamiento por inducción para montar rodamientos en ejes. El calentamiento por inducción aporta seguridad, eficiencia y ahorro de energía.",
