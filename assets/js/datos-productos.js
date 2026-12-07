@@ -119,6 +119,7 @@ var PRODUCTOS = [
       { nombre: "Guía rápida", url: "assets/docs/rotalign-core/rotalign-core-guia-rapida.pdf" }
     ], destacado: true },
   { slug: "alignment-reliability-center", nombre: "ALIGNMENT RELIABILITY CENTER 4.0", cat: "alineamiento-laser", desc: "Software para gestionar los datos de las mediciones de alineación.", img: "assets/img/productos/alignment-reliability-center.jpg",
+    galeria: ["assets/img/productos/alignment-reliability-center-2.jpg"],
     caracTitulo: "Especificaciones técnicas",
     caracteristicas: [
       "Compatible con todos los sistemas actuales de alineación ROTALIGN y OPTALIGN, así como con SHAFTALIGN",
