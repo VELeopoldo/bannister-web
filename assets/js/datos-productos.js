@@ -252,6 +252,7 @@ var PRODUCTOS = [
   { slug: "ali-2-891set", sub: "accesorios", nombre: "ALI 2.891set", cat: "alineamiento-laser", desc: "Abrazaderas universales compactas.", img: "", docs: [] },
   { slug: "lamibloc", sub: "accesorios", nombre: "LAMIBLOC", cat: "alineamiento-laser", desc: "Lainas laminadas de acero inoxidable para alineación de máquinas.",
     img: "assets/img/productos/lamibloc.jpg",
+    galeria: ["assets/img/productos/lamibloc-2.jpg", "assets/img/productos/lamibloc-3.jpg", "assets/img/productos/lamibloc-4.jpg"],
     texto: [
       "Las lainas LAMIBLOC son lainas laminadas para la alineación de máquinas. Cada laina de 1 mm está formada por 20 capas de 0,05 mm de espesor cada una, que se separan fácilmente hasta lograr el espesor requerido.",
       "Son ideales cuando no es práctico llevar a terreno el surtido completo de lainas de un solo espesor. Basta un puñado de lainas LAMIBLOC para ajustar perfectamente la alineación vertical en una fracción del tiempo habitual."
