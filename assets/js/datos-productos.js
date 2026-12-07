@@ -303,6 +303,7 @@ var PRODUCTOS = [
     ],
     docs: [{ nombre: "Catálogo EDDYTHERM", url: SITIO_ACTUAL + "2019/06/EDDYTHERM-Brochure.pdf" }, { nombre: "Datos técnicos EDDYTHERM", url: "assets/docs/eddytherm/eddytherm-datos-tecnicos.pdf" }], destacado: true },
   { slug: "eddytherm-portable", nombre: "EDDYTHERM Portable", cat: "calentadores", desc: "Calentador por inducción portátil para rodamientos pequeños, de hasta 10 kg.", img: "assets/img/productos/eddytherm-portable.jpg",
+    galeria: ["assets/img/productos/eddytherm-portable-2.jpg", "assets/img/productos/eddytherm-portable-3.jpg", "assets/img/productos/eddytherm-portable-4.jpg"],
     texto: [
       "Pruftechnik no solo suministra sistemas de alineación de primer nivel, sino también las herramientas adecuadas de calentamiento por inducción para montar rodamientos en ejes. El calentamiento por inducción aporta seguridad, eficiencia y ahorro de energía.",
       "EDDYTHERM Portable sirve para todos los rodamientos y piezas con un diámetro interior mínimo de 20 mm y un peso de hasta 10 kg. La temperatura máxima de 180 °C protege los rodamientos contra el sobrecalentamiento y los daños. La pieza se coloca sobre la superficie calefactora en forma de cono, y la regulación integrada de tiempo y temperatura asegura un calentamiento uniforme.",
@@ -331,7 +332,7 @@ var PRODUCTOS = [
       ["Dimensiones", "340 x 250 x 121 mm"],
       ["Peso (versión estándar)", "3,5 kg"]
     ],
-    docs: [{ nombre: "Catálogo EDDYTHERM", url: SITIO_ACTUAL + "2019/06/EDDYTHERM-Brochure.pdf" }] },
+    docs: [{ nombre: "Catálogo EDDYTHERM", url: SITIO_ACTUAL + "2019/06/EDDYTHERM-Brochure.pdf" }, { nombre: "Datos técnicos EDDYTHERM", url: "assets/docs/eddytherm/eddytherm-datos-tecnicos.pdf" }] },
 
   // ---------- Radar ----------
   { slug: "lpr-1d24", nombre: "LPR-1D24", cat: "radar", desc: "Sensor de distancia por radar de 8 canales.", img: "", docs: [] },
