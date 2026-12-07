@@ -330,7 +330,7 @@ var PRODUCTOS = [
       ["Venta", "Por unidad. Si ninguno de los ejes puede girar, se requieren 2 piezas"]
     ],
     docs: [{ nombre: "Catálogo abrazadera magnética deslizante ALI 2.230", url: "assets/docs/abrazadera-deslizante/ali-2-230-abrazadera-magnetica-deslizante.pdf" }] },
-  { slug: "ali-2-451-461", sub: "accesorios", nombre: "ALI 2.451 y 2.461", cat: "alineamiento-laser", desc: "Abrazaderas universales para ejes cardán.", img: "", docs: [] },
+  { slug: "ali-2-451-461", sub: "accesorios", nombre: "Abrazaderas cardánicas", cat: "alineamiento-laser", desc: "Abrazaderas universales para ejes cardán.", img: "", docs: [] },
   { slug: "ali-2-761set", sub: "accesorios", nombre: "ALI 2.761set", cat: "alineamiento-laser", desc: "Abrazadera magnética para acoplamientos de gran tamaño.", img: "", docs: [] },
   { slug: "lamibloc", sub: "accesorios", nombre: "LAMIBLOC", cat: "alineamiento-laser", desc: "Lainas laminadas de acero inoxidable para alineación de máquinas.",
     img: "assets/img/productos/lamibloc.jpg",
