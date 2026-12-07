@@ -133,7 +133,7 @@ var PRODUCTOS = [
     docs: [{ nombre: "Catálogo ALIGNMENT RELIABILITY CENTER 4.0", url: "assets/docs/alignment-reliability-center/arc-4-catalogo.pdf" }] },
   { slug: "pullalign", nombre: "PULLALIGN", cat: "alineamiento-laser", desc: "Alineación de poleas rápida, sencilla y eficiente.",
     img: "assets/img/productos/pullalign.jpg",
-    galeria: ["assets/img/productos/pullalign-2.jpg"],
+    galeria: ["assets/img/productos/pullalign-2.jpg", "assets/img/productos/pullalign-3.jpg"],
     texto: [
       "PULLALIGN es un sistema de alineación láser fácil de usar para alinear poleas de forma simple y eficiente. Una buena alineación de poleas reduce el desgaste de poleas y correas, aumenta la eficiencia de la máquina, extiende los intervalos de mantenimiento planificado y, en definitiva, genera ahorro de costos y de energía.",
       "Como todos los sistemas de alineación Pruftechnik, PULLALIGN usa tecnología de láser único. Cuando la línea láser llega a los objetivos, el usuario lee directamente la condición de alineación. La alineación óptima se logra cuando el haz láser coincide con la línea de referencia del objetivo."
