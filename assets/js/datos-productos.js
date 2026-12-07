@@ -293,7 +293,8 @@ var PRODUCTOS = [
       ["Diámetro de eje", "Hasta 100 mm"]
     ],
     docs: [{ nombre: "Catálogo abrazaderas extra finas ALI 2.109set", url: "assets/docs/abrazaderas-extrafinas/ali-2-109set-abrazaderas-extrafinas.pdf" }] },
-  { slug: "ali-2-112set", sub: "accesorios", nombre: "Abrazadera magnética compacta", cat: "alineamiento-laser", desc: "Abrazadera magnética compacta para un montaje rápido.", img: "",
+  { slug: "ali-2-112set", sub: "accesorios", nombre: "Abrazadera magnética compacta", cat: "alineamiento-laser", desc: "Abrazadera magnética compacta para un montaje rápido.", img: "assets/img/productos/abrazadera-magnetica-compacta.jpg",
+    galeria: ["assets/img/productos/abrazadera-magnetica-compacta-2.jpg"],
     texto: [
       "Montaje rápido de productos para la alineación de ejes. Para el montaje rápido sobre superficies ferromagnéticas.",
       "Fijación rápida sobre cualquier superficie ferromagnética: colocar simplemente la abrazadera magnética compacta sobre las bridas de acoplamiento o los frentes de los ejes y medir. Cuatro imanes potentes sujetan los sensores de forma fija y segura para la medición, incluso sobre bridas de acoplamiento finas, permitiendo no obstante un ajuste muy fácil y flexible."
@@ -304,7 +305,13 @@ var PRODUCTOS = [
       "Para cualquier superficie ferromagnética",
       "Muy estable, no obstante fácil de ajustar"
     ],
-    docs: [] },
+    specs: [
+      ["Contenido del set", "2 abrazaderas con barras de soporte de 115 mm y llave hexagonal"],
+      ["Dimensiones", "45 x 85 x 20 mm"],
+      ["Peso con maletín", "1,3 kg"],
+      ["Pedido individual sin maletín", "ALI 2.112"]
+    ],
+    docs: [{ nombre: "Catálogo abrazadera magnética compacta ALI 2.112set", url: "assets/docs/abrazadera-magnetica/ali-2-112set-abrazadera-magnetica-compacta.pdf" }] },
   { slug: "ali-2-230", sub: "accesorios", nombre: "ALI 2.230", cat: "alineamiento-laser", desc: "Dispositivo deslizante magnético para ejes que no giran.", img: "", docs: [] },
   { slug: "ali-2-451-461", sub: "accesorios", nombre: "ALI 2.451 y 2.461", cat: "alineamiento-laser", desc: "Abrazaderas universales para ejes cardán.", img: "", docs: [] },
   { slug: "ali-2-761set", sub: "accesorios", nombre: "ALI 2.761set", cat: "alineamiento-laser", desc: "Abrazadera magnética para acoplamientos de gran tamaño.", img: "", docs: [] },
