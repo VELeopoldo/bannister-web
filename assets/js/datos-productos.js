@@ -249,7 +249,8 @@ var PRODUCTOS = [
   { slug: "ali-2-230", sub: "accesorios", nombre: "ALI 2.230", cat: "alineamiento-laser", desc: "Dispositivo deslizante magnético para ejes que no giran.", img: "", docs: [] },
   { slug: "ali-2-451-461", sub: "accesorios", nombre: "ALI 2.451 y 2.461", cat: "alineamiento-laser", desc: "Abrazaderas universales para ejes cardán.", img: "", docs: [] },
   { slug: "ali-2-761set", sub: "accesorios", nombre: "ALI 2.761set", cat: "alineamiento-laser", desc: "Abrazadera magnética para acoplamientos de gran tamaño.", img: "", docs: [] },
-  { slug: "abrazaderas-cadena", alias: ["ali-2-891set"], sub: "accesorios", nombre: "Abrazaderas tipo cadena", cat: "alineamiento-laser", desc: "Las abrazaderas de cadenas se utilizan para fijar sensores o emisores láser con alta precisión en maquinaria rotativa, ejes y agujeros o soportes de cojinete durante trabajos de alineación industrial.", img: "",
+  { slug: "abrazaderas-cadena", alias: ["ali-2-891set"], sub: "accesorios", nombre: "Abrazaderas tipo cadena", cat: "alineamiento-laser", desc: "Las abrazaderas de cadenas se utilizan para fijar sensores o emisores láser con alta precisión en maquinaria rotativa, ejes y agujeros o soportes de cojinete durante trabajos de alineación industrial.", img: "assets/img/productos/abrazaderas-cadena.jpg",
+    galeria: ["assets/img/productos/abrazaderas-cadena-2.jpg"],
     texto: [
       "Son las abrazaderas estándar para la alineación de ejes. Se usan de forma universal y aseguran un montaje firme y estable de los componentes de medición sobre el eje o la brida del acoplamiento.",
       "El set ALI 2.891 incluye todo lo necesario para un montaje rápido y rígido: se adapta a casi cualquier eje o acoplamiento de 15 a 500 mm de diámetro y se instala en menos de un minuto."
