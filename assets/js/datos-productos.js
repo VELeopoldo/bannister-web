@@ -797,7 +797,15 @@ var PRODUCTOS = [
     ],
     docs: [{ nombre: "Catálogo 4SITE", url: "assets/docs/ultraprobe/4site-catalogo.pdf" }] },
   { slug: "ultratrend-dms", nombre: "Ultratrend DMS", cat: "ultrasonido", desc: "Software para registros, informes y alarmas.", img: "", docs: [] },
-  { slug: "ue-spectralyzer", nombre: "UE SPECTRALYZER", cat: "ultrasonido", desc: "Optimización de programas de lubricación.", img: "", docs: [] },
+  { slug: "ue-spectralyzer", nombre: "UE SPECTRALYZER", cat: "ultrasonido",
+    desc: "Software analizador de espectro: crea una imagen visual del sonido.",
+    img: "assets/img/productos/ue-spectralyzer.jpg",
+    galeria: ["assets/img/productos/ue-spectralyzer-2.jpg"],
+    texto: [
+      "Un analizador de espectro crea una imagen visual de sonido. Este muestra las componentes de amplitud y de frecuencia de un sonido grabado en una pantalla que se parece a la de un osciloscopio (un osciloscopio muestra el tiempo y amplitud).",
+      "El límite de frecuencia se ajusta a los parámetros de la tarjeta de sonido del computador. Esto está relacionado con la capacidad de la tasa de muestreo de la tarjeta de sonido. La tasa de muestreo establece cuántas veces por segundo la señal de entrada analógica es muestreada por la tarjeta de sonido."
+    ],
+    sinCatalogo: true, docs: [] },
 
   // ---------- Monitoreo de condición ----------
   { slug: "vibxpert-ii", nombre: "VIBXPERT II", cat: "monitoreo", desc: "Recolección de datos, análisis de vibraciones y balanceo en terreno.", img: "", docs: [] },
