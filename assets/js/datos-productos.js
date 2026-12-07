@@ -897,7 +897,7 @@ var PRODUCTOS = [
       ["Batería", "Ion de litio recargable, 7,2 V, 72 Wh"],
       ["Autonomía típica", "8 horas"],
       ["Procesador", "ARM 4 x Cortex-A53, 1,6 GHz"],
-      ["Memoria", "Tarjeta microSD de 256 GB para datos de medición; 4 GB de RAM"],
+      ["Memoria", "Tarjeta microSD de 256 GB para datos de medición; 4 GB instalados de forma permanente"],
       ["Conectividad", "USB tipo C; WiFi IEEE 802.11a/b/g/n/ac; Bluetooth"],
       ["RFID", "Lector para transponder PRÜFTECHNIK ALI 50.628-25; ISO 14443a e ISO 15693"],
       ["Estroboscopio", "0,1 a 1000 Hz; resolución 0,06 1/min"],
