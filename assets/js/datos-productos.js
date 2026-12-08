@@ -995,7 +995,7 @@ var PRODUCTOS = [
   { slug: "vibguard-compact", nombre: "VIBGUARD compact", cat: "monitoreo",
     desc: "Monitoreo en línea para grupos de máquinas individuales.",
     img: "assets/img/productos/vibguard-compact.jpg",
-    galeria: ["assets/img/productos/vibguard-compact-2.jpg"],
+    galeria: ["assets/img/productos/vibguard-compact-2.jpg", "assets/img/productos/vibguard-compact-3.jpg", "assets/img/productos/vibguard-compact-4.jpg"],
     texto: [
       "VIBGUARD compact ofrece seis canales de medición para monitoreo continuo y es ideal para equipos rápidos y altamente dinámicos. En particular, satisface los requisitos de activos críticos caracterizados por alta disponibilidad, alto valor agregado, accionamientos complejos y condiciones de operación cambiantes.",
       "Ya sea preinstalado en una carcasa compacta IP65 o como módulo para armario eléctrico, VIBGUARD compact es perfecto para el monitoreo diagnóstico de la condición de extrusoras individuales, grandes ventiladores, bombas multifásicas o de vacío, turbocompresores, husillos de fresado o centrífugas.",
