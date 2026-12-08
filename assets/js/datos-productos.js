@@ -1140,7 +1140,6 @@ var PRODUCTOS = [
   { slug: "iris-mx", nombre: "IRIS MX", cat: "amplificacion", desc: "Amplificación de movimiento para máquinas de hasta 870.000 RPM.", img: "", docs: [] },
   { slug: "iris-m-vision-stereo", nombre: "IRIS M + VISION STEREO", cat: "amplificacion", desc: "Amplificación de movimiento en tres ejes.", img: "", docs: [] },
   { slug: "iris-m-traveller", nombre: "IRIS M TRAVELLER", cat: "amplificacion", desc: "El modelo más portátil de la línea IRIS M.", img: "", docs: [] },
-  { slug: "iris-explorer-spot", nombre: "IRIS EXPLORER SPOT PAYLOAD", cat: "amplificacion", desc: "Inspección con amplificación de movimiento montada en robot.", img: "", docs: [] },
   { slug: "modal-amplified", nombre: "MODAL AMPLIFIED", cat: "amplificacion", desc: "Prueba y análisis modal basado en cámara.", img: "", docs: [] },
 
   // ---------- Balanceadoras ----------
