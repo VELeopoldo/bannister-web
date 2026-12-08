@@ -20,7 +20,7 @@ var CATEGORIAS = [
   { id: "amplificacion", logo: "assets/img/marca/rdi-technologies.png", nombre: "Amplificación de movimiento", marca: "RDI Technologies", resumen: "Vea el movimiento invisible de sus máquinas con video." },
   { id: "monitoreo", logo: "assets/img/marca/fluke-reliability.png", nombre: "Análisis de vibración", marca: "Pruftechnik", resumen: "Análisis de vibraciones portátil, en línea y protección de máquinas." },
   { id: "termografia", nombre: "Termografía", marca: "Pruftechnik", resumen: "Cámaras térmicas para inspección eléctrica y mecánica." },
-  { id: "balanceadoras", nombre: "Máquinas balanceadoras", marca: "Schenck", resumen: "Balanceadoras horizontales, verticales, estáticas y de cardanes." },
+  { id: "balanceadoras", logo: "assets/img/marca/schenck.png", nombre: "Máquinas balanceadoras", marca: "Schenck", resumen: "Balanceadoras horizontales, verticales, estáticas y de cardanes." },
   { id: "calentadores", logo: "assets/img/marca/fluke-reliability.png", nombre: "Calentadores por inducción", marca: "Pruftechnik", resumen: "Montaje seguro de rodamientos por calentamiento inductivo." },
   { id: "radar", nombre: "Posicionamiento por radar", marca: "Symeo", resumen: "Medición de distancia y anticolisión para grúas y equipos móviles." }
 ];
