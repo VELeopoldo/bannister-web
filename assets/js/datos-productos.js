@@ -1106,7 +1106,25 @@ var PRODUCTOS = [
       ["Certificaciones", "CE, RoHS, REACH, UKCA"]
     ],
     docs: [{ nombre: "Datos técnicos VIBROTECTOR", url: "assets/docs/vibrex/vibrotector-datos-tecnicos.pdf" }] },
-  { slug: "omnitrend-center", nombre: "OMNITREND Center", cat: "monitoreo", desc: "Software principal para los instrumentos portátiles de vibración.", img: "", docs: [] },
+  { slug: "omnitrend-center", nombre: "OMNITREND Center", cat: "monitoreo",
+    desc: "Software principal para los instrumentos portátiles de vibración.",
+    img: "assets/img/productos/omnitrend-center.jpg",
+    texto: [
+      "OMNITREND Center es el software principal de los instrumentos portátiles de medición de vibraciones y de los sistemas de monitoreo de condición en línea de PRUFTECHNIK. Configuración sencilla de las mediciones, gestión centralizada de los datos, archivo estructurado, potentes herramientas de análisis y generación de informes: todas las funciones que usted necesita, agrupadas en una sola plataforma de software intuitiva y tan fácil de usar que la curva de aprendizaje se reduce drásticamente.",
+      "OMNITREND Center está disponible para entornos monousuario o multiusuario. Con su estructura en árbol para la gestión de instalaciones, usted puede orientarse rápidamente entre las mediciones. Su interfaz resultará muy cómoda para los analistas de vibraciones gracias a herramientas de diagnóstico avanzado fáciles de usar; además, los marcadores de frecuencia se configuran automáticamente, lo que permite analizar en profundidad el estado de las máquinas con mayor rapidez. El sistema dinámico de alarmas por banda de valores globales, los diagramas en cascada de FFT, los algoritmos estadísticos para el pronóstico de tendencias y el suavizado de tendencias son solo algunas de sus características destacadas.",
+      "Su avanzada herramienta interactiva de generación de informes es la forma perfecta de compartir hallazgos con los departamentos correspondientes, y permite el posprocesamiento por terceros o la integración con software CMMS."
+    ],
+    caracTitulo: "La herramienta de software perfecta para los analistas de vibraciones",
+    caracteristicas: [
+      "Sencillo ajuste gráfico inicial de las máquinas",
+      "Numerosas plantillas de máquinas estándar",
+      "Configuración centralizada de las tareas y las rutas",
+      "Vista general clara y visualización del estado de las instalaciones monitoreadas",
+      "Herramientas prácticas de análisis",
+      "Informes interactivos en formato HTML",
+      "Compatibilidad avanzada con Modbus para una comunicación perfecta con los PLC"
+    ],
+    docs: [] },
 
   // ---------- Termografía ----------
   { slug: "serie-e", nombre: "Serie E", cat: "termografia", desc: "Cámara térmica de nivel inicial.", img: "", docs: [] },
