@@ -1068,8 +1068,8 @@ var PRODUCTOS = [
     docs: [{ nombre: "Catálogo VIBREX", url: "assets/docs/vibrex/vibrex-catalogo.pdf" }, { nombre: "Datos técnicos VIBREX", url: "assets/docs/vibrex/vibrex-datos-tecnicos.pdf" }] },
   { slug: "vibrotector", nombre: "VIBROTECTOR", cat: "monitoreo",
     desc: "Transmisores de vibración para una protección eficiente de la máquina.",
-    img: "assets/img/productos/vibrotector.jpg",
-    galeria: ["assets/img/productos/vibrotector-2.jpg", "assets/img/productos/vibrotector-3.jpg", "assets/img/productos/vibrotector-4.jpg", "assets/img/productos/vibrotector-5.jpg"],
+    img: "assets/img/productos/vibrotector-4.jpg",
+    galeria: ["assets/img/productos/vibrotector.jpg", "assets/img/productos/vibrotector-2.jpg", "assets/img/productos/vibrotector-3.jpg", "assets/img/productos/vibrotector-5.jpg"],
     texto: [
       "VIBROTECTOR es un transmisor de vibraciones robusto y de fácil instalación con el cual puede optimizar la disponibilidad de sus máquinas.",
       "Saber exactamente cuándo debe desconectarse una máquina puede evitar averías inesperadas, ahorrando así tiempo y dinero. VIBROTECTOR es el transmisor ideal para el monitoreo de vibraciones en máquinas que funcionan bajo condiciones de servicio más o menos constantes, tales como aireadores, ventiladores, bombas o motores eléctricos.",
