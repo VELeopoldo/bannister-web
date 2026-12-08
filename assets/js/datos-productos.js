@@ -1066,7 +1066,46 @@ var PRODUCTOS = [
       ["Dimensiones", "200 x 120 x 77 mm"]
     ],
     docs: [{ nombre: "Catálogo VIBREX", url: "assets/docs/vibrex/vibrex-catalogo.pdf" }, { nombre: "Datos técnicos VIBREX", url: "assets/docs/vibrex/vibrex-datos-tecnicos.pdf" }] },
-  { slug: "vibrotector", nombre: "VIBROTECTOR", cat: "monitoreo", desc: "Transmisores de vibración para la protección de máquinas.", img: "", docs: [] },
+  { slug: "vibrotector", nombre: "VIBROTECTOR", cat: "monitoreo",
+    desc: "Transmisores de vibración para una protección eficiente de la máquina.",
+    img: "assets/img/productos/vibrotector.jpg",
+    galeria: ["assets/img/productos/vibrotector-2.jpg", "assets/img/productos/vibrotector-3.jpg", "assets/img/productos/vibrotector-4.jpg"],
+    texto: [
+      "VIBROTECTOR es un transmisor de vibraciones robusto y de fácil instalación con el cual puede optimizar la disponibilidad de sus máquinas.",
+      "Saber exactamente cuándo debe desconectarse una máquina puede evitar averías inesperadas, ahorrando así tiempo y dinero. VIBROTECTOR es el transmisor ideal para el monitoreo de vibraciones en máquinas que funcionan bajo condiciones de servicio más o menos constantes, tales como aireadores, ventiladores, bombas o motores eléctricos.",
+      "VIBROTECTOR detecta las vibraciones de las máquinas por banda ancha y transfiere el valor total resultante como nivel de corriente (4-20 mA) al control de proceso conectado. En caso de sobrepasar el valor límite, se activa una alarma para el personal de mantenimiento y, en caso necesario, se desconecta la máquina antes de que se produzcan daños.",
+      "VIBROTECTOR tiene una carcasa robusta de acero inoxidable y está disponible también para atmósferas potencialmente explosivas."
+    ],
+    caracteristicas: [
+      "Monitoreo de vibraciones continuo",
+      "No requiere hardware adicional",
+      "Costos de instalación bajos",
+      "Integración fácil en sistemas de control",
+      "Estructura robusta y compacta",
+      "Salida 4-20 mA",
+      "Cumple con ISO 10816-3 e ISO 10816-7",
+      "Certificación ATEX e IECEx para Zona 1/21 (opcional)"
+    ],
+    specs: [
+      ["Referencia", "VIB 5.721 (N° 6002355)"],
+      ["Señal de salida", "Nivel de corriente 4-20 mA"],
+      ["Rango de medición (RMS)", "Hasta 20 mm/s"],
+      ["Precisión", "±5 %, nominal 80 Hz a 22 °C"],
+      ["Rango de frecuencia", "10 Hz a 1 kHz"],
+      ["Rango de temperatura", "-25 °C a 120 °C"],
+      ["Alimentación", "24 V CC (±5 %), a través del lazo de corriente"],
+      ["Resistencia del lazo", "90 a 600 Ohm"],
+      ["Aislamiento de la carcasa", "Mayor a 10⁶ Ohm a 500 V"],
+      ["Material de la carcasa", "Acero inoxidable 1.4404"],
+      ["Grado de protección", "IP68"],
+      ["Montaje", "Tuerca hexagonal M8 para montaje roscado"],
+      ["Conexión", "Cable de 2 pines (Cannon, MIL-C5015)"],
+      ["Límite de impacto", "Menor a 50 km/s²"],
+      ["Peso", "100 g"],
+      ["Dimensiones", "Alto 57 mm, diámetro 22 mm, entre caras 22 mm"],
+      ["Certificaciones", "CE, RoHS, REACH, UKCA"]
+    ],
+    docs: [{ nombre: "Datos técnicos VIBROTECTOR", url: "assets/docs/vibrex/vibrotector-datos-tecnicos.pdf" }] },
   { slug: "omnitrend-center", nombre: "OMNITREND Center", cat: "monitoreo", desc: "Software principal para los instrumentos portátiles de vibración.", img: "", docs: [] },
 
   // ---------- Termografía ----------
