@@ -131,10 +131,12 @@
     var cajaVideos = document.getElementById("ficha-videos");
     if (cajaVideos && (p.videos || []).length) {
       cajaVideos.innerHTML = '<h2>' + esc(p.videosTitulo || "Videos") + '</h2><div class="videos">' + p.videos.map(function (v) {
-        var medio = v.src
+        var medio = v.youtube
+          ? '<iframe src="https://www.youtube-nocookie.com/embed/' + esc(v.youtube) + '" title="' + esc(v.titulo) + '" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>'
+          : v.src
           ? '<video src="' + esc(v.src) + '"' + (v.poster ? ' poster="' + esc(v.poster) + '"' : '') + (v.bucle ? ' autoplay muted loop playsinline' : ' controls preload="none" playsinline') + '></video>'
           : '';
-        return '<article class="video' + (v.src ? '' : ' sin-video') + '">' + medio + '<div class="video-cuerpo"><h3>' + esc(v.titulo) + '</h3><p>' + esc(v.texto || "") + '</p></div></article>';
+        return '<article class="video' + (v.src || v.youtube ? '' : ' sin-video') + '">' + medio + '<div class="video-cuerpo"><h3>' + esc(v.titulo) + '</h3><p>' + esc(v.texto || "") + '</p></div></article>';
       }).join("") + '</div>';
     }
     ficha.addEventListener("click", function (e) {

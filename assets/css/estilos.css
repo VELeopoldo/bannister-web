@@ -257,7 +257,7 @@ a.tarjeta:hover { box-shadow: var(--sombra); transform: translateY(-3px); border
 .ficha-videos h2 { margin-bottom: 24px; }
 .videos { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
 .video { background: var(--fondo-2); border: 1px solid var(--linea); border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; }
-.video video { width: 100%; aspect-ratio: 16 / 9; background: #000; display: block; object-fit: contain; }
+.video video, .video iframe { border: 0; width: 100%; aspect-ratio: 16 / 9; background: #000; display: block; object-fit: contain; }
 .video-cuerpo { padding: 18px 20px 20px; }
 .video-cuerpo h3 { margin: 0 0 8px; font-size: 1.1rem; }
 .video-cuerpo p { margin: 0; color: var(--texto-suave); font-size: .95rem; }
