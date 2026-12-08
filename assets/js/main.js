@@ -128,6 +128,15 @@
       '<p class="desc">' + esc(p.desc) + '</p>' + (p.texto || []).map(function (t) { return '<p>' + esc(t) + '</p>'; }).join("") + carac + paquetes + specs + (p.sinCatalogo ? '' : '<h3>Catálogos y manuales</h3>' + docs) +
       '<div style="display:flex;gap:12px;flex-wrap:wrap">' + (p.sinCotizacion ? '' : '<a class="btn btn-primario" href="contacto.html?asunto=cotizacion&equipo=' + encodeURIComponent(p.nombre) + '">Solicitar cotización</a>') +
       '<a class="btn btn-borde" href="contacto.html?asunto=demo&equipo=' + encodeURIComponent(p.nombre) + '">Agendar demostración</a></div></div>';
+    var cajaVideos = document.getElementById("ficha-videos");
+    if (cajaVideos && (p.videos || []).length) {
+      cajaVideos.innerHTML = '<h2>' + esc(p.videosTitulo || "Videos") + '</h2><div class="videos">' + p.videos.map(function (v) {
+        var medio = v.src
+          ? '<video src="' + esc(v.src) + '"' + (v.poster ? ' poster="' + esc(v.poster) + '"' : '') + (v.bucle ? ' autoplay muted loop playsinline' : ' controls preload="none" playsinline') + '></video>'
+          : '';
+        return '<article class="video' + (v.src ? '' : ' sin-video') + '">' + medio + '<div class="video-cuerpo"><h3>' + esc(v.titulo) + '</h3><p>' + esc(v.texto || "") + '</p></div></article>';
+      }).join("") + '</div>';
+    }
     ficha.addEventListener("click", function (e) {
       var b = e.target.closest(".mini"); if (!b) return;
       var f = document.getElementById("foto-principal"); if (f) f.src = b.dataset.src;
