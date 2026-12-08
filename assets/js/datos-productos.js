@@ -17,9 +17,9 @@ var SITIO_ACTUAL = "https://www.bannister.cl/wp-content/uploads/";
 var CATEGORIAS = [
   { id: "alineamiento-laser", logo: "assets/img/marca/fluke-reliability.png", nombre: "Alineamiento láser", marca: "Pruftechnik", resumen: "Alineación de ejes, geometría y poleas con precisión láser.", subsecciones: [{ id: "accesorios", nombre: "Accesorios y lainas" }] },
   { id: "ultrasonido", logo: "assets/img/marca/ue-systems.png", nombre: "Ultrasonido pasivo", marca: "UE Systems", resumen: "Detección de fugas, inspección eléctrica, rodamientos y lubricación." },
-  { id: "monitoreo", logo: "assets/img/marca/fluke-reliability.png", nombre: "Monitoreo de condición", marca: "Pruftechnik", resumen: "Análisis de vibraciones portátil, en línea y protección de máquinas." },
-  { id: "termografia", nombre: "Termografía", marca: "Pruftechnik", resumen: "Cámaras térmicas para inspección eléctrica y mecánica." },
   { id: "amplificacion", nombre: "Amplificación de movimiento", marca: "RDI Technologies", resumen: "Vea el movimiento invisible de sus máquinas con video." },
+  { id: "monitoreo", logo: "assets/img/marca/fluke-reliability.png", nombre: "Análisis de vibración", marca: "Pruftechnik", resumen: "Análisis de vibraciones portátil, en línea y protección de máquinas." },
+  { id: "termografia", nombre: "Termografía", marca: "Pruftechnik", resumen: "Cámaras térmicas para inspección eléctrica y mecánica." },
   { id: "balanceadoras", nombre: "Máquinas balanceadoras", marca: "Schenck", resumen: "Balanceadoras horizontales, verticales, estáticas y de cardanes." },
   { id: "calentadores", logo: "assets/img/marca/fluke-reliability.png", nombre: "Calentadores por inducción", marca: "Pruftechnik", resumen: "Montaje seguro de rodamientos por calentamiento inductivo." },
   { id: "radar", nombre: "Posicionamiento por radar", marca: "Symeo", resumen: "Medición de distancia y anticolisión para grúas y equipos móviles." }
@@ -817,7 +817,7 @@ var PRODUCTOS = [
     ],
     sinCatalogo: true, sinCotizacion: true, docs: [] },
 
-  // ---------- Monitoreo de condición ----------
+  // ---------- Análisis de vibración ----------
   { slug: "vibxpert-ii", nombre: "VIBXPERT II", cat: "monitoreo",
     desc: "Recolección de datos, análisis de vibraciones y balanceo en terreno.",
     img: "assets/img/productos/vibxpert-ii.jpg",
