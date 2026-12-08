@@ -22,7 +22,7 @@ var CATEGORIAS = [
   { id: "termografia", logo: "assets/img/marca/hikmicro.png", nombre: "Termografía", marca: "HIKMICRO", resumen: "Cámaras térmicas para inspección eléctrica y mecánica." },
   { id: "balanceadoras", logo: "assets/img/marca/schenck.png", nombre: "Máquinas balanceadoras", marca: "Schenck", resumen: "Balanceadoras horizontales, verticales, estáticas y de cardanes." },
   { id: "calentadores", logo: "assets/img/marca/fluke-reliability.png", nombre: "Calentadores por inducción", marca: "Pruftechnik", resumen: "Montaje seguro de rodamientos por calentamiento inductivo." },
-  { id: "radar", nombre: "Posicionamiento por radar", marca: "Symeo", resumen: "Medición de distancia y anticolisión para grúas y equipos móviles." }
+  { id: "radar", logo: "assets/img/marca/symeo.png", nombre: "Posicionamiento por radar", marca: "SYMEO", resumen: "Medición de distancia y anticolisión para grúas y equipos móviles." }
 ];
 
 var PRODUCTOS = [
