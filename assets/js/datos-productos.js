@@ -1031,7 +1031,41 @@ var PRODUCTOS = [
       ["Alimentación", "24 ±6 V CC / 0,25 A"]
     ],
     docs: [{ nombre: "Catálogo VIBGUARD compact", url: "assets/docs/vibguard/vibguard-compact-catalogo.pdf" }, { nombre: "Datos técnicos VIBGUARD compact", url: "assets/docs/vibguard/vibguard-compact-datos-tecnicos.pdf" }] },
-  { slug: "vibrex", nombre: "VIBREX", cat: "monitoreo", desc: "Monitoreo para la protección de máquinas.", img: "", docs: [] },
+  { slug: "vibrex", nombre: "VIBREX", cat: "monitoreo",
+    desc: "Eficaz, sencillo, económico: monitoreo de protección de máquinas para uno o dos puntos de medición.",
+    img: "assets/img/productos/vibrex.jpg",
+    galeria: ["assets/img/productos/vibrex-2.jpg", "assets/img/productos/vibrex-3.jpg", "assets/img/productos/vibrex-4.jpg"],
+    texto: [
+      "Esta unidad de monitoreo autónoma y flexible para uno o dos puntos de medición garantiza una alta disponibilidad de la instalación y una producción segura.",
+      "VIBREX muestra que un monitoreo en línea personalizado no tiene que ser caro. Su estructura modular permite una adaptación óptima a casi cualquier aplicación en terreno. Para una evaluación confiable del estado de la máquina se pueden medir las señales de rodamientos y de vibraciones de máquina a través de uno o dos canales.",
+      "VIBREX es modular y puede instalarse en todas las máquinas convencionales, como bombas, motores, aireadores, agitadores y refinadores.",
+      "Los relés con retardo de conexión ajustable convierten a VIBREX en un sistema versátil de protección de máquinas. La conexión al control de la máquina (PLC) puede realizarse fácilmente mediante las salidas de 4-20 mA, y las salidas de tensión permiten realizar análisis de señales con un equipo de medición portátil, como el VIBXPERT."
+    ],
+    caracteristicas: [
+      "Monitoreo de protección de máquinas autónomo",
+      "Fácil instalación",
+      "Supervisión combinada del estado de vibraciones y de rodamientos",
+      "Monitoreo de vibraciones conforme a la norma ISO",
+      "Ideal para bombas",
+      "Salidas de relé sin potencial",
+      "Versiones ATEX opcionales"
+    ],
+    specs: [
+      ["Ranuras", "1 o 2 módulos"],
+      ["Entradas", "2 acelerómetros CLD"],
+      ["Salidas por módulo", "1 relé de alarma; 1 relé OK de autodiagnóstico / advertencia; 1 salida analógica 4-20 mA; 1 salida de tensión (mV) para análisis de señal"],
+      ["Capacidad de conmutación", "Máximo 3 A a 250 V CA"],
+      ["Modos de operación", "Estado de rodamientos y vibración combinados (1 o 2 canales); solo rodamientos o solo vibración (1 o 2 canales)"],
+      ["Alimentación", "CA: 115 / 230 V, 6 VA, 50/60 Hz; CC: 24 V, menos de 300 mA"],
+      ["Protección contra sobrecarga", "Fusible térmico en el transformador y fusible de resistencia (160 mA, acción lenta)"],
+      ["Salida de señal (mV)", "Señal directa del sensor (con buffer, 100 Ohm)"],
+      ["Temperatura de operación", "-10 °C a 60 °C"],
+      ["Grado de protección", "IP 65"],
+      ["Límite de vibración", "Menor a 50 m/s² (frecuencia central 60 Hz, ancho de banda 100 Hz)"],
+      ["Carcasa", "Policarbonato (Makrolon) con tapa transparente, clase de protección II"],
+      ["Dimensiones", "200 x 120 x 77 mm"]
+    ],
+    docs: [{ nombre: "Catálogo VIBREX", url: "assets/docs/vibrex/vibrex-catalogo.pdf" }, { nombre: "Datos técnicos VIBREX", url: "assets/docs/vibrex/vibrex-datos-tecnicos.pdf" }] },
   { slug: "vibrotector", nombre: "VIBROTECTOR", cat: "monitoreo", desc: "Transmisores de vibración para la protección de máquinas.", img: "", docs: [] },
   { slug: "omnitrend-center", nombre: "OMNITREND Center", cat: "monitoreo", desc: "Software principal para los instrumentos portátiles de vibración.", img: "", docs: [] },
 
