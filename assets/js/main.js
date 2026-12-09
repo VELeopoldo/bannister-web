@@ -75,9 +75,10 @@
           return p.cat === c.id && (!q || (p.nombre + " " + p.desc + " " + c.nombre + " " + c.marca).toLowerCase().indexOf(q) !== -1);
         });
         total += lista.length;
-        if (!lista.length) return "";
+        if (!lista.length && (q || actual !== c.id)) return "";
         return '<section class="grupo-cat" id="g-' + c.id + '"><h2>' + esc(c.nombre) + (c.logo ? ' ' + logoMarca(c, "logo-marca-grupo") : (c.marca ? ' <small>' + esc(c.marca) + '</small>' : '')) + '</h2>' +
-          '<div class="grilla">' + lista.filter(function (p) { return !p.sub; }).map(tarjetaProducto).join("") + '</div>' +
+          (lista.length ? '' : '<p class="aviso">Muy pronto publicaremos los equipos de esta línea. Escríbanos y le asesoramos.</p>') +
+          (lista.some(function (p) { return !p.sub; }) ? '<div class="grilla">' + lista.filter(function (p) { return !p.sub; }).map(tarjetaProducto).join("") + '</div>' : '') +
           (c.subsecciones || []).map(function (sc) {
             var sl = lista.filter(function (p) { return p.sub === sc.id; });
             return sl.length ? '<h3 class="subgrupo" id="' + c.id + '-' + sc.id + '">' + esc(sc.nombre) + (c.logo ? ' ' + logoMarca(c, "logo-marca-grupo") : '') + '</h3><div class="grilla">' + sl.map(tarjetaProducto).join("") + '</div>' : '';
