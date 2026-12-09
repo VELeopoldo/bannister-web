@@ -63,6 +63,7 @@ PIE = """</main>
       <li><a href="productos.html#monitoreo">Monitoreo de condición</a></li>
       <li><a href="productos.html#ultrasonido">Ultrasonido</a></li>
       <li><a href="productos.html#termografia">Termografía</a></li>
+      <li><a href="productos.html#camaras-acusticas">Cámaras acústicas</a></li>
       <li><a href="productos.html#balanceadoras">Balanceadoras</a></li></ul></div>
     <div><h4>Contacto</h4><ul>
       <li>Av. Pedro de Valdivia 1215, Of. 803<br>Providencia, Santiago</li>

@@ -75,7 +75,7 @@
           return p.cat === c.id && (!q || (p.nombre + " " + p.desc + " " + c.nombre + " " + c.marca).toLowerCase().indexOf(q) !== -1);
         });
         total += lista.length;
-        if (!lista.length && (q || actual !== c.id)) return "";
+        if (!lista.length && q) return "";
         return '<section class="grupo-cat" id="g-' + c.id + '"><h2>' + esc(c.nombre) + (c.logo ? ' ' + logoMarca(c, "logo-marca-grupo") : (c.marca ? ' <small>' + esc(c.marca) + '</small>' : '')) + '</h2>' +
           (lista.length ? '' : '<p class="aviso">Muy pronto publicaremos los equipos de esta línea. Escríbanos y le asesoramos.</p>') +
           (lista.some(function (p) { return !p.sub; }) ? '<div class="grilla">' + lista.filter(function (p) { return !p.sub; }).map(tarjetaProducto).join("") + '</div>' : '') +
