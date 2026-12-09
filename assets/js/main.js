@@ -122,7 +122,12 @@
       : '';
     var carac = (p.caracteristicas || []).length
       ? '<h3>' + esc(p.caracTitulo || "Características principales") + '</h3><ul class="lista-check">' + p.caracteristicas.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join("") + '</ul>' : '';
-    var specs = (p.specs || []).length
+    var tablaModelos = (p.specsColumnas && (p.specs || []).length)
+        ? '<h2 id="datos-tecnicos">Datos técnicos por modelo</h2><div class="tabla-scroll"><table class="specs specs-comparativa"><thead><tr><th>Especificación</th>' + p.specsColumnas.map(function (c) { return '<th scope="col">' + esc(c) + '</th>'; }).join("") + '</tr></thead><tbody>' +
+          p.specs.map(function (r) { var v = r.slice(1), igual = v.every(function (x) { return x === v[0]; }); return '<tr><th scope="row">' + esc(r[0]) + '</th>' + (igual ? '<td class="todos" colspan="' + v.length + '">' + esc(v[0]) + '</td>' : v.map(function (x) { return '<td>' + esc(x) + '</td>'; }).join("")) + '</tr>'; }).join("") + '</tbody></table></div>' : '';
+    var specs = tablaModelos
+      ? '<h3>Datos técnicos</h3><p><a class="btn btn-borde" href="#datos-tecnicos">Ver tabla comparativa de los ' + p.specsColumnas.length + ' modelos</a></p>'
+      : (p.specs || []).length
       ? '<h3>Datos técnicos</h3><table class="specs">' + p.specs.map(function (r) { return '<tr><th>' + esc(r[0]) + '</th><td>' + esc(r[1]) + '</td></tr>'; }).join("") + '</table>' : '';
     var incluye = (p.incluye || []).length
       ? '<h3>Contenido de la caja</h3><ul class="lista-check">' + p.incluye.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join("") + '</ul>' : '';
@@ -135,8 +140,9 @@
       '<div style="display:flex;gap:12px;flex-wrap:wrap">' + (p.sinCotizacion ? '' : '<a class="btn btn-primario" href="contacto.html?asunto=cotizacion&equipo=' + encodeURIComponent(p.nombre) + '">Solicitar cotización</a>') +
       '<a class="btn btn-borde" href="contacto.html?asunto=demo&equipo=' + encodeURIComponent(p.nombre) + '">Agendar demostración</a></div></div>';
     var cajaVideos = document.getElementById("ficha-videos");
+    if (cajaVideos && tablaModelos) cajaVideos.innerHTML = tablaModelos;
     if (cajaVideos && hijos.length) {
-      cajaVideos.innerHTML = '<h2>Modelos de la ' + esc(p.nombre) + '</h2><div class="grilla">' + hijos.map(tarjetaProducto).join("") + '</div>';
+      cajaVideos.innerHTML += '<h2>Modelos de la ' + esc(p.nombre) + '</h2><div class="grilla">' + hijos.map(tarjetaProducto).join("") + '</div>';
     }
     if (cajaVideos && (p.videos || []).length) {
       cajaVideos.innerHTML += '<h2>' + esc(p.videosTitulo || "Videos") + '</h2><div class="videos">' + p.videos.map(function (v) {
