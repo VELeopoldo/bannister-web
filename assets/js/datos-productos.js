@@ -1169,7 +1169,7 @@ var PRODUCTOS = [
 
   // ---------- Balanceadoras ----------
   { slug: "pasio-50-sc", sub: "bal-horizontales", nombre: "PASIO 50 SC", cat: "balanceadoras", desc: "Balanceadora horizontal para rotores de hasta 50 kg, 600 mm de diámetro y 1.100 mm de largo.", img: SITIO_ACTUAL + "2023/06/Pasio-50.png", docs: [{ nombre: "Ficha PASIO 50 SC", url: SITIO_ACTUAL + "2019/08/Flyer-Pasio-50_SC.pdf" }], destacado: true },
-  { slug: "cab-820-smarttouch", sub: "bal-medicion", nombre: "CAB 820 SmartTouch", cat: "balanceadoras", desc: "Unidad de medición de balanceo en dos planos con pantalla táctil, según ISO 1940.", img: SITIO_ACTUAL + "2023/06/CAB820.jpg", docs: [{ nombre: "Catálogo CAB 820", url: SITIO_ACTUAL + "2023/06/CAB820_RC1057es_c.pdf" }] },
+  { slug: "cab-706", alias: ["cab-820-smarttouch"], sub: "bal-medicion", nombre: "CAB 706", cat: "balanceadoras", desc: "Unidad de medición de balanceo de Schenck.", img: "", docs: [] },
   { slug: "cab-920-smarttouch", sub: "bal-medicion", nombre: "CAB 920 SmartTouch", cat: "balanceadoras", desc: "Unidad de medición de balanceo de gama alta.", img: "", docs: [] },
   { slug: "cardano", sub: "bal-cardanes", nombre: "CARDANO", cat: "balanceadoras", desc: "Balanceadora para ejes cardán de hasta 150 kg.", img: "", docs: [] },
   { slug: "esa-esf", sub: "bal-estaticas", nombre: "ESA / ESF", cat: "balanceadoras", desc: "Balanceadora estática para rotores de disco de hasta 20 kg.", img: "", docs: [] },
