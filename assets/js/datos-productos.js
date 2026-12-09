@@ -1132,7 +1132,7 @@ var PRODUCTOS = [
   { slug: "serie-e", sub: "nivel-eco", nombre: "Serie E", cat: "termografia", desc: "Cámara térmica de nivel inicial.", img: "", docs: [] },
   { slug: "serie-b", sub: "nivel-eco", nombre: "Serie B", cat: "termografia", desc: "Cámara térmica portátil y fácil de usar para el trabajo diario.", img: "", docs: [] },
   { slug: "serie-m", sub: "nivel-semi", nombre: "Serie M", cat: "termografia", desc: "Cámara térmica avanzada con funciones completas de análisis: 384×288 px, de -20 a 550 °C, pantalla táctil de 3,5\" y 4 horas de batería.", img: SITIO_ACTUAL + "2019/08/Sin-titulo-1.png", docs: [{ nombre: "Catálogo Serie M", url: SITIO_ACTUAL + "2019/07/Serie-M-Brochure.pdf" }], destacado: true },
-  { slug: "serie-g", sub: "nivel-semi", nombre: "Serie G", cat: "termografia", desc: "Cámara térmica profesional.", img: "", docs: [] },
+  { slug: "serie-g", sub: "nivel-semi", nombre: "Serie G", cat: "termografia", desc: "Cámara termográfica profesional con imagen de alta calidad y análisis completo.", img: "", docs: [] },
   { slug: "serie-sp", sub: "nivel-pro", nombre: "Serie SP", cat: "termografia", desc: "Cámara térmica de alto rendimiento para expertos.", img: "", docs: [] },
 
   // ---------- Amplificación de movimiento ----------
