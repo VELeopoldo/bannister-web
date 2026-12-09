@@ -49,7 +49,7 @@
   var cats = document.getElementById("categorias");
   if (cats && window.CATEGORIAS) {
     cats.innerHTML = CATEGORIAS.map(function (c, i) {
-      var n = PRODUCTOS.filter(function (p) { return p.cat === c.id; }).length;
+      var n = PRODUCTOS.filter(function (p) { return p.cat === c.id && !p.serie; }).length;
       return '<a class="cat-tarjeta" href="productos.html#' + c.id + '"><span class="num">' + String(i + 1).padStart(2, "0") + '</span>' +
         '<h3>' + esc(c.nombre) + '</h3><p>' + esc(c.resumen) + '</p><span class="marca">' + (c.logo ? logoMarca(c, "logo-marca-mini") + ' ' : esc(c.marca ? c.marca + " · " : "")) + n + ' equipos</span></a>';
     }).join("");
@@ -72,7 +72,7 @@
       var total = 0;
       var html = CATEGORIAS.filter(function (c) { return actual === "todos" || c.id === actual; }).map(function (c) {
         var lista = PRODUCTOS.filter(function (p) {
-          return p.cat === c.id && (!q || (p.nombre + " " + p.desc + " " + c.nombre + " " + c.marca).toLowerCase().indexOf(q) !== -1);
+          return p.cat === c.id && !p.serie && (!q || (p.nombre + " " + p.desc + " " + c.nombre + " " + c.marca).toLowerCase().indexOf(q) !== -1);
         });
         total += lista.length;
         if (!lista.length && q) return "";
@@ -110,6 +110,9 @@
     document.title = p.nombre + " | Bannister";
     document.getElementById("ficha-titulo").textContent = p.nombre;
     document.getElementById("ficha-migas").innerHTML = '<a href="index.html">Inicio</a> / <a href="productos.html">Productos</a> / <a href="productos.html#' + c.id + '">' + esc(c.nombre) + '</a>';
+    var padre = p.serie ? PRODUCTOS.find(function (x) { return x.slug === p.serie; }) : null;
+    if (padre) document.getElementById("ficha-migas").innerHTML += ' / <a href="producto.html?p=' + encodeURIComponent(padre.slug) + '">' + esc(padre.nombre) + '</a>';
+    var hijos = PRODUCTOS.filter(function (x) { return x.serie === p.slug; });
     var docs = (p.docs || []).length
       ? '<ul class="docs">' + p.docs.map(function (d) { return '<li><a href="' + esc(d.url) + '" target="_blank" rel="noopener"><span class="pdf">PDF</span>' + esc(d.nombre) + '</a></li>'; }).join("") + '</ul>'
       : '<p class="aviso">El catálogo y el manual de este equipo estarán disponibles pronto. Solicítelos y se los enviamos.</p>';
@@ -130,8 +133,11 @@
       '<div style="display:flex;gap:12px;flex-wrap:wrap">' + (p.sinCotizacion ? '' : '<a class="btn btn-primario" href="contacto.html?asunto=cotizacion&equipo=' + encodeURIComponent(p.nombre) + '">Solicitar cotización</a>') +
       '<a class="btn btn-borde" href="contacto.html?asunto=demo&equipo=' + encodeURIComponent(p.nombre) + '">Agendar demostración</a></div></div>';
     var cajaVideos = document.getElementById("ficha-videos");
+    if (cajaVideos && hijos.length) {
+      cajaVideos.innerHTML = '<h2>Modelos de la ' + esc(p.nombre) + '</h2><div class="grilla">' + hijos.map(tarjetaProducto).join("") + '</div>';
+    }
     if (cajaVideos && (p.videos || []).length) {
-      cajaVideos.innerHTML = '<h2>' + esc(p.videosTitulo || "Videos") + '</h2><div class="videos">' + p.videos.map(function (v) {
+      cajaVideos.innerHTML += '<h2>' + esc(p.videosTitulo || "Videos") + '</h2><div class="videos">' + p.videos.map(function (v) {
         var medio = v.youtube
           ? '<iframe src="https://www.youtube-nocookie.com/embed/' + esc(v.youtube) + '" title="' + esc(v.titulo) + '" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>'
           : v.src
@@ -147,7 +153,7 @@
     });
 
     var rel = document.getElementById("relacionados");
-    if (rel) rel.innerHTML = PRODUCTOS.filter(function (x) { return x.cat === p.cat && x.slug !== p.slug; }).slice(0, 4).map(tarjetaProducto).join("");
+    if (rel) rel.innerHTML = PRODUCTOS.filter(function (x) { return x.cat === p.cat && x.slug !== p.slug && !x.serie; }).slice(0, 4).map(tarjetaProducto).join("");
 
     }
   }
