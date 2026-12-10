@@ -297,4 +297,4 @@ a.tarjeta:hover { box-shadow: var(--sombra); transform: translateY(-3px); border
 .faq details p { padding: 0 20px; color: var(--texto-suave); }
 .faq details p:last-child { padding-bottom: 6px; }
 .acciones-cta { display: flex; gap: 12px; flex-wrap: wrap; }
-.cat-pagina { margin: 0 0 20px; }
+.cat-pagina { margin: 0 0 8px; }

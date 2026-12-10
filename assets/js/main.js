@@ -87,7 +87,10 @@
         total += lista.length;
         if (!lista.length && q) return "";
         return '<section class="grupo-cat" id="g-' + c.id + '"><h2>' + esc(c.nombre) + (c.logo ? ' ' + logoMarca(c, "logo-marca-grupo") : (c.marca ? ' <small>' + esc(c.marca) + '</small>' : '')) + '</h2>' +
-          (c.pagina ? '<p class="cat-pagina"><a class="btn btn-borde" href="' + esc(c.pagina) + '">' + esc(c.paginaTexto || "Conozca esta línea") + '</a></p>' : '') +
+          (c.pagina && !q ? '<div class="grilla cat-pagina"><a class="tarjeta" href="' + esc(c.pagina) + '">' +
+            '<div class="tarjeta-img cubrir">' + (c.paginaImg ? '<img src="' + esc(c.paginaImg) + '" alt="' + esc(c.paginaTexto || c.nombre) + '" loading="lazy" data-respaldo>' : SIN_FOTO) + '</div>' +
+            '<div class="tarjeta-cuerpo"><div class="marca">' + (c.logo ? logoMarca(c, "logo-marca-mini") : esc(c.marca || c.nombre)) + '</div>' +
+            '<h3>' + esc(c.paginaTexto || c.nombre) + '</h3><p>' + esc(c.paginaDesc || "") + '</p><span class="mas">Ver guía</span></div></a></div>' : '') +
           (lista.length ? '' : '<p class="aviso">Muy pronto publicaremos los equipos de esta línea. Escríbanos y le asesoramos.</p>') +
           (lista.some(function (p) { return !p.sub; }) ? '<div class="grilla">' + lista.filter(function (p) { return !p.sub; }).map(tarjetaProducto).join("") + '</div>' : '') +
           (c.subsecciones || []).map(function (sc) {
