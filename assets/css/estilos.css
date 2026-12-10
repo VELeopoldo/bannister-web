@@ -272,3 +272,29 @@ a.tarjeta:hover { box-shadow: var(--sombra); transform: translateY(-3px); border
 .video-cuerpo p { margin: 0; color: var(--texto-suave); font-size: .95rem; }
 .video.sin-video { justify-content: center; }
 @media (max-width: 800px) { .videos { grid-template-columns: 1fr; } }
+/* ---------- Página general de balanceadoras ---------- */
+.hero .migas { margin-bottom: 18px; }
+.hero-media .logo-hero { position: absolute; right: 16px; bottom: 16px; width: auto; height: 34px; object-fit: contain; background: #fff; padding: 6px 10px; border-radius: var(--radio); }
+.tabla-texto { min-width: 720px !important; }
+.tabla-texto thead th { text-align: left !important; white-space: normal; }
+.tabla-texto td { text-align: left; }
+.tabla-texto tbody th { width: 30%; }
+.ventajas-3 { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 900px) { .ventajas-3 { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .ventajas-3 { grid-template-columns: 1fr; } }
+.series-bal .tarjeta { scroll-margin-top: 110px; }
+.series-bal .tarjeta-cuerpo p + p { margin-top: .8em; }
+.equipos-tipo { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 18px; font-size: .92rem; }
+.equipos-tipo strong { color: var(--azul); margin-right: 4px; }
+.equipos-tipo a { text-decoration: none; border: 1px solid var(--linea); background: var(--fondo-2); color: var(--azul); padding: 4px 12px; border-radius: 999px; font-weight: 600; }
+.equipos-tipo a:hover { border-color: var(--acento); color: var(--acento); }
+.faq { display: grid; gap: 12px; max-width: 900px; }
+.faq details { border: 1px solid var(--linea); border-radius: 8px; background: #fff; }
+.faq summary { cursor: pointer; padding: 16px 20px; font-weight: 600; color: var(--azul); list-style: none; position: relative; padding-right: 48px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 20px; top: 50%; transform: translateY(-50%); font-size: 1.4rem; color: var(--acento); }
+.faq details[open] summary::after { content: "−"; }
+.faq details p { padding: 0 20px; color: var(--texto-suave); }
+.faq details p:last-child { padding-bottom: 6px; }
+.acciones-cta { display: flex; gap: 12px; flex-wrap: wrap; }
+.cat-pagina { margin: 0 0 20px; }

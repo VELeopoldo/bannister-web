@@ -55,6 +55,16 @@
     }).join("");
   }
 
+  // Página general de una línea: chips con los equipos de cada subsección
+  document.querySelectorAll("[data-productos-sub]").forEach(function (el) {
+    var subs = el.dataset.productosSub.split(",");
+    var lista = (window.PRODUCTOS || []).filter(function (p) { return subs.indexOf(p.sub) !== -1 && !p.serie; });
+    if (!lista.length) { el.remove(); return; }
+    el.innerHTML = '<strong>Equipos disponibles:</strong> ' + lista.map(function (p) {
+      return '<a href="producto.html?p=' + encodeURIComponent(p.slug) + '">' + esc(p.nombre) + '</a>';
+    }).join("");
+  });
+
   // Página de productos: catálogo con filtros y buscador
   var catalogo = document.getElementById("catalogo");
   if (catalogo && window.PRODUCTOS) {
@@ -77,6 +87,7 @@
         total += lista.length;
         if (!lista.length && q) return "";
         return '<section class="grupo-cat" id="g-' + c.id + '"><h2>' + esc(c.nombre) + (c.logo ? ' ' + logoMarca(c, "logo-marca-grupo") : (c.marca ? ' <small>' + esc(c.marca) + '</small>' : '')) + '</h2>' +
+          (c.pagina ? '<p class="cat-pagina"><a class="btn btn-borde" href="' + esc(c.pagina) + '">' + esc(c.paginaTexto || "Conozca esta línea") + '</a></p>' : '') +
           (lista.length ? '' : '<p class="aviso">Muy pronto publicaremos los equipos de esta línea. Escríbanos y le asesoramos.</p>') +
           (lista.some(function (p) { return !p.sub; }) ? '<div class="grilla">' + lista.filter(function (p) { return !p.sub; }).map(tarjetaProducto).join("") + '</div>' : '') +
           (c.subsecciones || []).map(function (sc) {
