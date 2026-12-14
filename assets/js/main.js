@@ -198,4 +198,26 @@
       location.href = "mailto:" + (esCurso ? "cursos@bannister.cl" : esSoporte ? "soporte@bannister.cl" : "ventas@bannister.cl") + "?" + (esCurso ? "cc=soporte@bannister.cl&" : "") + "subject=" + encodeURIComponent(form.asunto.value + " — " + form.empresa.value) + "&body=" + encodeURIComponent(cuerpo);
     });
   }
+
+  /* Carrusel de la portada */
+  var car = document.querySelector(".carrusel");
+  if (car) {
+    var items = car.querySelectorAll(".carrusel-item"), puntos = car.querySelector(".carrusel-puntos"), actual = 0, timer = null;
+    var quieto = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    items.forEach(function (it, i) {
+      var b = document.createElement("button"); b.type = "button"; b.setAttribute("aria-label", "Ir a la diapositiva " + (i + 1));
+      b.addEventListener("click", function () { ir(i); reiniciar(); }); puntos.appendChild(b);
+    });
+    function ir(n) {
+      actual = (n + items.length) % items.length;
+      items.forEach(function (it, i) { it.classList.toggle("activo", i === actual); it.setAttribute("aria-hidden", i === actual ? "false" : "true"); it.tabIndex = i === actual ? 0 : -1; });
+      puntos.querySelectorAll("button").forEach(function (b, i) { b.classList.toggle("activo", i === actual); });
+    }
+    function reiniciar() { clearInterval(timer); if (!quieto) timer = setInterval(function () { ir(actual + 1); }, 5000); }
+    car.querySelector(".prev").addEventListener("click", function () { ir(actual - 1); reiniciar(); });
+    car.querySelector(".next").addEventListener("click", function () { ir(actual + 1); reiniciar(); });
+    car.addEventListener("mouseenter", function () { clearInterval(timer); });
+    car.addEventListener("mouseleave", reiniciar);
+    ir(0); reiniciar();
+  }
 })();
