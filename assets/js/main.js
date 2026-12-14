@@ -216,8 +216,6 @@
     function reiniciar() { clearInterval(timer); if (!quieto) timer = setInterval(function () { ir(actual + 1); }, 5000); }
     car.querySelector(".prev").addEventListener("click", function () { ir(actual - 1); reiniciar(); });
     car.querySelector(".next").addEventListener("click", function () { ir(actual + 1); reiniciar(); });
-    car.addEventListener("mouseenter", function () { clearInterval(timer); });
-    car.addEventListener("mouseleave", reiniciar);
     ir(0); reiniciar();
   }
 })();
