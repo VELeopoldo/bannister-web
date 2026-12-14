@@ -184,16 +184,18 @@
   var form = document.getElementById("form-contacto");
   if (form) {
     var params = new URLSearchParams(location.search);
-    var mapa = { cotizacion: "Solicitud de cotización", demo: "Agendar demostración de equipo", soporte: "Soporte técnico", curso: "Consulta por capacitación" };
+    var mapa = { cotizacion: "Solicitud de cotización", demo: "Agendar demostración de equipo", soporte: "Soporte técnico", servicio: "Solicitud de servicio", curso: "Consulta por capacitación" };
     if (params.get("asunto") && mapa[params.get("asunto")]) form.asunto.value = mapa[params.get("asunto")];
     if (params.get("equipo")) form.mensaje.value = "Equipo: " + params.get("equipo") + "\n\n";
     if (params.get("curso")) form.mensaje.value = "Curso: " + params.get("curso") + "\n\n";
+    if (params.get("servicio")) form.mensaje.value = "Servicio: " + params.get("servicio") + "\n\n";
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       var cuerpo = "Nombre: " + form.nombre.value + "\nEmpresa: " + form.empresa.value + "\nTeléfono: " + form.telefono.value +
         "\nCorreo: " + form.correo.value + "\n\n" + form.mensaje.value;
       var esCurso = form.asunto.value === "Consulta por capacitación";
-      location.href = "mailto:" + (esCurso ? "cursos@bannister.cl" : "ventas@bannister.cl") + "?" + (esCurso ? "cc=soporte@bannister.cl&" : "") + "subject=" + encodeURIComponent(form.asunto.value + " — " + form.empresa.value) + "&body=" + encodeURIComponent(cuerpo);
+      var esSoporte = form.asunto.value === "Soporte técnico" || form.asunto.value === "Solicitud de servicio";
+      location.href = "mailto:" + (esCurso ? "cursos@bannister.cl" : esSoporte ? "soporte@bannister.cl" : "ventas@bannister.cl") + "?" + (esCurso ? "cc=soporte@bannister.cl&" : "") + "subject=" + encodeURIComponent(form.asunto.value + " — " + form.empresa.value) + "&body=" + encodeURIComponent(cuerpo);
     });
   }
 })();
