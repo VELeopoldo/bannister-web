@@ -192,7 +192,8 @@
       e.preventDefault();
       var cuerpo = "Nombre: " + form.nombre.value + "\nEmpresa: " + form.empresa.value + "\nTeléfono: " + form.telefono.value +
         "\nCorreo: " + form.correo.value + "\n\n" + form.mensaje.value;
-      location.href = "mailto:ventas@bannister.cl?subject=" + encodeURIComponent(form.asunto.value + " — " + form.empresa.value) + "&body=" + encodeURIComponent(cuerpo);
+      var esCurso = form.asunto.value === "Consulta por capacitación";
+      location.href = "mailto:" + (esCurso ? "cursos@bannister.cl" : "ventas@bannister.cl") + "?" + (esCurso ? "cc=soporte@bannister.cl&" : "") + "subject=" + encodeURIComponent(form.asunto.value + " — " + form.empresa.value) + "&body=" + encodeURIComponent(cuerpo);
     });
   }
 })();
